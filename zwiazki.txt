@@ -55,7 +55,7 @@ Metyldopa CC(CC1=CC(=C(C=C1)O)O)(C(=O)O)N
 Chlorfentermina CC(C)(CC1=CC=C(C=C1)Cl)N
 2C-F Fc1cc(OC)c(cc1OC)CCN
 Armina CCOP(=O)(CC)OC1=CC=C(C=C1)[N+](=O)[O-]
-Metamfetamina C[C@@H](CC1=CC=CC=C1)NC (enancjomer S)
+Metamfetamina C[C@@H](CC1=CC=CC=C1)NC
 Fentermina CC(C)(CC1=CC=CC=C1)N
 Lewometamfetamina CC(CC1=CC=CC=C1)NC
 Efedryna CC(C(C1=CC=CC=C1)O)NC
@@ -74,7 +74,7 @@ Propyloheksedryna CC(CC1CCCCC1)NC
 Miglustat OC[C@H]1N(CCCC)C[C@H](O)[C@@H](O)[C@@H]1O
 Amiton CCN(CC)CCSP(=O)(OCC)OCC
 Chlorochinaldol CC1=NC2=C(C=C1)C(=CC(=C2O)Cl)Cl
-Kwas kynureninowy OC1=CC(C(O)=O)=NC2=CC=CC=C21 (forma hydroksy)
+Kwas kynureninowy OC1=CC(C(O)=O)=NC2=CC=CC=C21
 1-Naftyloamina C1=CC=C2C(=C1)C=CC=C2N
 2-Naftyloamina C1=CC=C2C=C(C=CC2=C1)N
 Kwas indolilooctowy C1=CC=C2C(=C1)C(=CN2)CC(=O)O
@@ -216,7 +216,7 @@ Klofibryd CN(C)C(=O)CCCOC(=O)C(C)(C)OC1=CC=C(Cl)C=C1
 Rolicyklidyna C1CCC(CC1)(C2=CC=CC=C2)N3CCCC3
 Dezocyna CC12CCCCCC(C1N)CC3=C2C=C(C=C3)O
 Pirowaleron O=C(C(CCC)N1CCCC1)C2=CC=C(C)C=C2
-Prodyna CCC(=O)O[C@]1(CCN(C[C@H]1C)C)C2=CC=CC=C2 (alfa)
+Prodyna CCC(=O)O[C@]1(CCN(C[C@H]1C)C)C2=CC=CC=C2
 Properydyna CC(C)OC(=O)C1(CCN(CC1)C)C2=CC=CC=C2
 Tramadol CN(C)C[C@H]1CCCC[C@@]1(C2=CC(=CC=C2)OC)O
 Deswenlafaksyna OC2(C(c1ccc(O)cc1)CN(C)C)CCCCC2
@@ -314,7 +314,7 @@ Dosulepina CN(C)CCC=C1C2=CC=CC=C2CSC3=CC=CC=C31
 Bromek tiotropiowy C[N+]1([C@@H]2CC(C[C@H]1[C@H]3[C@H]2O3)OC(=O)C(C4=CC=CS4)(C5=CC=CS5)O)C.[Br-]
 Meprotyksol CN(C)CCCC1(C2=CC=CC=C2SC3=C1C=C(C=C3)OC)O
 Etylomorfina CCOC1=C2C3=C(CC4C5C3(CCN4C)C(O2)C(C=C5)O)C=C1
-Reboksetyna CCOC1=CC=CC=C1O[C@@H]([C@H]2CNCCO2)C3=CC=CC=C3 (izomer (R,R))
+Reboksetyna CCOC1=CC=CC=C1O[C@@H]([C@H]2CNCCO2)C3=CC=CC=C3
 Tretochinol COC1=CC(=CC(=C1OC)OC)CC2C3=CC(=C(C=C3CCN2)O)O
 Bromek oksytropiowy CC[N+]1(C2CC(CC1C3C2O3)OC(=O)C(CO)C4=CC=CC=C4)C.[Br-]
 Pentazocyna C[C@H]1[C@H]2CC3=C([C@@]1(CCN2CC=C(C)C)C)C=C(C=C3)O
@@ -906,7 +906,7 @@ Kwinizokaina CCCCC1=CC2=CC=CC=C2C(=N1)OCCN(C)C
 Ropiwakaina CCCN1CCCCC1C(=O)NC2=C(C=CC=C2C)C
 Fenampromid CCC(=O)N(C1=CC=CC=C1)C(C)CN2CCCCC2
 Spirogerman CC[Ge]1(CCC2(CCN(C2)CCCN(C)C)CC1)CC
-Czerwień litolowa BK Cc1ccc(/N=N/c2c(O)c(C([O-])=O)cc3ccccc23)c(S(=O)([O-])=O)c1.[Na+].[Na+] (sól sodowa)
+Czerwień litolowa BK Cc1ccc(/N=N/c2c(O)c(C([O-])=O)cc3ccccc23)c(S(=O)([O-])=O)c1.[Na+].[Na+]
 Pinazepam C#CCN1C(=O)CN=C(C2=C1C=CC(=C2)Cl)C3=CC=CC=C3
 Mikonazol ClC1=CC(Cl)=C(COC(CN2C=CN=C2)C2=C(Cl)C=C(Cl)C=C2)C=C1
 Loflazepinian etylu CCOC(=O)C1C(=O)NC2=C(C=C(C=C2)Cl)C(=N1)C3=CC=CC=C3F
@@ -1542,7 +1542,7 @@ Kompleks miedziowy chlorofilu C=CC3=C(C)C4=CC(C(C)C8CCC([O-])=O)=[N@]2C8=C(CC([O
 Manidypina CC1=C(C(C(=C(N1)C)C(=O)OCCN2CCN(CC2)C(C3=CC=CC=C3)C4=CC=CC=C4)C5=CC(=CC=C5)[N+](=O)[O-])C(=O)OC
 Lopinawir CC1=C(C(=CC=C1)C)OCC(=O)NC(CC2=CC=CC=C2)C(CC(CC3=CC=CC=C3)NC(=O)C(C(C)C)N4CCCNC4=O)O
 Triuret NC(NC(NC(N)=O)=O)=O
-Uroporfiryna C1=C2C(=C(C(=CC3=NC(=CC4=NC(=CC5=C(C(=C1N5)CC(=O)O)CCC(=O)O)C(=C4CCC(=O)O)CC(=O)O)C(=C3CCC(=O)O)CC(=O)O)N2)CC(=O)O)CCC(=O)O (
+Uroporfiryna C1=C2C(=C(C(=CC3=NC(=CC4=NC(=CC5=C(C(=C1N5)CC(=O)O)CCC(=O)O)C(=C4CCC(=O)O)CC(=O)O)C(=C3CCC(=O)O)CC(=O)O)N2)CC(=O)O)CCC(=O)O
 Ryfampicyna OC1=C(/C=N/N2CCN(C)CC2)C(NC(/C(C)=C\C=C\[C@H](C)C(O)
 Winorelbina CCC1=CC2CC(C3=C(CN(C2)C1)C4=CC=CC=C4N3)(C5=C(C=C6C(=C5)C78CCN9C7C(C=CC9)(C(C(C8N6C)(C(=O)OC)O)OC(=O)C)CC)OC)C(=O)OC
 Winkrystyna CCC1(CC2CC(C3=C(CCN(C2)C1)C4=CC=CC=C4N3)(C5=C(C=C6C(=C5)C78CCN9C7C(C=CC9)(C(C(C8N6C=O)(C(=O)OC)O)OC(=O)C)CC)OC)C(=O)OC)O
@@ -2216,7 +2216,7 @@ Ditiotreitol C(C(C(CS)O)O)S
 Kwas dimerkaptobursztynowy C(C(C(=O)O)S)(C(=O)O)S
 Allicyna C=CCSS(=O)CC=C
 Busulfan CS(=O)(=O)OCCCCOS(=O)(=O)C
-Kwas liponowy O=C(O)CCCC[C@H]1SSCC1 (forma utleniona)
+Kwas liponowy O=C(O)CCCC[C@H]1SSCC1
 Disiarczek węgla C(=S)=S
 Wodorosiarczyn wapnia OS(=O)[O-].OS(=O)[O-].[Ca+2]
 Kwas nadtlenodisiarkowy OS(=O)(=O)OOS(=O)(=O)O
@@ -2257,7 +2257,7 @@ Tlenek technetu(VII) [O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[Tc+7].[Tc+7]
 Anetol CC=CC1=CC=C(C=C1)OC
 Kuminaldehyd CC(C)C1=CC=C(C=O)C=C1
 Tymol Cc1cc(O)c(C(C)C)cc1
-Karwon CC1=CC[C@H](CC1=O)C(=C)C, (
+Karwon CC1=CC[C@H](CC1=O)C(=C)C
 Karwakrol CC1=C(C=C(C=C1)C(C)C)O
 Tujon C[C@@H]([C@@H](C2)[C@]2([C@@H](C)C)C1)C1=O – β-tujon
 Kamfora CC1(C)C2CCC1(C)C(=O)C2
@@ -2668,7 +2668,7 @@ Seratrodast CC1=C(C(=O)C(=C(C1=O)C)C(CCCCCC(=O)O)C2=CC=CC=C2)C
 2-Arachidonyloglicerol CCCCC/C=C\C/C=C\C/C=C\C/C=C\CCCC(=O)OC(CO)CO
 Kwas ursodeoksycholowy CC(CCC(=O)O)C1CCC2C1(CCC3C2C(CC4C3(CCC(C4)O)C)O)C
 Kwas chenodeoksycholowy C[C@@]34[C@](CC[C@@H]4[C@@H](CCC(O)=O)C)([H])[C@]2([H])[C@H](O)C[C@]1([H])C[C@H](O)CC[C@@](C)1[C@]([H])2CC3
-Biksyna C/C(=C\C=C\C=C(/C)\C=C\C=C(\C)/C=C/C(=O)OC)/C=C/C=C(\C)/C=C/C(=O)O (izomer 
+Biksyna C/C(=C\C=C\C=C(/C)\C=C\C=C(\C)/C=C/C(=O)OC)/C=C/C=C(\C)/C=C/C(=O)O
 Antracymycyna C[C@@H]1/C=C\C=C\[C@H](OC(=O)[C@@H](C(=O)/C=C(/[C@H]2[C@@H]1C=C[C@@H]3[C@@H]2CC=C(C3)C)\O)C)C
 Tymoloftaleina CC1=CC(=C(C=C1C2(C3=CC=CC=C3C(=O)O
 Kwas szczawiowy OC(=O)C(=O)O
@@ -2808,7 +2808,7 @@ Kwas arabinowy C(C(C(C(C(=O)O)O)O)O)O
 Mleczan wapnia [Ca+2].[O-]C(=O)C(O)C.[O-]C(=O)C(O)C
 Mleczan żelaza(II) [Fe+2].[O-]C(=O)C(O)C.[O-]C(=O)C(O)C
 Glukonolakton C([C@@H]1[C@H]([C@@H]([C@H](C(=O)O1)O)O)O)O
-Glukoza C([C@@H]1[C@H]([C@@H]([C@H](C(O1)O)O)O)O)O (forma cykliczna, anomer nieokreślony)
+Glukoza C([C@@H]1[C@H]([C@@H]([C@H](C(O1)O)O)O)O)O
 Fruktoza O[C@H]1[C@H](O)[C@H](O[C@]1(O)CO)CO
 Galaktoza C([C@@H]1[C@@H]([C@@H]([C@H]([C@H](O1)O)O)O)O)O
 Sorboza C([C@@H]([C@H]([C@@H](C(=O)CO)O)O)O)O
