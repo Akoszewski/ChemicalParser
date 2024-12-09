@@ -668,7 +668,7 @@ Ekgonina CN1[C@H]2CC[C@@H]1[C@H]([C@H](C2)O)C(=O)O
 Kaptopryl CC(CS)C(=O)N1CCCC1C(=O)O
 Gabapentyna C1CCC(CC1)(CC(=O)O)CN
 Kwas 8-amino-7-ketopelargonowy CC(N)C(=O)CCCCCC(O)=O
-Kwas pantotenowy </i>(.*?)<i>
+Kwas pantotenowy CC(C)(CO)[C@H](C(=O)NCCC(=O)O)O
 Kwas muraminowy CC(C(=O)O)OC1C(C(OC(C1O)CO)O)N
 TEMPO CC1(CCCC(N1[O])(C)C)C
 Pantenol CC(C)(CO)C(C(=O)NCCCO)O
@@ -3025,3 +3025,5 @@ Likopen CC(=CCC/C(=C/C=C/C(=C/C=C/C(=C/C=C/C=C(/C=C/C=C(/C=C/C=C(/CCC=C(C)C)\C)\
 Nonakozan CCCCCCCCCCCCCCCCCCCCCCCCCCCCC
 Skwalan CC(C)CCCC(C)CCCC(C)CCCCC(C)CCCC(C)CCCC(C)C
 Hentriakontan CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+Hem A OC(=O)CC/c6c(\C)c3n7c6cc2c(/CCC(O)=O)c(/C=O)c1cc5n8c(cc4n([Fe]78n12)c(c=3)c(C=C)c4c)c(\C(O)CC\C=C(/C)CC\C=C(/C)CC\C=C(C)/C)c5\C
+Hem B OC(=O)CC/c6c(\C)c3n7c6cc2c(/CCC(O)=O)c(/C)c1cc5n8c(cc4n([Fe]78n12)c(c=3)c(C=C)c4c)c(\C=C)c5\C
