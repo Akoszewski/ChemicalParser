@@ -16,15 +16,30 @@ class Atom:
         self.bonds1 = hydrogen_count
         self.bonds2 = 0
         self.bonds3 = 0
-
+        
     def toString(self):
         return f"{self.type}({self.bonds1}, {self.bonds2}, {self.bonds3})"
+
+    def equals(self, other):
+        return self.type == other.type and \
+            self.bonds1 == other.bonds1 and \
+            self.bonds2 == other.bonds2 and \
+            self.bonds3 == other.bonds3
 
 class Molecule:
     def __init__(self, cml):
         self.CML = cml
         self.atoms = {}
         self.hydrogenCount = 0
+
+    def Print(self):
+        atom_count_map = {}
+        for atom in self.atoms.values():
+            atom_count_map[atom.toString()] = 0
+        for atom in self.atoms.values():
+            atom_count_map[atom.toString()] += 1
+        for key, value in atom_count_map.items():
+            print(f"{value} x {key}")
 
 def process_file(filename):
     chemElems = []
@@ -68,8 +83,7 @@ def parseMolecule(moleculeCML):
 def calculateRequirements(moleculeCML):
     requirements = []
     molecule = parseMolecule(moleculeCML)
-    for atom in molecule.atoms.values():
-        print(atom.toString())
+    molecule.Print()
     print(f"{molecule.hydrogenCount} x H(1, 0, 0)")
     print("")
     return requirements
