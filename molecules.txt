@@ -1958,7 +1958,15 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Kwas domoikowy
-Error: Failed to convert Kwas domoikowy C[C@H](/C=C/C=C(/C)\[C@H]1CN[C@@H] to CML
+8 x C(4, 0, 0)
+7 x C(2, 1, 0)
+1 x N(3, 0, 0)
+3 x O(0, 1, 0)
+3 x O(2, 0, 0)
+21 x H(1, 0, 0)
+Wiazania pojedyncze: 38
+Wiazania podwojne: 5
+Wiazania potrojne: 0
 
 Meptazynol
 9 x C(4, 0, 0)
@@ -2350,10 +2358,26 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Piperyna
-Error: Failed to convert Piperyna O=C(/C=C/C=C/C2=CC=C to CML
+6 x C(4, 0, 0)
+1 x N(3, 0, 0)
+11 x C(2, 1, 0)
+1 x O(0, 1, 0)
+2 x O(2, 0, 0)
+19 x H(1, 0, 0)
+Wiazania pojedyncze: 36
+Wiazania podwojne: 6
+Wiazania potrojne: 0
 
-
-Error: Failed to convert  (OCO3)C3=C2)N1CCCCC1 to CML
+Hydromorfon
+10 x C(4, 0, 0)
+1 x N(3, 0, 0)
+7 x C(2, 1, 0)
+2 x O(2, 0, 0)
+1 x O(0, 1, 0)
+19 x H(1, 0, 0)
+Wiazania pojedyncze: 40
+Wiazania podwojne: 4
+Wiazania potrojne: 0
 
 Hydromorfon
 10 x C(4, 0, 0)
@@ -16625,9 +16649,6 @@ Wiazania pojedyncze: 88
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
-Kompleks miedziowy chlorofilu
-Error: Failed to convert Kompleks miedziowy chlorofilu C=CC3=C(C)C4=CC(C(C)C8CCC([O-])=O)=[N@]2C8=C(CC([O-])=O)C1=C(C([O-])=O)C(C)=C7N1 to CML
-
 Manidypina
 11 x C(4, 0, 0)
 24 x C(2, 1, 0)
@@ -18922,7 +18943,18 @@ Wiazania podwojne: 12
 Wiazania potrojne: 0
 
 3-Hydroksy-3-metyloglutarylokoenzym A
-Error: Failed to convert 3-Hydroksy-3-metyloglutarylokoenzym A O=C(O)C[C@@](O)(C)CC(=O)SCCNC(=O)CCNC(=O)[C@H](O)C(C)(C)COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n2cnc1c(ncnc12)N)[C@H](O)[C@@H]3OP(=O)(O)ONCCC(=O)NCCS)O to CML
+18 x C(4, 0, 0)
+9 x C(2, 1, 0)
+7 x O(0, 1, 0)
+13 x O(2, 0, 0)
+1 x S(2, 0, 0)
+4 x N(3, 0, 0)
+3 x P(3, 1, 0)
+3 x N(1, 1, 0)
+44 x H(1, 0, 0)
+Wiazania pojedyncze: 93
+Wiazania podwojne: 11
+Wiazania potrojne: 0
 
 Nilotynib
 3 x C(4, 0, 0)
@@ -29017,7 +29049,13 @@ Wiazania podwojne: 3
 Wiazania potrojne: 0
 
 Salicyna
-Error: Failed to convert Salicyna C1=CC=C(C(=C1)CO)O[C@H]2[C@@H] to CML
+6 x C(2, 1, 0)
+7 x C(4, 0, 0)
+7 x O(2, 0, 0)
+18 x H(1, 0, 0)
+Wiazania pojedyncze: 36
+Wiazania podwojne: 3
+Wiazania potrojne: 0
 
 Kwercetyna
 15 x C(2, 1, 0)
@@ -30103,8 +30141,8 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Izopren
-4 x C(2, 1, 0)
 1 x C(4, 0, 0)
+4 x C(2, 1, 0)
 8 x H(1, 0, 0)
 Wiazania pojedyncze: 10
 Wiazania podwojne: 2
@@ -30600,8 +30638,12 @@ Wiazania pojedyncze: 37
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
-Rubren c34c(c7ccccc7)c2c(c8ccccc8)c1ccccc1
-Error: Failed to convert Rubren c34c(c7ccccc7)c2c(c8ccccc8)c1ccccc1 c(c6ccccc6)c2c(c5ccccc5)c3cccc4 to CML
+Rubren
+42 x C(2, 1, 0)
+28 x H(1, 0, 0)
+Wiazania pojedyncze: 56
+Wiazania podwojne: 21
+Wiazania potrojne: 0
 
 Estran
 18 x C(4, 0, 0)
