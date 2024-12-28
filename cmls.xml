@@ -1,3 +1,37 @@
+Bromek aktynu(III)
+<?xml version="1.0"?>
+<molecule formalCharge="-3" spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Br" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a2" elementType="Br" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a3" elementType="Br" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a4" elementType="Ac" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
+Chlorek aktynu(III)
+<?xml version="1.0"?>
+<molecule formalCharge="-3" spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a2" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a3" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a4" elementType="Ac" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
+Tlenek aktynu(III)
+<?xml version="1.0"?>
+<molecule formalCharge="-6" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a2" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a3" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a4" elementType="Ac" hydrogenCount="0"/>
+  <atom id="a5" elementType="Ac" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Antymonian megluminy
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -67,6 +101,32 @@ Sól Schlippego
   <bond atomRefs2="a14 a16" order="1"/>
   <bond atomRefs2="a14 a17" order="1"/>
  </bondArray>
+</molecule>
+
+Kwas antymonawy
+<?xml version="1.0"?>
+<molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a2" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a3" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a4" elementType="Sb" formalCharge="3" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
+Kwas fluoroantymonowy
+<?xml version="1.0"?>
+<molecule formalCharge="-5" spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="H" formalCharge="1" hydrogenCount="0"/>
+  <atom id="a2" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a3" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a4" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a5" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a6" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a7" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a8" elementType="Sb" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Jodek siarczek antymonu
@@ -267,6 +327,14 @@ Tritlenek diantymonu
  </bondArray>
 </molecule>
 
+Wodorek argonu
+<?xml version="1.0"?>
+<molecule formalCharge="1" spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Ar" formalCharge="1" hydrogenCount="1"/>
+ </atomArray>
+</molecule>
+
 Arsenian srebra
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -286,6 +354,19 @@ Arsenian srebra
   <bond atomRefs2="a2 a4" order="1"/>
   <bond atomRefs2="a2 a5" order="1"/>
  </bondArray>
+</molecule>
+
+Pentachlorek arsenu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a2" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a3" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a4" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a5" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a6" elementType="As" formalCharge="5" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Wodoroarsenin miedzi(II)
@@ -743,6 +824,20 @@ Pentatlenek diarsenu
  </bondArray>
 </molecule>
 
+Pentasiarczek diarsenu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="S" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a2" elementType="S" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a3" elementType="S" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a4" elementType="S" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a5" elementType="S" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a6" elementType="As" formalCharge="5" hydrogenCount="0"/>
+  <atom id="a7" elementType="As" formalCharge="5" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Selenek diarsenu
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -887,6 +982,14 @@ Zieleń paryska
  </bondArray>
 </molecule>
 
+Astatowodór
+<?xml version="1.0"?>
+<molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="At" hydrogenCount="1"/>
+ </atomArray>
+</molecule>
+
 Piorunian srebra
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -980,6 +1083,15 @@ Azotan bizmutylu
   <bond atomRefs2="a4 a5" order="1"/>
   <bond atomRefs2="a5 a6" order="2"/>
  </bondArray>
+</molecule>
+
+Bromek amonu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="N" formalCharge="1" hydrogenCount="4"/>
+  <atom id="a2" elementType="Br" formalCharge="-1" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 4-Metylotioamfetamina
@@ -7123,6 +7235,9 @@ Hydroksypetydyna
  </bondArray>
 </molecule>
 
+Kwas domoikowy
+Error: Failed to convert Kwas domoikowy C[C@H](/C=C/C=C(/C)\[C@H]1CN[C@@H] to CML
+
 Meptazynol
 <?xml version="1.0"?>
 <molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
@@ -8965,6 +9080,12 @@ Morfina
   <bond atomRefs2="a18 a21" order="1"/>
  </bondArray>
 </molecule>
+
+Piperyna
+Error: Failed to convert Piperyna O=C(/C=C/C=C/C2=CC=C to CML
+
+
+Error: Failed to convert  (OCO3)C3=C2)N1CCCCC1 to CML
 
 Hydromorfon
 <?xml version="1.0"?>
@@ -11033,6 +11154,9 @@ Felodypina
  </bondArray>
 </molecule>
 
+Oripawina CN1CCC23C4C(=CC=C2
+Error: Failed to convert Oripawina CN1CCC23C4C(=CC=C2 C1CC5=C3C(=C(C=C5)O)O4)OC to CML
+
 Duloksetyna
 <?xml version="1.0"?>
 <molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
@@ -13076,6 +13200,9 @@ Doksepina
   <bond atomRefs2="a16 a21" order="1"/>
  </bondArray>
 </molecule>
+
+Tebaina
+Error: Failed to convert Tebaina CN1CCC23C4C(=CC=C2C1CC5=C3C to CML
 
 Boldyna
 <?xml version="1.0"?>
@@ -17601,6 +17728,9 @@ Trifluperydol
   <bond atomRefs2="a26 a29" order="1"/>
  </bondArray>
 </molecule>
+
+Narkotyna
+Error: Failed to convert Narkotyna CN1CCC2=CC3=C(C(=C2C1C4C5=C to CML
 
 Nebiwolol
 <?xml version="1.0"?>
@@ -22164,6 +22294,9 @@ Doksorubicyna
   <bond atomRefs2="a33 a34" order="2"/>
  </bondArray>
 </molecule>
+
+
+Error: Failed to convert  CO)O)N)O to CML
 
 Epirubicyna
 <?xml version="1.0"?>
@@ -31916,6 +32049,16 @@ Kwas cyjanowy
  </bondArray>
 </molecule>
 
+Amidochlorek rtęci(II)
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="N" formalCharge="-1" hydrogenCount="2"/>
+  <atom id="a2" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a3" elementType="Hg" formalCharge="2" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Trijodek azotu
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -38690,6 +38833,9 @@ Klotiazepam
  </bondArray>
 </molecule>
 
+Kwas lizergowy
+Error: Failed to convert Kwas lizergowy CN1C[C@H](C(O)=O)C=C2[C@@]([H])CC3=CNC4=CC=CC2=C34 to CML
+
 Febuksostat
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -43091,6 +43237,9 @@ Azorubina
  </bondArray>
 </molecule>
 
+Pąs 6R OC1=C(N=N
+Error: Failed to convert Pąs 6R OC1=C(N=N C3=C(C=CC=C4)C4=CC=C3)C2=C(C=C(S(=O)([O-])=O)C=C2S(=O)([O-])=O)C=C1 to CML
+
 Ketazolam
 <?xml version="1.0"?>
 <molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
@@ -45678,6 +45827,9 @@ Akrywastyna
   <bond atomRefs2="a24 a26" order="1"/>
  </bondArray>
 </molecule>
+
+Tetracyklina
+Error: Failed to convert Tetracyklina C1[C@@H]2[C@@](C(=C3C(c4c(cccc4[C@@]([C@@H]13) to CML
 
 Oksytetracyklina
 <?xml version="1.0"?>
@@ -51481,6 +51633,9 @@ Wekuronium
  </bondArray>
 </molecule>
 
+Pankuronium
+Error: Failed to convert Pankuronium CC(=O)OC1CC2CCC3C(C2(CC1[N+]4(CCCCC4)C)C) to CML
+
 Błękit brylantowy FCF
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -52786,6 +52941,9 @@ Muskazon
   <bond atomRefs2="a7 a11" order="1"/>
  </bondArray>
 </molecule>
+
+Mepartrycyna
+Error: Failed to convert Mepartrycyna CC1C=CC=CC=CC=CC=CC=CC=CC(CC2C(C(CC(O2)CC(CC(CC(CC(CC(=O)CC(CC(=O)OC1C(C)CCC(CC(=O)C3=CC=C(C=C3)NC)O)O)O)O)O)O)O)O)C(=O)OC)OC4C(C(C(C(O4)C)O)N)O to CML
 
 Cisatrakurium
 <?xml version="1.0"?>
@@ -58631,6 +58789,9 @@ Epinastyna
  </bondArray>
 </molecule>
 
+Pantoprazol
+Error: Failed to convert Pantoprazol COC1=C(C(=NC=C1)CS(=O)C2=NC3=C to CML
+
 Indapamid
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -59672,6 +59833,9 @@ Antazolina
   <bond atomRefs2="a15 a20" order="1"/>
  </bondArray>
 </molecule>
+
+Mirtazapina
+Error: Failed to convert Mirtazapina </i>(.*?)<i> to CML
 
 Omeprazol
 <?xml version="1.0"?>
@@ -69857,6 +70021,9 @@ Sulfadiazyna
  </bondArray>
 </molecule>
 
+Inozynian disodowy C1=NC(=O)C2=C(N1)N(C=N2)C3C(C(C(O3)COP(=O)
+Error: Failed to convert Inozynian disodowy C1=NC(=O)C2=C(N1)N(C=N2)C3C(C(C(O3)COP(=O) ([O-])[O-])O)O.[Na+].[Na+] to CML
+
 Inozyna
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -76328,6 +76495,9 @@ Remikiren
  </bondArray>
 </molecule>
 
+Kompleks miedziowy chlorofilu
+Error: Failed to convert Kompleks miedziowy chlorofilu C=CC3=C(C)C4=CC(C(C)C8CCC([O-])=O)=[N@]2C8=C(CC([O-])=O)C1=C(C([O-])=O)C(C)=C7N1 to CML
+
 Manidypina
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -76695,6 +76865,9 @@ Uroporfiryna
   <bond atomRefs2="a58 a60" order="1"/>
  </bondArray>
 </molecule>
+
+Ryfampicyna
+Error: Failed to convert Ryfampicyna OC1=C(/C=N/N2CCN(C)CC2)C(NC(/C(C)=C\C=C\[C@H](C)C(O) to CML
 
 Winorelbina
 <?xml version="1.0"?>
@@ -79476,6 +79649,9 @@ Fenazopirydyna
  </bondArray>
 </molecule>
 
+Bufilina
+Error: Failed to convert Bufilina CC(C)(CO)N.CN1C2=C(C(=O)N(C1=O)C)NC=N to CML
+
 Prontosil
 <?xml version="1.0"?>
 <molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
@@ -80063,6 +80239,9 @@ Worykonazol
   <bond atomRefs2="a10 a25" order="1"/>
  </bondArray>
 </molecule>
+
+DAPI C1=CC(=CC=C1C2=CC3=C(N2)C=C(C
+Error: Failed to convert DAPI C1=CC(=CC=C1C2=CC3=C(N2)C=C(C =C3)C(=N)N)C(=N)N to CML
 
 Cefiksym
 <?xml version="1.0"?>
@@ -81583,6 +81762,9 @@ Piperacylina
   <bond atomRefs2="a34 a36" order="1"/>
  </bondArray>
 </molecule>
+
+Paromomycyna
+Error: Failed to convert Paromomycyna NC[C@@H]1O[C@H](O[C@@H]2[C@@H](CO)O[C@@H] to CML
 
 Afatynib
 <?xml version="1.0"?>
@@ -84795,6 +84977,9 @@ Ro15-4513
  </bondArray>
 </molecule>
 
+Zopiklon
+Error: Failed to convert Zopiklon CN1CCN(CC1)C(=O)OC2C3=NC=CN=C3C to CML
+
 Cefamandol
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -84868,6 +85053,9 @@ Cefamandol
   <bond atomRefs2="a29 a31" order="1"/>
  </bondArray>
 </molecule>
+
+
+Error: Failed to convert  (=O)O to CML
 
 Cefdytoren
 <?xml version="1.0"?>
@@ -89646,6 +89834,9 @@ Fimasartan
  </bondArray>
 </molecule>
 
+3-Hydroksy-3-metyloglutarylokoenzym A
+Error: Failed to convert 3-Hydroksy-3-metyloglutarylokoenzym A O=C(O)C[C@@](O)(C)CC(=O)SCCNC(=O)CCNC(=O)[C@H](O)C(C)(C)COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n2cnc1c(ncnc12)N)[C@H](O)[C@@H]3OP(=O)(O)ONCCC(=O)NCCS)O to CML
+
 Nilotynib
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -90780,6 +90971,9 @@ Metotreksat
   <bond atomRefs2="a22 a33" order="2"/>
  </bondArray>
 </molecule>
+
+Ceftobiprol
+Error: Failed to convert Ceftobiprol C1CNCC1N2CCC(=CC3=C(N4C(C(C4=O)NC(=O)C(=C5NSC(=N5)N)N=O)SC3)C(=O)O)C2=OCCNC1 to CML
 
 Fosamil ceftaroliny
 <?xml version="1.0"?>
@@ -95632,6 +95826,9 @@ Tejksobaktyna
  </bondArray>
 </molecule>
 
+Terlipresyna C1CC(N(C1)C(=O)C2CSSCC(C(=O)NC(C(=O) NC(C(=O)NC(C(=O)NC(C(=O)N2)CC(=O)N)CCC(=O)N)CC3=CC=CC=C3)CC4=CC=C(C=C4) O)NC(=O)CNC(=O)CNC(=O)CN)C(=O)NC(CC
+Error: Failed to convert Terlipresyna C1CC(N(C1)C(=O)C2CSSCC(C(=O)NC(C(=O) NC(C(=O)NC(C(=O)NC(C(=O)N2)CC(=O)N)CCC(=O)N)CC3=CC=CC=C3)CC4=CC=C(C=C4) O)NC(=O)CNC(=O)CNC(=O)CN)C(=O)NC(CC CCN)C(=O)NCC(=O)N to CML
+
 Błękit alcjański
 <?xml version="1.0"?>
 <molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
@@ -98749,6 +98946,16 @@ Nusinersen
  </bondArray>
 </molecule>
 
+Wodorotlenek baru
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a2" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a3" elementType="Ba" formalCharge="2" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Boran baru
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -98816,6 +99023,27 @@ Nadtlenek baru
  <bondArray>
   <bond atomRefs2="a1 a2" order="1"/>
  </bondArray>
+</molecule>
+
+Bromek berylu
+Error: Failed to convert Bromek berylu [Be+2].[Br−].[Br−] to CML
+
+Wodorek berylu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Be" hydrogenCount="2"/>
+ </atomArray>
+</molecule>
+
+Jodek berylu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Be" formalCharge="2" hydrogenCount="0"/>
+  <atom id="a2" elementType="I" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a3" elementType="I" formalCharge="-1" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Kseroform
@@ -99089,6 +99317,15 @@ Kwas metaborowy
   <bond atomRefs2="a1 a2" order="2"/>
   <bond atomRefs2="a1 a3" order="1"/>
  </bondArray>
+</molecule>
+
+Borowodorek litu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Li" formalCharge="1" hydrogenCount="0"/>
+  <atom id="a2" elementType="B" formalCharge="-1" hydrogenCount="4"/>
+ </atomArray>
 </molecule>
 
 Nadboran sodu
@@ -99454,6 +99691,9 @@ Perfluorobromooktan
  </bondArray>
 </molecule>
 
+Kwas podbromawy
+Error: Failed to convert Kwas podbromawy HOBr to CML
+
 Kwas bromowy
 <?xml version="1.0"?>
 <molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
@@ -99661,6 +99901,9 @@ Bromoform
  </bondArray>
 </molecule>
 
+Błękit bromofenolowy
+Error: Failed to convert Błękit bromofenolowy C1=CC=C2C(=C1)C(OS2(=O)=O)(C3=CC(=C to CML
+
 Zieleń bromokrezolowa
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -99773,6 +100016,18 @@ Bromek hafnu(IV)
  </bondArray>
 </molecule>
 
+Bromek neptunu(IV)
+<?xml version="1.0"?>
+<molecule formalCharge="-4" spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Br" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a2" elementType="Br" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a3" elementType="Br" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a4" elementType="Br" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a5" elementType="Np" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Wodorotlenek cezu
 <?xml version="1.0"?>
 <molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
@@ -99801,6 +100056,16 @@ Węglan cezu
   <bond atomRefs2="a1 a3" order="1"/>
   <bond atomRefs2="a1 a4" order="1"/>
  </bondArray>
+</molecule>
+
+Tlenek cezu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a2" elementType="Cs" formalCharge="1" hydrogenCount="0"/>
+  <atom id="a3" elementType="Cs" formalCharge="1" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Kwas klofibrowy
@@ -101154,6 +101419,15 @@ Nadchloran potasu
  </bondArray>
 </molecule>
 
+Chlorek litu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Li" formalCharge="1" hydrogenCount="0"/>
+  <atom id="a2" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Nadchloran litu
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -101199,6 +101473,15 @@ Nadchloran magnezu
   <bond atomRefs2="a7 a9" order="2"/>
   <bond atomRefs2="a7 a10" order="2"/>
  </bondArray>
+</molecule>
+
+Chlorek rubidu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a2" elementType="Rb" formalCharge="1" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Chlorek talu(I)
@@ -101918,6 +102201,16 @@ Chlorek platyny(II)
  </bondArray>
 </molecule>
 
+Chlorek radu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Ra" formalCharge="2" hydrogenCount="0"/>
+  <atom id="a2" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a3" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Chlorek sulfurylu
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -101950,6 +102243,16 @@ Chlorek tionylu
   <bond atomRefs2="a2 a3" order="1"/>
   <bond atomRefs2="a2 a4" order="1"/>
  </bondArray>
+</molecule>
+
+Chlorek strontu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a2" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a3" elementType="Sr" formalCharge="2" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Sukraloza
@@ -102551,6 +102854,19 @@ Chlorek cyrkonu(IV)
  </bondArray>
 </molecule>
 
+Chlorek platyny(IV)
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Pt" formalCharge="2" hydrogenCount="0"/>
+  <atom id="a2" elementType="Pt" formalCharge="2" hydrogenCount="0"/>
+  <atom id="a3" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a4" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a5" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a6" elementType="Cl" formalCharge="-1" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Dichlorodifenylotrichloroetan
 <?xml version="1.0"?>
 <molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
@@ -102911,6 +103227,17 @@ Chlordan
  </bondArray>
 </molecule>
 
+Fluorek chromu(III) [Cr+2].[F-].[F-].[F-],
+<?xml version="1.0"?>
+<molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Cr" formalCharge="3" hydrogenCount="0"/>
+  <atom id="a2" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a3" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a4" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Tlenek chromu(VI)
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -103031,6 +103358,9 @@ Tlenek cyny
  </bondArray>
 </molecule>
 
+Stearynian cynku
+Error: Failed to convert Stearynian cynku Zn+2].[O-]C(=O)CCCCCCCCCCCCCCCCC.[O-]C(=O)CCCCCCCCCCCCCCCCC to CML
+
 Octan cynku
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -103054,6 +103384,23 @@ Octan cynku
   <bond atomRefs2="a6 a8" order="2"/>
  </bondArray>
 </molecule>
+
+Kalamina
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a2" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a3" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a4" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a5" elementType="Fe" formalCharge="3" hydrogenCount="0"/>
+  <atom id="a6" elementType="Fe" formalCharge="3" hydrogenCount="0"/>
+  <atom id="a7" elementType="Zn" formalCharge="2" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
+Tlenek cynku
+Error: Failed to convert Tlenek cynku Zn=O to CML
 
 Tellurek cynku
 <?xml version="1.0"?>
@@ -103749,6 +104096,15 @@ Fluorofosforan sodu
  </bondArray>
 </molecule>
 
+Fluorek sodu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a2" elementType="Na" formalCharge="1" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Diflunizal
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -103954,6 +104310,16 @@ Fluorek tionylu
  </bondArray>
 </molecule>
 
+Fluorek strontu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a2" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a3" elementType="Sr" formalCharge="2" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Difluorek radonu
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -103966,6 +104332,17 @@ Difluorek radonu
   <bond atomRefs2="a1 a2" order="1"/>
   <bond atomRefs2="a2 a3" order="1"/>
  </bondArray>
+</molecule>
+
+Fluorek złota(III)
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Au" formalCharge="3" hydrogenCount="0"/>
+  <atom id="a2" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a3" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a4" elementType="F" formalCharge="-1" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Flutykazon
@@ -105842,6 +106219,15 @@ Fityna
  </bondArray>
 </molecule>
 
+
+<?xml version="1.0"?>
+<molecule formalCharge="4" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Ca" formalCharge="2" hydrogenCount="0"/>
+  <atom id="a2" elementType="Ca" formalCharge="2" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Difosforan żelaza(III)
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -105906,6 +106292,15 @@ Difosforan żelaza(III)
  </bondArray>
 </molecule>
 
+Wodorotlenek fransu
+<?xml version="1.0"?>
+<molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Fr" formalCharge="1" hydrogenCount="0"/>
+  <atom id="a2" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+ </atomArray>
+</molecule>
+
 Trimetylogal
 <?xml version="1.0"?>
 <molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
@@ -105920,6 +106315,16 @@ Trimetylogal
   <bond atomRefs2="a2 a3" order="1"/>
   <bond atomRefs2="a2 a4" order="1"/>
  </bondArray>
+</molecule>
+
+Germanek magnezu
+<?xml version="1.0"?>
+<molecule formalCharge="4" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Mg" formalCharge="2" hydrogenCount="0"/>
+  <atom id="a2" elementType="Mg" formalCharge="2" hydrogenCount="0"/>
+  <atom id="a3" elementType="Ge" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Siarczan glinu potasu
@@ -106193,6 +106598,9 @@ Jodometan
   <bond atomRefs2="a1 a2" order="1"/>
  </bondArray>
 </molecule>
+
+Jodowodór
+Error: Failed to convert Jodowodór HI to CML
 
 Kwas podjodawy
 <?xml version="1.0"?>
@@ -106517,6 +106925,16 @@ Stearynian kadmu
  </bondArray>
 </molecule>
 
+Wodorotlenek kadmu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a2" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a3" elementType="Cd" formalCharge="2" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Tlenek kiuru(IV)
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -106529,6 +106947,15 @@ Tlenek kiuru(IV)
   <bond atomRefs2="a1 a2" order="2"/>
   <bond atomRefs2="a1 a3" order="2"/>
  </bondArray>
+</molecule>
+
+Tlenek kobaltu(II)
+<?xml version="1.0"?>
+<molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Co" formalCharge="2" hydrogenCount="0"/>
+  <atom id="a2" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Trimetylosilanol
@@ -106764,6 +107191,16 @@ Molibdenian litu
   <bond atomRefs2="a4 a6" order="2"/>
   <bond atomRefs2="a4 a7" order="1"/>
  </bondArray>
+</molecule>
+
+Tlenek litu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Li" formalCharge="1" hydrogenCount="0"/>
+  <atom id="a2" elementType="Li" formalCharge="1" hydrogenCount="0"/>
+  <atom id="a3" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Siarczan litu
@@ -107098,6 +107535,16 @@ Nadmanganian wapnia
  </bondArray>
 </molecule>
 
+Wodorotlenek manganu(II)
+<?xml version="1.0"?>
+<molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a2" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a3" elementType="Mn" formalCharge="2" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Kwas nadmanganowy
 <?xml version="1.0"?>
 <molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
@@ -107148,6 +107595,18 @@ Tlenek manganu(II)
  </bondArray>
 </molecule>
 
+Tytanian manganu(II)
+<?xml version="1.0"?>
+<molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a2" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a3" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a4" elementType="Ti" formalCharge="4" hydrogenCount="0"/>
+  <atom id="a5" elementType="Mn" formalCharge="2" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Siarczan manganu(II)
 <?xml version="1.0"?>
 <molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
@@ -107185,6 +107644,9 @@ Tlenek manganu(III)
  </bondArray>
 </molecule>
 
+Tlenek manganu(VII)
+Error: Failed to convert Tlenek manganu(VII) O=(O=)(O=)MnOMn(=O)(=O)=O to CML
+
 Węglan miedzi(II)
 <?xml version="1.0"?>
 <molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
@@ -107200,6 +107662,15 @@ Węglan miedzi(II)
   <bond atomRefs2="a1 a3" order="1"/>
   <bond atomRefs2="a1 a4" order="1"/>
  </bondArray>
+</molecule>
+
+Tlenek miedzi(II)
+<?xml version="1.0"?>
+<molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a2" elementType="Cu" formalCharge="2" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Acetylenek miedzi(I)
@@ -107310,6 +107781,16 @@ Siarczek molibdenu(IV)
  </bondArray>
 </molecule>
 
+Wodorotlenek niklu(II)
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="Ni" formalCharge="2" hydrogenCount="0"/>
+  <atom id="a2" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a3" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+ </atomArray>
+</molecule>
+
 Tlenek niklu(II)
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -107339,6 +107820,18 @@ Siarczan niklu(II)
   <bond atomRefs2="a2 a4" order="2"/>
   <bond atomRefs2="a2 a5" order="1"/>
  </bondArray>
+</molecule>
+
+Tlenek niklu(III)
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a2" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a3" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a4" elementType="Ni" formalCharge="3" hydrogenCount="0"/>
+  <atom id="a5" elementType="Ni" formalCharge="3" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Tlenek niobu(V)
@@ -107434,6 +107927,16 @@ Tetraetyloołów
   <bond atomRefs2="a3 a8" order="1"/>
   <bond atomRefs2="a8 a9" order="1"/>
  </bondArray>
+</molecule>
+
+Wodorotlenek ołowiu(II)
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a2" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a3" elementType="Pb" formalCharge="2" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Ditlenek ołowiu
@@ -107640,6 +108143,15 @@ Mrówczan potasu
   <bond atomRefs2="a1 a3" order="1"/>
   <bond atomRefs2="a3 a4" order="1"/>
  </bondArray>
+</molecule>
+
+Wodorek potasu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="H" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a2" elementType="K" formalCharge="1" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Adypinian potasu
@@ -107918,6 +108430,16 @@ Wodorotlenek rubidu
  <bondArray>
   <bond atomRefs2="a1 a2" order="1"/>
  </bondArray>
+</molecule>
+
+Tlenek rubidu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a2" elementType="Rb" formalCharge="1" hydrogenCount="0"/>
+  <atom id="a3" elementType="Rb" formalCharge="1" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Kwas selenawy
@@ -110201,6 +110723,16 @@ Szczawian strontu
  </bondArray>
 </molecule>
 
+Wodorotlenek strontu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a2" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a3" elementType="Sr" formalCharge="2" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Stearynian sodu
 <?xml version="1.0"?>
 <molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
@@ -110524,6 +111056,15 @@ Sorbinian sodu
  </bondArray>
 </molecule>
 
+Wodorotlenek sodu
+<?xml version="1.0"?>
+<molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-1" hydrogenCount="1"/>
+  <atom id="a2" elementType="Na" formalCharge="1" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Winian sodu
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -110584,6 +111125,16 @@ Adypinian sodu
   <bond atomRefs2="a10 a11" order="1"/>
   <bond atomRefs2="a9 a12" order="2"/>
  </bondArray>
+</molecule>
+
+Tlenek sodu
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a2" elementType="Na" formalCharge="1" hydrogenCount="0"/>
+  <atom id="a3" elementType="Na" formalCharge="1" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Nadtlenek sodu
@@ -110695,6 +111246,22 @@ Kwas nadtechnetowy
   <bond atomRefs2="a2 a4" order="2"/>
   <bond atomRefs2="a2 a5" order="2"/>
  </bondArray>
+</molecule>
+
+Tlenek technetu(VII)
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a2" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a3" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a4" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a5" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a6" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a7" elementType="O" formalCharge="-2" hydrogenCount="0"/>
+  <atom id="a8" elementType="Tc" formalCharge="7" hydrogenCount="0"/>
+  <atom id="a9" elementType="Tc" formalCharge="7" hydrogenCount="0"/>
+ </atomArray>
 </molecule>
 
 Anetol
@@ -110853,6 +111420,9 @@ Karwakrol
   <bond atomRefs2="a3 a11" order="1"/>
  </bondArray>
 </molecule>
+
+Tujon C[C@@H]([C@@H](C2)[C@]2([C@@H](C)C)C1)C1=O –
+Error: Failed to convert Tujon C[C@@H]([C@@H](C2)[C@]2([C@@H](C)C)C1)C1=O – β-tujon to CML
 
 Kamfora
 <?xml version="1.0"?>
@@ -114252,6 +114822,9 @@ Aldehyd benzoesowy
  </bondArray>
 </molecule>
 
+Krezol
+Error: Failed to convert Krezol </i>(.*?)<i> to CML
+
 Alkohol benzylowy
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -114622,6 +115195,14 @@ Tlenek wapnia
  </bondArray>
 </molecule>
 
+Woda
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="O" hydrogenCount="2"/>
+ </atomArray>
+</molecule>
+
 Woda trytowa
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -114635,6 +115216,9 @@ Woda trytowa
   <bond atomRefs2="a2 a3" order="1"/>
  </bondArray>
 </molecule>
+
+Tlenek tytanu(II)
+Error: Failed to convert Tlenek tytanu(II) O=Ti to CML
 
 Safrol
 <?xml version="1.0"?>
@@ -124127,6 +124711,9 @@ Kwas oleanolowy
  </bondArray>
 </molecule>
 
+Kwas ursolowy CC1CCC2(CCC3(C(=CCC4C3(CCC5C4
+Error: Failed to convert Kwas ursolowy CC1CCC2(CCC3(C(=CCC4C3(CCC5C4 (CCC(C5(C)C)O)C)C)C2C1C)C)C(=O)O to CML
+
 Octan tokoferylu
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -125831,6 +126418,9 @@ Alkohol sinapinylowy
  </bondArray>
 </molecule>
 
+Chinhydron
+Error: Failed to convert Chinhydron C1=CC(=O)C=CC1=O,C1=CC(=CC=C1O)O to CML
+
 Sorbinian wapnia
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -127146,6 +127736,9 @@ Antracymycyna
   <bond atomRefs2="a7 a29" order="1"/>
  </bondArray>
 </molecule>
+
+Tymoloftaleina
+Error: Failed to convert Tymoloftaleina CC1=CC(=C(C=C1C2(C3=CC=CC=C3C(=O)O to CML
 
 Kwas szczawiowy
 <?xml version="1.0"?>
@@ -131119,6 +131712,9 @@ Ksyloza
  </bondArray>
 </molecule>
 
+Arabinoza
+Error: Failed to convert Arabinoza C([C@@H]([C@@H]([C@H](C=O)O)O)O)O< to CML
+
 Liksoza
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -131760,6 +132356,9 @@ Kemferol
   <bond atomRefs2="a3 a21" order="1"/>
  </bondArray>
 </molecule>
+
+Cyjanidyna C1=CC(=C(C=C1C2=
+Error: Failed to convert Cyjanidyna C1=CC(=C(C=C1C2= C(C=C3C(=CC(=CC3=[O+]2)O)O)O)O)O to CML
 
 Aurantynidyna
 <?xml version="1.0"?>
@@ -134154,6 +134753,9 @@ Arbutyna
  </bondArray>
 </molecule>
 
+Salicyna
+Error: Failed to convert Salicyna C1=CC=C(C(=C1)CO)O[C@H]2[C@@H] to CML
+
 Kwercetyna
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -135606,6 +136208,9 @@ Kwas elagowy
  </bondArray>
 </molecule>
 
+Mirycetyna Oc1cc(O)c2c(=O)c(O)c
+Error: Failed to convert Mirycetyna Oc1cc(O)c2c(=O)c(O)c (oc2c1)c3cc(O)c(O)c(O)c3 to CML
+
 Bilobalid
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -136980,6 +137585,9 @@ Rezynyferatoksyna
  </bondArray>
 </molecule>
 
+Jonomycyna C[C@H](CCC(=O)[O-])C[C@H](C)C[C@H](C)C(=O)/C=C(/[C@H](C)C[C@H](C)C/C=C/
+Error: Failed to convert Jonomycyna C[C@H](CCC(=O)[O-])C[C@H](C)C[C@H](C)C(=O)/C=C(/[C@H](C)C[C@H](C)C/C=C/ [C@@H](C)[C@H]([C@@H](C)[C@H](C[C@@H]1CC[C@@](O1)(C)[C@H]2CC[C@@](O2)(C)[C@@H](C)O)O)O)\[O-].[Ca+2] to CML
+
 Sambubioza
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -137709,6 +138317,9 @@ Laktoza
  </bondArray>
 </molecule>
 
+Maltoza
+Error: Failed to convert Maltoza C(C1C(C(C(C(O1)OC2C(O to CML
+
 Celobioza
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -138026,6 +138637,9 @@ Gencjobioza
   <bond atomRefs2="a1 a23" order="1"/>
  </bondArray>
 </molecule>
+
+
+Error: Failed to convert  O)O)O)O)O)O)O)O to CML
 
 Soforoza
 <?xml version="1.0"?>
@@ -139802,6 +140416,9 @@ Nonaktyna
   <bond atomRefs2="a9 a52" order="1"/>
  </bondArray>
 </molecule>
+
+Kwas karminowy
+Error: Failed to convert Kwas karminowy CC1=C2C(=CC(=C1C(=O)O)O)C(=O)C3= to CML
 
 Irydyna
 <?xml version="1.0"?>
@@ -142098,6 +142715,16 @@ Sukcynoglikan
  </bondArray>
 </molecule>
 
+Wodorek wapnia
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="H" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a2" elementType="H" formalCharge="-1" hydrogenCount="0"/>
+  <atom id="a3" elementType="Ca" formalCharge="2" hydrogenCount="0"/>
+ </atomArray>
+</molecule>
+
 Etyn
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -142165,6 +142792,14 @@ Cyklopropen
   <bond atomRefs2="a2 a3" order="2"/>
   <bond atomRefs2="a1 a3" order="1"/>
  </bondArray>
+</molecule>
+
+Metan
+<?xml version="1.0"?>
+<molecule xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="C" hydrogenCount="4"/>
+ </atomArray>
 </molecule>
 
 Etan
@@ -143634,6 +144269,12 @@ Duren
  </bondArray>
 </molecule>
 
+Pentacen
+Error: Failed to convert Pentacen c45cc3cc2cc1ccc to CML
+
+
+Error: Failed to convert  cc1cc2cc3cc4cccc5 to CML
+
 Picen
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -144572,6 +145213,9 @@ Dodekan
   <bond atomRefs2="a11 a12" order="1"/>
  </bondArray>
 </molecule>
+
+Rubren c34c(c7ccccc7)c2c(c8ccccc8)c1ccccc1
+Error: Failed to convert Rubren c34c(c7ccccc7)c2c(c8ccccc8)c1ccccc1 c(c6ccccc6)c2c(c5ccccc5)c3cccc4 to CML
 
 Estran
 <?xml version="1.0"?>

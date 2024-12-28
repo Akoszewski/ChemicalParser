@@ -1,11 +1,23 @@
 Bromek aktynu(III)
-fail: Bromek aktynu(III) [Br-].[Br-].[Br-].[Ac]
+3 x Br(0, 0, 0)
+1 x Ac(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Chlorek aktynu(III)
-fail: Chlorek aktynu(III) [Cl-].[Cl-].[Cl-].[Ac]
+3 x Cl(0, 0, 0)
+1 x Ac(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Tlenek aktynu(III)
-fail: Tlenek aktynu(III) [O-2].[O-2].[O-2].[Ac].[Ac]
+3 x O(0, 0, 0)
+2 x Ac(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Antymonian megluminy
 7 x C(4, 0, 0)
@@ -30,10 +42,20 @@ Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Kwas antymonawy
-fail: Kwas antymonawy [OH-].[OH-].[OH-].[Sb+3]
+3 x O(1, 0, 0)
+1 x Sb(0, 0, 0)
+3 x H(1, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Kwas fluoroantymonowy
-fail: Kwas fluoroantymonowy [H+].[F-].[F-].[F-].[F-].[F-].[F-].[Sb]
+1 x H(0, 0, 0)
+6 x F(0, 0, 0)
+1 x Sb(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Jodek siarczek antymonu
 1 x I(1, 0, 0)
@@ -84,7 +106,11 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Wodorek argonu
-fail: Wodorek argonu [ArH+]
+1 x Ar(1, 0, 0)
+1 x H(1, 0, 0)
+Wiazania pojedyncze: 1
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Arsenian srebra
 3 x O(1, 0, 0)
@@ -96,7 +122,11 @@ Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Pentachlorek arsenu
-fail: Pentachlorek arsenu [Cl-].[Cl-].[Cl-].[Cl-].[Cl-].[As+5]
+5 x Cl(0, 0, 0)
+1 x As(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Wodoroarsenin miedzi(II)
 1 x O(2, 0, 0)
@@ -257,7 +287,11 @@ Wiazania podwojne: 8
 Wiazania potrojne: 0
 
 Pentasiarczek diarsenu
-fail: Pentasiarczek diarsenu [S-2].[S-2].[S-2].[S-2].[S-2].[As+5].[As+5]
+5 x S(0, 0, 0)
+2 x As(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Selenek diarsenu
 2 x As(1, 0, 0)
@@ -304,7 +338,11 @@ Wiazania podwojne: 16
 Wiazania potrojne: 0
 
 Astatowodór
-fail: Astatowodór [AtH]
+1 x At(1, 0, 0)
+1 x H(1, 0, 0)
+Wiazania pojedyncze: 1
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Piorunian srebra
 1 x C(0, 0, 1)
@@ -346,7 +384,12 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Bromek amonu
-fail: Bromek amonu [NH4+].[Br-]
+1 x N(4, 0, 0)
+1 x Br(0, 0, 0)
+4 x H(1, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 4-Metylotioamfetamina
 4 x C(4, 0, 0)
@@ -1915,7 +1958,7 @@ Wiazania podwojne: 8
 Wiazania potrojne: 0
 
 Kwas domoikowy
-fail: Kwas domoikowy C[C@H](/C=C/C=C(/C)\[C@H]1CN[C@@H]
+Error: Failed to convert Kwas domoikowy C[C@H](/C=C/C=C(/C)\[C@H]1CN[C@@H] to CML
 
 Meptazynol
 9 x C(4, 0, 0)
@@ -2307,10 +2350,10 @@ Wiazania podwojne: 8
 Wiazania potrojne: 0
 
 Piperyna
-fail: Piperyna O=C(/C=C/C=C/C2=CC=C
+Error: Failed to convert Piperyna O=C(/C=C/C=C/C2=CC=C to CML
 
 
-fail:  (OCO3)C3=C2)N1CCCCC1
+Error: Failed to convert  (OCO3)C3=C2)N1CCCCC1 to CML
 
 Hydromorfon
 10 x C(4, 0, 0)
@@ -2724,7 +2767,7 @@ Wiazania podwojne: 14
 Wiazania potrojne: 0
 
 Oripawina CN1CCC23C4C(=CC=C2
-fail: Oripawina CN1CCC23C4C(=CC=C2 C1CC5=C3C(=C(C=C5)O)O4)OC
+Error: Failed to convert Oripawina CN1CCC23C4C(=CC=C2 C1CC5=C3C(=C(C=C5)O)O4)OC to CML
 
 Duloksetyna
 4 x C(4, 0, 0)
@@ -3108,7 +3151,7 @@ Wiazania podwojne: 14
 Wiazania potrojne: 0
 
 Tebaina
-fail: Tebaina CN1CCC23C4C(=CC=C2C1CC5=C3C
+Error: Failed to convert Tebaina CN1CCC23C4C(=CC=C2C1CC5=C3C to CML
 
 Boldyna
 7 x C(4, 0, 0)
@@ -3916,7 +3959,7 @@ Wiazania podwojne: 14
 Wiazania potrojne: 0
 
 Narkotyna
-fail: Narkotyna CN1CCC2=CC3=C(C(=C2C1C4C5=C
+Error: Failed to convert Narkotyna CN1CCC2=CC3=C(C(=C2C1C4C5=C to CML
 
 Nebiwolol
 10 x C(4, 0, 0)
@@ -4625,7 +4668,7 @@ Wiazania podwojne: 18
 Wiazania potrojne: 0
 
 
-fail:  CO)O)N)O
+Error: Failed to convert  CO)O)N)O to CML
 
 Epirubicyna
 12 x C(4, 0, 0)
@@ -7268,7 +7311,13 @@ Wiazania podwojne: 0
 Wiazania potrojne: 2
 
 Amidochlorek rtęci(II)
-fail: Amidochlorek rtęci(II) [NH2-].[Cl-].[Hg+2]
+1 x N(2, 0, 0)
+1 x Cl(0, 0, 0)
+1 x Hg(0, 0, 0)
+2 x H(1, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Trijodek azotu
 3 x I(1, 0, 0)
@@ -8978,7 +9027,7 @@ Wiazania podwojne: 14
 Wiazania potrojne: 0
 
 Kwas lizergowy
-fail: Kwas lizergowy CN1C[C@H](C(O)=O)C=C2[C@@]([H])CC3=CNC4=CC=CC2=C34
+Error: Failed to convert Kwas lizergowy CN1C[C@H](C(O)=O)C=C2[C@@]([H])CC3=CNC4=CC=CC2=C34 to CML
 
 Febuksostat
 5 x C(4, 0, 0)
@@ -9853,7 +9902,7 @@ Wiazania podwojne: 30
 Wiazania potrojne: 0
 
 Pąs 6R OC1=C(N=N
-fail: Pąs 6R OC1=C(N=N C3=C(C=CC=C4)C4=CC=C3)C2=C(C=C(S(=O)([O-])=O)C=C2S(=O)([O-])=O)C=C1
+Error: Failed to convert Pąs 6R OC1=C(N=N C3=C(C=CC=C4)C4=CC=C3)C2=C(C=C(S(=O)([O-])=O)C=C2S(=O)([O-])=O)C=C1 to CML
 
 Ketazolam
 1 x Cl(1, 0, 0)
@@ -10311,7 +10360,7 @@ Wiazania podwojne: 18
 Wiazania potrojne: 0
 
 Tetracyklina
-fail: Tetracyklina C1[C@@H]2[C@@](C(=C3C(c4c(cccc4[C@@]([C@@H]13)
+Error: Failed to convert Tetracyklina C1[C@@H]2[C@@](C(=C3C(c4c(cccc4[C@@]([C@@H]13) to CML
 
 Oksytetracyklina
 9 x C(4, 0, 0)
@@ -11252,7 +11301,7 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Pankuronium
-fail: Pankuronium CC(=O)OC1CC2CCC3C(C2(CC1[N+]4(CCCCC4)C)C)
+Error: Failed to convert Pankuronium CC(=O)OC1CC2CCC3C(C2(CC1[N+]4(CCCCC4)C)C) to CML
 
 Błękit brylantowy FCF
 6 x C(4, 0, 0)
@@ -11631,7 +11680,7 @@ Wiazania podwojne: 6
 Wiazania potrojne: 0
 
 Mepartrycyna
-fail: Mepartrycyna CC1C=CC=CC=CC=CC=CC=CC=CC(CC2C(C(CC(O2)CC(CC(CC(CC(CC(=O)CC(CC(=O)OC1C(C)CCC(CC(=O)C3=CC=C(C=C3)NC)O)O)O)O)O)O)O)O)C(=O)OC)OC4C(C(C(C(O4)C)O)N)O
+Error: Failed to convert Mepartrycyna CC1C=CC=CC=CC=CC=CC=CC=CC(CC2C(C(CC(O2)CC(CC(CC(CC(CC(=O)CC(CC(=O)OC1C(C)CCC(CC(=O)C3=CC=C(C=C3)NC)O)O)O)O)O)O)O)O)C(=O)OC)OC4C(C(C(C(O4)C)O)N)O to CML
 
 Cisatrakurium
 27 x C(4, 0, 0)
@@ -13267,7 +13316,7 @@ Wiazania podwojne: 14
 Wiazania potrojne: 0
 
 Pantoprazol
-fail: Pantoprazol COC1=C(C(=NC=C1)CS(=O)C2=NC3=C
+Error: Failed to convert Pantoprazol COC1=C(C(=NC=C1)CS(=O)C2=NC3=C to CML
 
 Indapamid
 3 x C(4, 0, 0)
@@ -13483,7 +13532,7 @@ Wiazania podwojne: 14
 Wiazania potrojne: 0
 
 Mirtazapina
-fail: Mirtazapina </i>(.*?)<i>
+Error: Failed to convert Mirtazapina </i>(.*?)<i> to CML
 
 Omeprazol
 12 x C(2, 1, 0)
@@ -15388,7 +15437,7 @@ Wiazania podwojne: 16
 Wiazania potrojne: 0
 
 Inozynian disodowy C1=NC(=O)C2=C(N1)N(C=N2)C3C(C(C(O3)COP(=O)
-fail: Inozynian disodowy C1=NC(=O)C2=C(N1)N(C=N2)C3C(C(C(O3)COP(=O) ([O-])[O-])O)O.[Na+].[Na+]
+Error: Failed to convert Inozynian disodowy C1=NC(=O)C2=C(N1)N(C=N2)C3C(C(C(O3)COP(=O) ([O-])[O-])O)O.[Na+].[Na+] to CML
 
 Inozyna
 5 x C(2, 1, 0)
@@ -16577,7 +16626,7 @@ Wiazania podwojne: 18
 Wiazania potrojne: 0
 
 Kompleks miedziowy chlorofilu
-fail: Kompleks miedziowy chlorofilu C=CC3=C(C)C4=CC(C(C)C8CCC([O-])=O)=[N@]2C8=C(CC([O-])=O)C1=C(C([O-])=O)C(C)=C7N1
+Error: Failed to convert Kompleks miedziowy chlorofilu C=CC3=C(C)C4=CC(C(C)C8CCC([O-])=O)=[N@]2C8=C(CC([O-])=O)C1=C(C([O-])=O)C(C)=C7N1 to CML
 
 Manidypina
 11 x C(4, 0, 0)
@@ -16625,7 +16674,7 @@ Wiazania podwojne: 38
 Wiazania potrojne: 0
 
 Ryfampicyna
-fail: Ryfampicyna OC1=C(/C=N/N2CCN(C)CC2)C(NC(/C(C)=C\C=C\[C@H](C)C(O)
+Error: Failed to convert Ryfampicyna OC1=C(/C=N/N2CCN(C)CC2)C(NC(/C(C)=C\C=C\[C@H](C)C(O) to CML
 
 Winorelbina
 24 x C(4, 0, 0)
@@ -17230,7 +17279,7 @@ Wiazania podwojne: 14
 Wiazania potrojne: 0
 
 Bufilina
-fail: Bufilina CC(C)(CO)N.CN1C2=C(C(=O)N(C1=O)C)NC=N
+Error: Failed to convert Bufilina CC(C)(CO)N.CN1C2=C(C(=O)N(C1=O)C)NC=N to CML
 
 Prontosil
 12 x C(2, 1, 0)
@@ -17359,7 +17408,7 @@ Wiazania podwojne: 16
 Wiazania potrojne: 0
 
 DAPI C1=CC(=CC=C1C2=CC3=C(N2)C=C(C
-fail: DAPI C1=CC(=CC=C1C2=CC3=C(N2)C=C(C =C3)C(=N)N)C(=N)N
+Error: Failed to convert DAPI C1=CC(=CC=C1C2=CC3=C(N2)C=C(C =C3)C(=N)N)C(=N)N to CML
 
 Cefiksym
 12 x C(2, 1, 0)
@@ -17603,7 +17652,7 @@ Wiazania podwojne: 18
 Wiazania potrojne: 0
 
 Paromomycyna
-fail: Paromomycyna NC[C@@H]1O[C@H](O[C@@H]2[C@@H](CO)O[C@@H]
+Error: Failed to convert Paromomycyna NC[C@@H]1O[C@H](O[C@@H]2[C@@H](CO)O[C@@H] to CML
 
 Afatynib
 7 x C(4, 0, 0)
@@ -18173,7 +18222,7 @@ Wiazania podwojne: 18
 Wiazania potrojne: 0
 
 Zopiklon
-fail: Zopiklon CN1CCN(CC1)C(=O)OC2C3=NC=CN=C3C
+Error: Failed to convert Zopiklon CN1CCN(CC1)C(=O)OC2C3=NC=CN=C3C to CML
 
 Cefamandol
 6 x C(4, 0, 0)
@@ -18189,7 +18238,7 @@ Wiazania podwojne: 18
 Wiazania potrojne: 0
 
 
-fail:  (=O)O
+Error: Failed to convert  (=O)O to CML
 
 Cefdytoren
 5 x C(4, 0, 0)
@@ -18873,7 +18922,7 @@ Wiazania podwojne: 24
 Wiazania potrojne: 0
 
 3-Hydroksy-3-metyloglutarylokoenzym A
-fail: 3-Hydroksy-3-metyloglutarylokoenzym A O=C(O)C[C@@](O)(C)CC(=O)SCCNC(=O)CCNC(=O)[C@H](O)C(C)(C)COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n2cnc1c(ncnc12)N)[C@H](O)[C@@H]3OP(=O)(O)ONCCC(=O)NCCS)O
+Error: Failed to convert 3-Hydroksy-3-metyloglutarylokoenzym A O=C(O)C[C@@](O)(C)CC(=O)SCCNC(=O)CCNC(=O)[C@H](O)C(C)(C)COP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n2cnc1c(ncnc12)N)[C@H](O)[C@@H]3OP(=O)(O)ONCCC(=O)NCCS)O to CML
 
 Nilotynib
 3 x C(4, 0, 0)
@@ -19032,7 +19081,7 @@ Wiazania podwojne: 22
 Wiazania potrojne: 0
 
 Ceftobiprol
-fail: Ceftobiprol C1CNCC1N2CCC(=CC3=C(N4C(C(C4=O)NC(=O)C(=C5NSC(=N5)N)N=O)SC3)C(=O)O)C2=OCCNC1
+Error: Failed to convert Ceftobiprol C1CNCC1N2CCC(=CC3=C(N4C(C(C4=O)NC(=O)C(=C5NSC(=N5)N)N=O)SC3)C(=O)O)C2=OCCNC1 to CML
 
 Fosamil ceftaroliny
 7 x C(4, 0, 0)
@@ -19494,7 +19543,7 @@ Wiazania podwojne: 32
 Wiazania potrojne: 0
 
 Terlipresyna C1CC(N(C1)C(=O)C2CSSCC(C(=O)NC(C(=O) NC(C(=O)NC(C(=O)NC(C(=O)N2)CC(=O)N)CCC(=O)N)CC3=CC=CC=C3)CC4=CC=C(C=C4) O)NC(=O)CNC(=O)CNC(=O)CN)C(=O)NC(CC
-fail: Terlipresyna C1CC(N(C1)C(=O)C2CSSCC(C(=O)NC(C(=O) NC(C(=O)NC(C(=O)NC(C(=O)N2)CC(=O)N)CCC(=O)N)CC3=CC=CC=C3)CC4=CC=C(C=C4) O)NC(=O)CNC(=O)CNC(=O)CN)C(=O)NC(CC CCN)C(=O)NCC(=O)N
+Error: Failed to convert Terlipresyna C1CC(N(C1)C(=O)C2CSSCC(C(=O)NC(C(=O) NC(C(=O)NC(C(=O)NC(C(=O)N2)CC(=O)N)CCC(=O)N)CC3=CC=CC=C3)CC4=CC=C(C=C4) O)NC(=O)CNC(=O)CNC(=O)CN)C(=O)NC(CC CCN)C(=O)NCC(=O)N to CML
 
 Błękit alcjański
 20 x C(4, 0, 0)
@@ -19637,7 +19686,12 @@ Wiazania podwojne: 156
 Wiazania potrojne: 0
 
 Wodorotlenek baru
-fail: Wodorotlenek baru [OH-].[OH-].[Ba+2]
+2 x O(1, 0, 0)
+1 x Ba(0, 0, 0)
+2 x H(1, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Boran baru
 2 x B(1, 1, 0)
@@ -19674,13 +19728,21 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Bromek berylu
-fail: Bromek berylu [Be+2].[Br−].[Br−]
+Error: Failed to convert Bromek berylu [Be+2].[Br−].[Br−] to CML
 
 Wodorek berylu
-fail: Wodorek berylu [BeH2]
+1 x Be(2, 0, 0)
+2 x H(1, 0, 0)
+Wiazania pojedyncze: 2
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Jodek berylu
-fail: Jodek berylu [Be+2].[I-].[I-]
+1 x Be(0, 0, 0)
+2 x I(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Kseroform
 18 x C(2, 1, 0)
@@ -19766,7 +19828,12 @@ Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Borowodorek litu
-fail: Borowodorek litu [Li+].[BH4-]
+1 x Li(0, 0, 0)
+1 x B(4, 0, 0)
+4 x H(1, 0, 0)
+Wiazania pojedyncze: 4
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Nadboran sodu
 2 x B(4, 0, 0)
@@ -19895,7 +19962,7 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Kwas podbromawy
-fail: Kwas podbromawy HOBr
+Error: Failed to convert Kwas podbromawy HOBr to CML
 
 Kwas bromowy
 1 x O(2, 0, 0)
@@ -19949,7 +20016,7 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Błękit bromofenolowy
-fail: Błękit bromofenolowy C1=CC=C2C(=C1)C(OS2(=O)=O)(C3=CC(=C
+Error: Failed to convert Błękit bromofenolowy C1=CC=C2C(=C1)C(OS2(=O)=O)(C3=CC(=C to CML
 
 Zieleń bromokrezolowa
 3 x C(4, 0, 0)
@@ -19979,7 +20046,11 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Bromek neptunu(IV)
-fail: Bromek neptunu(IV) [Br-].[Br-].[Br-].[Br-].[Np]
+4 x Br(0, 0, 0)
+1 x Np(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Wodorotlenek cezu
 1 x Cs(1, 0, 0)
@@ -19999,7 +20070,11 @@ Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Tlenek cezu
-fail: Tlenek cezu [O-2].[Cs+].[Cs+]
+1 x O(0, 0, 0)
+2 x Cs(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Kwas klofibrowy
 3 x C(4, 0, 0)
@@ -20457,7 +20532,11 @@ Wiazania podwojne: 6
 Wiazania potrojne: 0
 
 Chlorek litu
-fail: Chlorek litu [Li+].[Cl-]
+1 x Li(0, 0, 0)
+1 x Cl(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Nadchloran litu
 1 x Li(0, 0, 0)
@@ -20478,7 +20557,11 @@ Wiazania podwojne: 12
 Wiazania potrojne: 0
 
 Chlorek rubidu
-fail: Chlorek rubidu [Cl-].[Rb+]
+1 x Cl(0, 0, 0)
+1 x Rb(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Chlorek talu(I)
 1 x Cl(1, 0, 0)
@@ -20692,7 +20775,11 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Chlorek radu
-fail: Chlorek radu [Ra+2].[Cl-].[Cl-]
+1 x Ra(0, 0, 0)
+2 x Cl(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Chlorek sulfurylu
 2 x O(0, 1, 0)
@@ -20711,7 +20798,11 @@ Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Chlorek strontu
-fail: Chlorek strontu [Cl-].[Cl-].[Sr+2]
+2 x Cl(0, 0, 0)
+1 x Sr(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Sukraloza
 8 x O(2, 0, 0)
@@ -20888,7 +20979,11 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Chlorek platyny(IV)
-fail: Chlorek platyny(IV) [Pt+2].[Pt+2].[Cl-].[Cl-].[Cl-].[Cl-]
+2 x Pt(0, 0, 0)
+4 x Cl(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Dichlorodifenylotrichloroetan
 12 x C(2, 1, 0)
@@ -20975,7 +21070,11 @@ Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Fluorek chromu(III) [Cr+2].[F-].[F-].[F-],
-fail: Fluorek chromu(III) [Cr+2].[F-].[F-].[F-], [Cr+3].[F-].[F-].[F-]
+1 x Cr(0, 0, 0)
+3 x F(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Tlenek chromu(VI)
 3 x O(0, 1, 0)
@@ -21025,7 +21124,7 @@ Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Stearynian cynku
-fail: Stearynian cynku Zn+2].[O-]C(=O)CCCCCCCCCCCCCCCCC.[O-]C(=O)CCCCCCCCCCCCCCCCC
+Error: Failed to convert Stearynian cynku Zn+2].[O-]C(=O)CCCCCCCCCCCCCCCCC.[O-]C(=O)CCCCCCCCCCCCCCCCC to CML
 
 Octan cynku
 2 x C(4, 0, 0)
@@ -21039,10 +21138,15 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Kalamina
-fail: Kalamina [O-2].[O-2].[O-2].[O-2].[Fe+3].[Fe+3].[Zn+2]
+4 x O(0, 0, 0)
+2 x Fe(0, 0, 0)
+1 x Zn(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Tlenek cynku
-fail: Tlenek cynku Zn=O
+Error: Failed to convert Tlenek cynku Zn=O to CML
 
 Tellurek cynku
 1 x Zn(0, 1, 0)
@@ -21261,7 +21365,11 @@ Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Fluorek sodu
-fail: Fluorek sodu [F-].[Na+]
+1 x F(0, 0, 0)
+1 x Na(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Diflunizal
 13 x C(2, 1, 0)
@@ -21317,7 +21425,11 @@ Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Fluorek strontu
-fail: Fluorek strontu [F-].[F-].[Sr+2]
+2 x F(0, 0, 0)
+1 x Sr(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Difluorek radonu
 2 x F(1, 0, 0)
@@ -21327,7 +21439,11 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Fluorek złota(III)
-fail: Fluorek złota(III) [Au+3].[F-].[F-].[F-]
+1 x Au(0, 0, 0)
+3 x F(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Flutykazon
 16 x C(4, 0, 0)
@@ -21850,7 +21966,10 @@ Wiazania podwojne: 12
 Wiazania potrojne: 0
 
 
-fail:  [Ca+2].[Ca+2]
+2 x Ca(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Difosforan żelaza(III)
 12 x O(1, 0, 0)
@@ -21863,7 +21982,12 @@ Wiazania podwojne: 12
 Wiazania potrojne: 0
 
 Wodorotlenek fransu
-fail: Wodorotlenek fransu [Fr+].[OH-]
+1 x Fr(0, 0, 0)
+1 x O(1, 0, 0)
+1 x H(1, 0, 0)
+Wiazania pojedyncze: 1
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Trimetylogal
 3 x C(4, 0, 0)
@@ -21874,7 +21998,11 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Germanek magnezu
-fail: Germanek magnezu [Mg+2].[Mg+2].[Ge]
+2 x Mg(0, 0, 0)
+1 x Ge(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Siarczan glinu potasu
 4 x O(1, 0, 0)
@@ -21961,7 +22089,7 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Jodowodór
-fail: Jodowodór HI
+Error: Failed to convert Jodowodór HI to CML
 
 Kwas podjodawy
 1 x O(2, 0, 0)
@@ -22067,7 +22195,12 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Wodorotlenek kadmu
-fail: Wodorotlenek kadmu [OH-].[OH-].[Cd+2]
+2 x O(1, 0, 0)
+1 x Cd(0, 0, 0)
+2 x H(1, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Tlenek kiuru(IV)
 1 x Cm(0, 2, 0)
@@ -22077,7 +22210,11 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Tlenek kobaltu(II)
-fail: Tlenek kobaltu(II) [Co+2].[O-2]
+1 x Co(0, 0, 0)
+1 x O(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Trimetylosilanol
 3 x C(4, 0, 0)
@@ -22170,7 +22307,11 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Tlenek litu
-fail: Tlenek litu [Li+].[Li+].[O-2]
+2 x Li(0, 0, 0)
+1 x O(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Siarczan litu
 2 x Li(0, 0, 0)
@@ -22264,7 +22405,12 @@ Wiazania podwojne: 12
 Wiazania potrojne: 0
 
 Wodorotlenek manganu(II)
-fail: Wodorotlenek manganu(II) [OH-].[OH-].[Mn+2]
+2 x O(1, 0, 0)
+1 x Mn(0, 0, 0)
+2 x H(1, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Kwas nadmanganowy
 1 x O(1, 0, 0)
@@ -22291,7 +22437,12 @@ Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Tytanian manganu(II)
-fail: Tytanian manganu(II) [O-2].[O-2].[O-2].[Ti+4].[Mn+2]
+3 x O(0, 0, 0)
+1 x Ti(0, 0, 0)
+1 x Mn(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Siarczan manganu(II)
 2 x O(1, 0, 0)
@@ -22311,7 +22462,7 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Tlenek manganu(VII)
-fail: Tlenek manganu(VII) O=(O=)(O=)MnOMn(=O)(=O)=O
+Error: Failed to convert Tlenek manganu(VII) O=(O=)(O=)MnOMn(=O)(=O)=O to CML
 
 Węglan miedzi(II)
 1 x C(2, 1, 0)
@@ -22323,7 +22474,11 @@ Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Tlenek miedzi(II)
-fail: Tlenek miedzi(II) [O-2].[Cu+2]
+1 x O(0, 0, 0)
+1 x Cu(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Acetylenek miedzi(I)
 2 x C(0, 0, 1)
@@ -22377,7 +22532,12 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Wodorotlenek niklu(II)
-fail: Wodorotlenek niklu(II) [Ni+2].[OH-].[OH-]
+1 x Ni(0, 0, 0)
+2 x O(1, 0, 0)
+2 x H(1, 0, 0)
+Wiazania pojedyncze: 1
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Tlenek niklu(II)
 1 x O(0, 1, 0)
@@ -22396,7 +22556,11 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Tlenek niklu(III)
-fail: Tlenek niklu(III) [O-2].[O-2].[O-2].[Ni+3].[Ni+3]
+3 x O(0, 0, 0)
+2 x Ni(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Tlenek niobu(V)
 4 x O(0, 1, 0)
@@ -22436,7 +22600,12 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Wodorotlenek ołowiu(II)
-fail: Wodorotlenek ołowiu(II) [OH-].[OH-].[Pb+2]
+2 x O(1, 0, 0)
+1 x Pb(0, 0, 0)
+2 x H(1, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Ditlenek ołowiu
 2 x O(0, 1, 0)
@@ -22535,7 +22704,11 @@ Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Wodorek potasu
-fail: Wodorek potasu [H-].[K+]
+1 x H(0, 0, 0)
+1 x K(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Adypinian potasu
 2 x O(0, 1, 0)
@@ -22656,7 +22829,11 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Tlenek rubidu
-fail: Tlenek rubidu [O-2].[Rb+].[Rb+]
+1 x O(0, 0, 0)
+2 x Rb(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Kwas selenawy
 2 x O(2, 0, 0)
@@ -23366,7 +23543,12 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Wodorotlenek strontu
-fail: Wodorotlenek strontu [OH-].[OH-].[Sr+2]
+2 x O(1, 0, 0)
+1 x Sr(0, 0, 0)
+2 x H(1, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Stearynian sodu
 1 x Na(0, 0, 0)
@@ -23505,7 +23687,12 @@ Wiazania podwojne: 6
 Wiazania potrojne: 0
 
 Wodorotlenek sodu
-fail: Wodorotlenek sodu [OH-].[Na+]
+1 x O(1, 0, 0)
+1 x Na(0, 0, 0)
+1 x H(1, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Winian sodu
 2 x Na(0, 0, 0)
@@ -23531,7 +23718,11 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Tlenek sodu
-fail: Tlenek sodu [O-2].[Na+].[Na+]
+1 x O(0, 0, 0)
+2 x Na(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Nadtlenek sodu
 2 x O(1, 0, 0)
@@ -23578,7 +23769,11 @@ Wiazania podwojne: 6
 Wiazania potrojne: 0
 
 Tlenek technetu(VII)
-fail: Tlenek technetu(VII) [O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[Tc+7].[Tc+7]
+7 x O(0, 0, 0)
+2 x Tc(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Anetol
 2 x C(4, 0, 0)
@@ -23626,7 +23821,7 @@ Wiazania podwojne: 6
 Wiazania potrojne: 0
 
 Tujon C[C@@H]([C@@H](C2)[C@]2([C@@H](C)C)C1)C1=O –
-fail: Tujon C[C@@H]([C@@H](C2)[C@]2([C@@H](C)C)C1)C1=O – β-tujon
+Error: Failed to convert Tujon C[C@@H]([C@@H](C2)[C@]2([C@@H](C)C)C1)C1=O – β-tujon to CML
 
 Kamfora
 9 x C(4, 0, 0)
@@ -24451,7 +24646,7 @@ Wiazania podwojne: 8
 Wiazania potrojne: 0
 
 Krezol
-fail: Krezol </i>(.*?)<i>
+Error: Failed to convert Krezol </i>(.*?)<i> to CML
 
 Alkohol benzylowy
 6 x C(2, 1, 0)
@@ -24588,7 +24783,11 @@ Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Woda
-fail: Woda O
+1 x O(2, 0, 0)
+2 x H(1, 0, 0)
+Wiazania pojedyncze: 2
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Woda trytowa
 4 x H(1, 0, 0)
@@ -24598,7 +24797,7 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Tlenek tytanu(II)
-fail: Tlenek tytanu(II) O=Ti
+Error: Failed to convert Tlenek tytanu(II) O=Ti to CML
 
 Safrol
 8 x C(2, 1, 0)
@@ -26677,7 +26876,7 @@ Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Kwas ursolowy CC1CCC2(CCC3(C(=CCC4C3(CCC5C4
-fail: Kwas ursolowy CC1CCC2(CCC3(C(=CCC4C3(CCC5C4 (CCC(C5(C)C)O)C)C)C2C1C)C)C(=O)O
+Error: Failed to convert Kwas ursolowy CC1CCC2(CCC3(C(=CCC4C3(CCC5C4 (CCC(C5(C)C)O)C)C)C2C1C)C)C(=O)O to CML
 
 Octan tokoferylu
 1 x O(0, 1, 0)
@@ -27173,7 +27372,7 @@ Wiazania podwojne: 8
 Wiazania potrojne: 0
 
 Chinhydron
-fail: Chinhydron C1=CC(=O)C=CC1=O,C1=CC(=CC=C1O)O
+Error: Failed to convert Chinhydron C1=CC(=O)C=CC1=O,C1=CC(=CC=C1O)O to CML
 
 Sorbinian wapnia
 2 x C(4, 0, 0)
@@ -27393,7 +27592,7 @@ Wiazania podwojne: 14
 Wiazania potrojne: 0
 
 Tymoloftaleina
-fail: Tymoloftaleina CC1=CC(=C(C=C1C2(C3=CC=CC=C3C(=O)O
+Error: Failed to convert Tymoloftaleina CC1=CC(=C(C=C1C2(C3=CC=CC=C3C(=O)O to CML
 
 Kwas szczawiowy
 2 x O(2, 0, 0)
@@ -28255,7 +28454,7 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Arabinoza
-fail: Arabinoza C([C@@H]([C@@H]([C@H](C=O)O)O)O)O<
+Error: Failed to convert Arabinoza C([C@@H]([C@@H]([C@H](C=O)O)O)O)O< to CML
 
 Liksoza
 4 x C(4, 0, 0)
@@ -28421,7 +28620,7 @@ Wiazania podwojne: 16
 Wiazania potrojne: 0
 
 Cyjanidyna C1=CC(=C(C=C1C2=
-fail: Cyjanidyna C1=CC(=C(C=C1C2= C(C=C3C(=CC(=CC3=[O+]2)O)O)O)O)O
+Error: Failed to convert Cyjanidyna C1=CC(=C(C=C1C2= C(C=C3C(=CC(=CC3=[O+]2)O)O)O)O)O to CML
 
 Aurantynidyna
 15 x C(2, 1, 0)
@@ -28818,7 +29017,7 @@ Wiazania podwojne: 6
 Wiazania potrojne: 0
 
 Salicyna
-fail: Salicyna C1=CC=C(C(=C1)CO)O[C@H]2[C@@H]
+Error: Failed to convert Salicyna C1=CC=C(C(=C1)CO)O[C@H]2[C@@H] to CML
 
 Kwercetyna
 15 x C(2, 1, 0)
@@ -29076,7 +29275,7 @@ Wiazania podwojne: 16
 Wiazania potrojne: 0
 
 Mirycetyna Oc1cc(O)c2c(=O)c(O)c
-fail: Mirycetyna Oc1cc(O)c2c(=O)c(O)c (oc2c1)c3cc(O)c(O)c(O)c3
+Error: Failed to convert Mirycetyna Oc1cc(O)c2c(=O)c(O)c (oc2c1)c3cc(O)c(O)c(O)c3 to CML
 
 Bilobalid
 12 x C(4, 0, 0)
@@ -29250,7 +29449,7 @@ Wiazania podwojne: 22
 Wiazania potrojne: 0
 
 Jonomycyna C[C@H](CCC(=O)[O-])C[C@H](C)C[C@H](C)C(=O)/C=C(/[C@H](C)C[C@H](C)C/C=C/
-fail: Jonomycyna C[C@H](CCC(=O)[O-])C[C@H](C)C[C@H](C)C(=O)/C=C(/[C@H](C)C[C@H](C)C/C=C/ [C@@H](C)[C@H]([C@@H](C)[C@H](C[C@@H]1CC[C@@](O1)(C)[C@H]2CC[C@@](O2)(C)[C@@H](C)O)O)O)\[O-].[Ca+2]
+Error: Failed to convert Jonomycyna C[C@H](CCC(=O)[O-])C[C@H](C)C[C@H](C)C(=O)/C=C(/[C@H](C)C[C@H](C)C/C=C/ [C@@H](C)[C@H]([C@@H](C)[C@H](C[C@@H]1CC[C@@](O1)(C)[C@H]2CC[C@@](O2)(C)[C@@H](C)O)O)O)\[O-].[Ca+2] to CML
 
 Sambubioza
 10 x O(2, 0, 0)
@@ -29335,7 +29534,7 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Maltoza
-fail: Maltoza C(C1C(C(C(C(O1)OC2C(O
+Error: Failed to convert Maltoza C(C1C(C(C(C(O1)OC2C(O to CML
 
 Celobioza
 12 x C(4, 0, 0)
@@ -29378,7 +29577,7 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 
-fail:  O)O)O)O)O)O)O)O
+Error: Failed to convert  O)O)O)O)O)O)O)O to CML
 
 Soforoza
 12 x C(4, 0, 0)
@@ -29568,7 +29767,7 @@ Wiazania podwojne: 8
 Wiazania potrojne: 0
 
 Kwas karminowy
-fail: Kwas karminowy CC1=C2C(=CC(=C1C(=O)O)O)C(=O)C3=
+Error: Failed to convert Kwas karminowy CC1=C2C(=CC(=C1C(=O)O)O)C(=O)C3= to CML
 
 Irydyna
 9 x C(4, 0, 0)
@@ -29732,7 +29931,11 @@ Wiazania podwojne: 8
 Wiazania potrojne: 0
 
 Wodorek wapnia
-fail: Wodorek wapnia [H-].[H-].[Ca+2]
+2 x H(0, 0, 0)
+1 x Ca(0, 0, 0)
+Wiazania pojedyncze: 0
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Etyn
 2 x C(1, 0, 1)
@@ -29772,7 +29975,11 @@ Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Metan
-fail: Metan C
+1 x C(4, 0, 0)
+4 x H(1, 0, 0)
+Wiazania pojedyncze: 4
+Wiazania podwojne: 0
+Wiazania potrojne: 0
 
 Etan
 2 x C(4, 0, 0)
@@ -30191,10 +30398,10 @@ Wiazania podwojne: 6
 Wiazania potrojne: 0
 
 Pentacen
-fail: Pentacen c45cc3cc2cc1ccc
+Error: Failed to convert Pentacen c45cc3cc2cc1ccc to CML
 
 
-fail:  cc1cc2cc3cc4cccc5
+Error: Failed to convert  cc1cc2cc3cc4cccc5 to CML
 
 Picen
 22 x C(2, 1, 0)
@@ -30394,7 +30601,7 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Rubren c34c(c7ccccc7)c2c(c8ccccc8)c1ccccc1
-fail: Rubren c34c(c7ccccc7)c2c(c8ccccc8)c1ccccc1 c(c6ccccc6)c2c(c5ccccc5)c3cccc4
+Error: Failed to convert Rubren c34c(c7ccccc7)c2c(c8ccccc8)c1ccccc1 c(c6ccccc6)c2c(c5ccccc5)c3cccc4 to CML
 
 Estran
 18 x C(4, 0, 0)
@@ -30526,4 +30733,3 @@ Wiazania pojedyncze: 75
 Wiazania podwojne: 28
 Wiazania potrojne: 0
 
-Fails: 97

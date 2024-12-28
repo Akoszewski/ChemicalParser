@@ -1,13 +1,14 @@
 from openbabel import pybel
 import xml.etree.ElementTree as ET
 from collections import defaultdict
+import sys
 
 class ChemElement:
     def __init__(self, name, SMILES):
         self.name = name
         self.SMILES = SMILES
     def toString(self):
-        return self.name + " " + self.SMILES + "\n"
+        return self.name + " " + self.SMILES
 
 class Atom:
     def __init__(self, id, type, hydrogen_count):
@@ -35,19 +36,30 @@ class Molecule:
         self.bonds_1 = 0
         self.bonds_2 = 0
         self.bonds_3 = 0
+        self.asString = f"{self.name}\nError: Not parsed yet\n\n"
 
-    def Print(self):
+    def prepareString(self):
         atom_count_map = {}
         for atom in self.atoms.values():
             atom_count_map[atom.toString()] = 0
         for atom in self.atoms.values():
             atom_count_map[atom.toString()] += 1
+
+        strout = ""
+        strout += f"{self.name}\n"
         for key, value in atom_count_map.items():
-            print(f"{value} x {key}")
-        print(f"Wiazania pojedyncze: {self.bonds_1}")
-        print(f"Wiazania podwojne: {self.bonds_2}")
-        print(f"Wiazania potrojne: {self.bonds_3}")
-        print("")
+            strout += f"{value} x {key}\n"
+        strout += f"Wiazania pojedyncze: {self.bonds_1}\n"
+        strout += f"Wiazania podwojne: {self.bonds_2}\n"
+        strout += f"Wiazania potrojne: {self.bonds_3}\n"
+        strout += "\n"
+        self.asString = strout
+
+    def toString(self):
+        return self.asString
+
+    def Print(self):
+        print(self.toString())
     
     def toStringAsCml(self):
         return f"{self.name}\n{self.CML}\n"
@@ -64,6 +76,11 @@ def process_file(filename):
     return chemElems
 
 def parseMolecule(name, moleculeCML):
+    if "Error" in moleculeCML:
+        mol = Molecule(name, moleculeCML)
+        mol.asString = mol.name + "\n" + moleculeCML + "\n"
+        return mol
+
     root = ET.fromstring(moleculeCML)
     ns = {'cml': "http://www.xml-cml.org/schema"}
 
@@ -78,21 +95,22 @@ def parseMolecule(name, moleculeCML):
         molecule.bonds_1 = hydrogen_count
     
     bond_elements = root.find('cml:bondArray', ns)
-    for bond in bond_elements.findall('cml:bond', ns):
-        atom_refs = bond.get('atomRefs2').split()
-        order = bond.get('order')
-        for atom_id in atom_refs:
-            if order == "1":
-                molecule.bonds_1 += 1
-                molecule.atoms[atom_id].bonds1 += 1
-            elif order == "2":
-                molecule.bonds_2 += 1
-                molecule.atoms[atom_id].bonds2 += 1
-            elif order == "3":
-                molecule.bonds_3 += 1
-                molecule.atoms[atom_id].bonds3 += 1
-            else:
-                print("Not supported order")
+    if bond_elements:
+        for bond in bond_elements.findall('cml:bond', ns):
+            atom_refs = bond.get('atomRefs2').split()
+            order = bond.get('order')
+            for atom_id in atom_refs:
+                if order == "1":
+                    molecule.bonds_1 += 1
+                    molecule.atoms[atom_id].bonds1 += 1
+                elif order == "2":
+                    molecule.bonds_2 += 1
+                    molecule.atoms[atom_id].bonds2 += 1
+                elif order == "3":
+                    molecule.bonds_3 += 1
+                    molecule.atoms[atom_id].bonds3 += 1
+                else:
+                    print("Not supported order")
 
     # add hydrogens
     for i in range(molecule.hydrogenCount):
@@ -100,24 +118,28 @@ def parseMolecule(name, moleculeCML):
         molecule.atoms[atom_id] = Atom(atom_id, "H", 0)
         molecule.atoms[atom_id].bonds1 = 1
 
+    molecule.prepareString()
     return molecule
 
 chemElems = process_file("zwiazki.txt")
 fails = 0
 molecules = []
 for chEl in chemElems:
+    print(f"Processing {chEl.name}...")
     try:
-        print(chEl.name)
         molecule = pybel.readstring("smi", chEl.SMILES)
         moleculeCML = molecule.write("cml")
-        molecule = parseMolecule(chEl.name, moleculeCML)
-        molecule.Print()
-        molecules.append(molecule)
     except:
         print("fail: " + chEl.toString())
+        moleculeCML = f"Error: Failed to convert {chEl.toString()} to CML\n"
         fails += 1
-        continue
+    molecule = parseMolecule(chEl.name, moleculeCML)
+    molecules.append(molecule)
 print("Fails: " + str(fails))
+
+with open("molecules.txt", "w") as f:
+    for molecule in molecules:
+        f.write(molecule.toString())
 
 with open("cmls.xml", "w") as f:
     for molecule in molecules:
