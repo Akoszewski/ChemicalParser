@@ -97,15 +97,18 @@ def parseMolecule(name, moleculeCML):
         for bond in bond_elements.findall('cml:bond', ns):
             atom_refs = bond.get('atomRefs2').split()
             order = bond.get('order')
+            if order == "1":
+                molecule.bonds_1 += 1
+            elif order == "2":
+                molecule.bonds_2 += 1
+            elif order == "3":
+                molecule.bonds_3 += 1
             for atom_id in atom_refs:
                 if order == "1":
-                    molecule.bonds_1 += 1
                     molecule.atoms[atom_id].bonds1 += 1
                 elif order == "2":
-                    molecule.bonds_2 += 1
                     molecule.atoms[atom_id].bonds2 += 1
                 elif order == "3":
-                    molecule.bonds_3 += 1
                     molecule.atoms[atom_id].bonds3 += 1
                 else:
                     print("Not supported order")
