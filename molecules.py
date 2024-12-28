@@ -36,9 +36,9 @@ class Molecule:
         self.bonds_1 = 0
         self.bonds_2 = 0
         self.bonds_3 = 0
-        self.asString = f"{self.name}\nError: Not parsed yet\n\n"
+        self.info = "Error: Not parsed yet"
 
-    def prepareString(self):
+    def prepareInfo(self):
         atom_count_map = {}
         for atom in self.atoms.values():
             atom_count_map[atom.toString()] = 0
@@ -46,17 +46,15 @@ class Molecule:
             atom_count_map[atom.toString()] += 1
 
         strout = ""
-        strout += f"{self.name}\n"
         for key, value in atom_count_map.items():
             strout += f"{value} x {key}\n"
         strout += f"Wiazania pojedyncze: {self.bonds_1}\n"
         strout += f"Wiazania podwojne: {self.bonds_2}\n"
         strout += f"Wiazania potrojne: {self.bonds_3}\n"
-        strout += "\n"
-        self.asString = strout
+        self.info = strout
 
     def toString(self):
-        return self.asString
+        return f"{self.name}\n{self.info}\n"
 
     def Print(self):
         print(self.toString())
@@ -78,7 +76,7 @@ def process_file(filename):
 def parseMolecule(name, moleculeCML):
     if "Error" in moleculeCML:
         mol = Molecule(name, moleculeCML)
-        mol.asString = mol.name + "\n" + moleculeCML + "\n"
+        mol.info = moleculeCML
         return mol
 
     root = ET.fromstring(moleculeCML)
@@ -118,7 +116,7 @@ def parseMolecule(name, moleculeCML):
         molecule.atoms[atom_id] = Atom(atom_id, "H", 0)
         molecule.atoms[atom_id].bonds1 = 1
 
-    molecule.prepareString()
+    molecule.prepareInfo()
     return molecule
 
 chemElems = process_file("zwiazki.txt")
@@ -130,7 +128,6 @@ for chEl in chemElems:
         molecule = pybel.readstring("smi", chEl.SMILES)
         moleculeCML = molecule.write("cml")
     except:
-        print("fail: " + chEl.toString())
         moleculeCML = f"Error: Failed to convert {chEl.toString()} to CML\n"
         fails += 1
     molecule = parseMolecule(chEl.name, moleculeCML)
