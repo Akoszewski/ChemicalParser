@@ -64,7 +64,7 @@ def parseMolecule(moleculeCML):
         hydrogen_count = int(atom_el.get('hydrogenCount'))
         molecule.hydrogenCount += hydrogen_count
         molecule.atoms[atom_id] = Atom(atom_id, atom_type, hydrogen_count)
-
+    
     bond_elements = root.find('cml:bondArray', ns)
     for bond in bond_elements.findall('cml:bond', ns):
         atom_refs = bond.get('atomRefs2').split()
@@ -78,13 +78,19 @@ def parseMolecule(moleculeCML):
                 molecule.atoms[atom_id].bonds3 += 1
             else:
                 print("Not supported order")
+
+    # add hydrogens
+    for i in range(molecule.hydrogenCount):
+        atom_id = f"h{i}"
+        molecule.atoms[atom_id] = Atom(atom_id, "H", 0)
+        molecule.atoms[atom_id].bonds1 = 1
+
     return molecule
 
 def calculateRequirements(moleculeCML):
     requirements = []
     molecule = parseMolecule(moleculeCML)
     molecule.Print()
-    print(f"{molecule.hydrogenCount} x H(1, 0, 0)")
     print("")
     return requirements
 
