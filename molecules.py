@@ -93,7 +93,7 @@ def parseMolecule(name, moleculeCML):
         molecule.bonds_1 += hydrogen_count
 
     bond_elements = root.find('cml:bondArray', ns)
-    if bond_elements:
+    if bond_elements is not None:
         for bond in bond_elements.findall('cml:bond', ns):
             atom_refs = bond.get('atomRefs2').split()
             order = bond.get('order')
