@@ -4691,9 +4691,6 @@ Wiazania pojedyncze: 55
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
-
-Error: Failed to convert  CO)O)N)O to CML
-
 Epirubicyna
 12 x C(4, 0, 0)
 8 x O(2, 0, 0)
@@ -18258,9 +18255,6 @@ Wiazania pojedyncze: 43
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
-
-Error: Failed to convert  (=O)O to CML
-
 Cefdytoren
 5 x C(4, 0, 0)
 14 x C(2, 1, 0)
@@ -29614,9 +29608,6 @@ Wiazania pojedyncze: 46
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
-
-Error: Failed to convert  O)O)O)O)O)O)O)O to CML
-
 Soforoza
 12 x C(4, 0, 0)
 11 x O(2, 0, 0)
@@ -30437,9 +30428,6 @@ Wiazania potrojne: 0
 
 Pentacen
 Error: Failed to convert Pentacen c45cc3cc2cc1ccc to CML
-
-
-Error: Failed to convert  cc1cc2cc3cc4cccc5 to CML
 
 Picen
 22 x C(2, 1, 0)

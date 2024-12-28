@@ -22471,9 +22471,6 @@ Doksorubicyna
  </bondArray>
 </molecule>
 
-
-Error: Failed to convert  CO)O)N)O to CML
-
 Epirubicyna
 <?xml version="1.0"?>
 <molecule spinMultiplicity="2" xmlns="http://www.xml-cml.org/schema">
@@ -85227,9 +85224,6 @@ Cefamandol
  </bondArray>
 </molecule>
 
-
-Error: Failed to convert  (=O)O to CML
-
 Cefdytoren
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -139004,9 +138998,6 @@ Gencjobioza
  </bondArray>
 </molecule>
 
-
-Error: Failed to convert  O)O)O)O)O)O)O)O to CML
-
 Soforoza
 <?xml version="1.0"?>
 <molecule xmlns="http://www.xml-cml.org/schema">
@@ -144637,9 +144628,6 @@ Duren
 
 Pentacen
 Error: Failed to convert Pentacen c45cc3cc2cc1ccc to CML
-
-
-Error: Failed to convert  cc1cc2cc3cc4cccc5 to CML
 
 Picen
 <?xml version="1.0"?>

@@ -450,7 +450,6 @@ Lacydypina CCOC(=O)C1=C(C)NC(C)=C(C1C1=CC=CC=C1\C=C\C(=O)OC(C)(C)C)C(=O)OCC
 Ceriwastatyna CC(C)C1=C(C(=C(C(=N1)C(C)C)C=CC(CC(CC(=O)O)O)O)C2=CC=C(C=C2)F)COC
 Daunorubicyna C[C@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2C[C@@](Cc3c2c(c4c(c3O)C(=O)c5cccc(c5C4=O)OC)O)(C(=O)C)O)N)O
 Doksorubicyna CC1C(C(CC(O1)OC2CC(CC3=C(C4=C(C(=C23)O)C(=O)C5=C(C4=O)C=CC=C5OC)O)(C(=O)
-CO)O)N)O
 Epirubicyna CC1C(C(CC(O1)OC2CC(CC3=C(C4=C(C(=C23)O)C(=O)C5=C(C4=O)C=CC=C5OC)O)(C(=O)CO)O)N)O
 Kolchikozyd CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)OC)OC)OC)OC4C(C(C(C(O4)CO)O)O)O
 Acetorfina CCCC(C)(C1CC23C=CC1(C4C25CCN(C3CC6=C5C(=C(C=C6)OC(=O)C)O4)C)OC)O
@@ -1681,7 +1680,6 @@ Walgancyklowir CC(C)[C@@H](C(=O)OCC(CO)OCN1C=NC2=C1NC(=NC2=O)N)N
 Ro15-4513 CCOC(=O)C1=C2CN(C(=O)C3=C(N2C=N1)C=CC(=C3)N=[N+]=[N-])C
 Zopiklon CN1CCN(CC1)C(=O)OC2C3=NC=CN=C3C
 Cefamandol CN1C(=NN=N1)SCC2=C(N3C(C(C3=O)NC(=O)C(C4=CC=CC=C4)O)SC2)C(=O)O
-(=O)O
 Cefdytoren CC1=C(SC=N1)C=CC2=C(N3C(C(C3=O)NC(=O)C(=NOC)C4=CSC(=N4)N)SC2)C(=O)O
 Macitentan CCCNS(=O)(=O)NC1=C(C(=NC=N1)OCCOC2=NC=C(C=N2)Br)C3=CC=C(C=C3)Br
 Cefepim C[N+]1(CCCC1)CC2=C(N3C(C(C3=O)NC(=O)C(=NOC)C4=CSC(=N4)N)SC2)C(=O)[O-]
@@ -2881,7 +2879,6 @@ Sacharoza O1[C@H](CO)[C@@H](O)[C@H](O)[C@@H](O)[C@H]1O[C@@]2(O[C@@H]([C@@H](O)[C
 Trehaloza C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)O)O)O)O
 Laktuloza C(C1C(C(C(C(O1)OC2C(OC(C2O)(CO)O)CO)O)O)O)O
 Gencjobioza C(C1C(C(C(C(O1)OCC2C(C(C(C(O2)O)O)O)O)O)O)O)O
-O)O)O)O)O)O)O)O
 Soforoza C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O)O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)O)O)O
 Kojibioza O=C[C@H](O[C@H]1O[C@@H]([C@@H](O)[C@H](O)[C@H]1O)CO)[C@@H](O)[C@H](O)[C@H](O)CO
 Turanoza O=C([C@@H](O[C@H]1O[C@@H]([C@@H](O)[C@H](O)[C@H]1O)CO)[C@H](O)[C@H](O)CO)CO
@@ -2981,7 +2978,6 @@ Mezytylen c1(C)cc(C)cc(C)c1
 Kumen CC(C)c1ccccc1
 Duren CC1=CC(=C(C=C1C)C)C
 Pentacen c45cc3cc2cc1ccc
-cc1cc2cc3cc4cccc5
 Picen c12c3c(c4c(cccc4)cc3)ccc1c1c(cccc1)cc2
 Owalen c1cc2c3c4c1ccc5cc6c7c8c(ccc9=c8c1c(cc9)cc(c3c1c7c54)cc2)cc6
 Heksan CCCCCC
