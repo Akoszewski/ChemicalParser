@@ -30706,30 +30706,79 @@ Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Hem A
+18 x C(4, 0, 0)
+31 x C(2, 1, 0)
+2 x N(1, 1, 0)
+2 x N(2, 0, 0)
 3 x O(2, 0, 0)
-30 x C(2, 1, 0)
 3 x O(0, 1, 0)
-17 x C(4, 0, 0)
-1 x C(3, 0, 0)
-4 x N(3, 0, 0)
-1 x Fe(4, 0, 0)
-1 x C(1, 1, 0)
-54 x H(1, 0, 0)
-Wiazania pojedyncze: 104
-Wiazania podwojne: 17
+1 x Fe(0, 0, 0)
+56 x H(1, 0, 0)
+Wiazania pojedyncze: 101
+Wiazania podwojne: 18
 Wiazania potrojne: 0
 
 Hem B
-2 x O(2, 0, 0)
-25 x C(2, 1, 0)
+8 x C(4, 0, 0)
+26 x C(2, 1, 0)
+2 x N(1, 1, 0)
+2 x N(2, 0, 0)
 2 x O(0, 1, 0)
-7 x C(4, 0, 0)
-1 x C(3, 0, 0)
-4 x N(3, 0, 0)
-1 x Fe(4, 0, 0)
-1 x C(1, 1, 0)
+2 x O(1, 0, 0)
+1 x Fe(0, 0, 0)
 30 x H(1, 0, 0)
-Wiazania pojedyncze: 66
-Wiazania podwojne: 14
+Wiazania pojedyncze: 61
+Wiazania podwojne: 15
+Wiazania potrojne: 0
+
+Chlorofil A
+30 x C(4, 0, 0)
+25 x C(2, 1, 0)
+2 x N(1, 1, 0)
+2 x N(2, 0, 0)
+3 x O(0, 1, 0)
+2 x O(2, 0, 0)
+1 x Mg(0, 0, 0)
+72 x H(1, 0, 0)
+Wiazania pojedyncze: 126
+Wiazania podwojne: 15
+Wiazania potrojne: 0
+
+Chlorofil B
+29 x C(4, 0, 0)
+26 x C(2, 1, 0)
+2 x N(1, 1, 0)
+2 x N(2, 0, 0)
+4 x O(0, 1, 0)
+2 x O(2, 0, 0)
+1 x Mg(0, 0, 0)
+70 x H(1, 0, 0)
+Wiazania pojedyncze: 124
+Wiazania podwojne: 16
+Wiazania potrojne: 0
+
+Chlorofil C
+7 x C(4, 0, 0)
+28 x C(2, 1, 0)
+2 x N(1, 1, 0)
+2 x N(3, 0, 0)
+2 x O(0, 1, 0)
+3 x O(2, 0, 0)
+32 x H(1, 0, 0)
+Wiazania pojedyncze: 65
+Wiazania podwojne: 16
+Wiazania potrojne: 0
+
+Chlorofil D
+30 x C(4, 0, 0)
+24 x C(2, 1, 0)
+2 x N(1, 1, 0)
+2 x N(2, 0, 0)
+4 x O(0, 1, 0)
+2 x O(2, 0, 0)
+1 x Mg(0, 0, 0)
+70 x H(1, 0, 0)
+Wiazania pojedyncze: 124
+Wiazania podwojne: 15
 Wiazania potrojne: 0
 
