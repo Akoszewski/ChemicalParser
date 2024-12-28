@@ -27,10 +27,14 @@ class Atom:
             self.bonds3 == other.bonds3
 
 class Molecule:
-    def __init__(self, cml):
+    def __init__(self, name, cml):
+        self.name = name
         self.CML = cml
         self.atoms = {}
         self.hydrogenCount = 0
+        self.bonds_1 = 0
+        self.bonds_2 = 0
+        self.bonds_3 = 0
 
     def Print(self):
         atom_count_map = {}
@@ -40,6 +44,13 @@ class Molecule:
             atom_count_map[atom.toString()] += 1
         for key, value in atom_count_map.items():
             print(f"{value} x {key}")
+        print(f"Wiazania pojedyncze: {self.bonds_1}")
+        print(f"Wiazania podwojne: {self.bonds_2}")
+        print(f"Wiazania potrojne: {self.bonds_3}")
+        print("")
+    
+    def toStringAsCml(self):
+        return f"{self.name}\n{self.CML}\n"
 
 def process_file(filename):
     chemElems = []
@@ -52,11 +63,11 @@ def process_file(filename):
                 chemElems.append(ChemElement("", words[0]))
     return chemElems
 
-def parseMolecule(moleculeCML):
+def parseMolecule(name, moleculeCML):
     root = ET.fromstring(moleculeCML)
-    ns = {'cml': "http://www.xml-cml.org/schema"}  # Namespace
+    ns = {'cml': "http://www.xml-cml.org/schema"}
 
-    molecule = Molecule(moleculeCML)
+    molecule = Molecule(name, moleculeCML)
     atom_elements = root.find('cml:atomArray', ns)
     for atom_el in atom_elements.findall('cml:atom', ns):
         atom_id = atom_el.get('id')
@@ -64,6 +75,7 @@ def parseMolecule(moleculeCML):
         hydrogen_count = int(atom_el.get('hydrogenCount'))
         molecule.hydrogenCount += hydrogen_count
         molecule.atoms[atom_id] = Atom(atom_id, atom_type, hydrogen_count)
+        molecule.bonds_1 = hydrogen_count
     
     bond_elements = root.find('cml:bondArray', ns)
     for bond in bond_elements.findall('cml:bond', ns):
@@ -71,10 +83,13 @@ def parseMolecule(moleculeCML):
         order = bond.get('order')
         for atom_id in atom_refs:
             if order == "1":
+                molecule.bonds_1 += 1
                 molecule.atoms[atom_id].bonds1 += 1
             elif order == "2":
+                molecule.bonds_2 += 1
                 molecule.atoms[atom_id].bonds2 += 1
             elif order == "3":
+                molecule.bonds_3 += 1
                 molecule.atoms[atom_id].bonds3 += 1
             else:
                 print("Not supported order")
@@ -87,24 +102,23 @@ def parseMolecule(moleculeCML):
 
     return molecule
 
-def calculateRequirements(moleculeCML):
-    requirements = []
-    molecule = parseMolecule(moleculeCML)
-    molecule.Print()
-    print("")
-    return requirements
-
 chemElems = process_file("zwiazki.txt")
 fails = 0
+molecules = []
 for chEl in chemElems:
     try:
         print(chEl.name)
         molecule = pybel.readstring("smi", chEl.SMILES)
         moleculeCML = molecule.write("cml")
-        # print(moleculeCML)
-        requirements = calculateRequirements(moleculeCML)
+        molecule = parseMolecule(chEl.name, moleculeCML)
+        molecule.Print()
+        molecules.append(molecule)
     except:
         print("fail: " + chEl.toString())
         fails += 1
         continue
 print("Fails: " + str(fails))
+
+with open("cmls.xml", "w") as f:
+    for molecule in molecules:
+        f.write(molecule.toStringAsCml())
