@@ -2,6 +2,7 @@ import requests
 from bs4 import BeautifulSoup, Tag
 import time
 import re
+import os
 
 def getResponse(url, params=[], retries=2, delay=0.1):
     attempts = 0
@@ -89,9 +90,11 @@ class ChemElement:
     def toString(self):
         return self.name + " " + self.SMILES + "\n"
 
-def main():    
-    # links = extractLinksToChemicals()
-    # saveLinksToFile(links, "linki.txt")
+def main():
+    if not os.path.exists("linki.txt"):
+        links = extractLinksToChemicals()
+        saveLinksToFile(links, "linki.txt")
+
     links = readLinksFromFile("linki.txt")
     chemElements = []
     with open("zwiazki.txt", "w") as file:

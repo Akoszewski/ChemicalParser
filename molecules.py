@@ -90,8 +90,8 @@ def parseMolecule(name, moleculeCML):
         hydrogen_count = int(atom_el.get('hydrogenCount'))
         molecule.hydrogenCount += hydrogen_count
         molecule.atoms[atom_id] = Atom(atom_id, atom_type, hydrogen_count)
-        molecule.bonds_1 = hydrogen_count
-    
+        molecule.bonds_1 += hydrogen_count
+
     bond_elements = root.find('cml:bondArray', ns)
     if bond_elements:
         for bond in bond_elements.findall('cml:bond', ns):
