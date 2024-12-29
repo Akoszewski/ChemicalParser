@@ -37,6 +37,48 @@ class Molecule:
         self.bonds_2 = 0
         self.bonds_3 = 0
         self.info = "Error: Not parsed yet"
+        self.parseCML(cml)
+        self.prepareInfo()
+
+    def parseCML(self, moleculeCML):
+        if "Error" in moleculeCML:
+            self.info = moleculeCML
+            return
+        root = ET.fromstring(moleculeCML)
+        ns = {'cml': "http://www.xml-cml.org/schema"}
+        atom_elements = root.find('cml:atomArray', ns)
+        for atom_el in atom_elements.findall('cml:atom', ns):
+            atom_id = atom_el.get('id')
+            atom_type = atom_el.get('elementType')
+            hydrogen_count = int(atom_el.get('hydrogenCount'))
+            self.hydrogenCount += hydrogen_count
+            self.atoms[atom_id] = Atom(atom_id, atom_type, hydrogen_count)
+            self.bonds_1 += hydrogen_count
+        bond_elements = root.find('cml:bondArray', ns)
+        if bond_elements is not None:
+            for bond in bond_elements.findall('cml:bond', ns):
+                atom_refs = bond.get('atomRefs2').split()
+                order = bond.get('order')
+                if order == "1":
+                    self.bonds_1 += 1
+                elif order == "2":
+                    self.bonds_2 += 1
+                elif order == "3":
+                    self.bonds_3 += 1
+                for atom_id in atom_refs:
+                    if order == "1":
+                        self.atoms[atom_id].bonds1 += 1
+                    elif order == "2":
+                        self.atoms[atom_id].bonds2 += 1
+                    elif order == "3":
+                        self.atoms[atom_id].bonds3 += 1
+                    else:
+                        print("Not supported order")
+        # add hydrogens
+        for i in range(self.hydrogenCount):
+            atom_id = f"h{i}"
+            self.atoms[atom_id] = Atom(atom_id, "H", 0)
+            self.atoms[atom_id].bonds1 = 1
 
     def prepareInfo(self):
         atom_count_map = {}
@@ -62,6 +104,8 @@ class Molecule:
     def toStringAsCml(self):
         return f"{self.name}\n{self.CML}\n"
 
+
+
 def process_file(filename):
     chemElems = []
     with open(filename, "r") as file:
@@ -73,74 +117,28 @@ def process_file(filename):
                 chemElems.append(ChemElement("", words[0]))
     return chemElems
 
-def parseMolecule(name, moleculeCML):
-    if "Error" in moleculeCML:
-        mol = Molecule(name, moleculeCML)
-        mol.info = moleculeCML
-        return mol
+def main():
+    chemElems = process_file("zwiazki.txt")
+    fails = 0
+    molecules = []
+    for chEl in chemElems:
+        print(f"Processing {chEl.name}...")
+        try:
+            molecule = pybel.readstring("smi", chEl.SMILES)
+            moleculeCML = molecule.write("cml")
+        except:
+            moleculeCML = f"Error: Failed to convert {chEl.toString()} to CML\n"
+            fails += 1
+        molecule = Molecule(chEl.name, moleculeCML)
+        molecules.append(molecule)
+    print("Fails: " + str(fails))
 
-    root = ET.fromstring(moleculeCML)
-    ns = {'cml': "http://www.xml-cml.org/schema"}
+    with open("molecules.txt", "w") as f:
+        for molecule in molecules:
+            f.write(molecule.toString())
 
-    molecule = Molecule(name, moleculeCML)
-    atom_elements = root.find('cml:atomArray', ns)
-    for atom_el in atom_elements.findall('cml:atom', ns):
-        atom_id = atom_el.get('id')
-        atom_type = atom_el.get('elementType')
-        hydrogen_count = int(atom_el.get('hydrogenCount'))
-        molecule.hydrogenCount += hydrogen_count
-        molecule.atoms[atom_id] = Atom(atom_id, atom_type, hydrogen_count)
-        molecule.bonds_1 += hydrogen_count
+    with open("cmls.xml", "w") as f:
+        for molecule in molecules:
+            f.write(molecule.toStringAsCml())
 
-    bond_elements = root.find('cml:bondArray', ns)
-    if bond_elements is not None:
-        for bond in bond_elements.findall('cml:bond', ns):
-            atom_refs = bond.get('atomRefs2').split()
-            order = bond.get('order')
-            if order == "1":
-                molecule.bonds_1 += 1
-            elif order == "2":
-                molecule.bonds_2 += 1
-            elif order == "3":
-                molecule.bonds_3 += 1
-            for atom_id in atom_refs:
-                if order == "1":
-                    molecule.atoms[atom_id].bonds1 += 1
-                elif order == "2":
-                    molecule.atoms[atom_id].bonds2 += 1
-                elif order == "3":
-                    molecule.atoms[atom_id].bonds3 += 1
-                else:
-                    print("Not supported order")
-
-    # add hydrogens
-    for i in range(molecule.hydrogenCount):
-        atom_id = f"h{i}"
-        molecule.atoms[atom_id] = Atom(atom_id, "H", 0)
-        molecule.atoms[atom_id].bonds1 = 1
-
-    molecule.prepareInfo()
-    return molecule
-
-chemElems = process_file("zwiazki.txt")
-fails = 0
-molecules = []
-for chEl in chemElems:
-    print(f"Processing {chEl.name}...")
-    try:
-        molecule = pybel.readstring("smi", chEl.SMILES)
-        moleculeCML = molecule.write("cml")
-    except:
-        moleculeCML = f"Error: Failed to convert {chEl.toString()} to CML\n"
-        fails += 1
-    molecule = parseMolecule(chEl.name, moleculeCML)
-    molecules.append(molecule)
-print("Fails: " + str(fails))
-
-with open("molecules.txt", "w") as f:
-    for molecule in molecules:
-        f.write(molecule.toString())
-
-with open("cmls.xml", "w") as f:
-    for molecule in molecules:
-        f.write(molecule.toStringAsCml())
+main()
