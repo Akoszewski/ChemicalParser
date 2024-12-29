@@ -6,17 +6,23 @@ import os
 
 import utils
 
+def extractPubchemLink(soup, html):
+
+
 def extractSMILES(html):
     soup = BeautifulSoup(html, 'html.parser')
     try:
-        title_span = soup.find('span', class_="mw-page-title-main")
-        title = title_span.contents[0]
-        a_smiles = soup.find('a', title='SMILES')
-        target_div = a_smiles.find_next('div', style="width: 240px; word-break: break-all;")
-        smiles = target_div.contents[0]
+        pubchemLink = extractPubchemLink(soup,html)
+        print(pubchemLink)
+        # title_span = soup.find('span', class_="mw-page-title-main")
+        # title = title_span.contents[0]
+        # a_smiles = soup.find('a', title='SMILES')
+        # target_div = a_smiles.find_next('div', style="width: 240px; word-break: break-all;")
+        # smiles = target_div.contents[0]
     except:
         return []
-    return title, smiles
+    # return title, smiles
+    return []
 
 class ChemElement:
     def __init__(self, name, SMILES):
