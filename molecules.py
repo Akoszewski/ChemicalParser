@@ -86,7 +86,11 @@ class Molecule:
             atom_id = f"h{i}"
             self.atoms[atom_id] = Atom(atom_id, "H", 0)
             self.atoms[atom_id].bonds1 = 1
+        self.sortAtoms()
         self.prepareInfo()
+
+    def sortAtoms(self):
+        self.atoms = dict(sorted(self.atoms.items(), key=lambda item: item[1].type, reverse=False))
 
     def prepareInfo(self):
         atom_count_map = {}
