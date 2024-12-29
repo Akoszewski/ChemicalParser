@@ -1899,6 +1899,7 @@ Nadchloran potasu [O-]Cl(=O)(=O)=O.[K+]
 Chlorek litu [Li+].[Cl-]
 Nadchloran litu [Li+].[O-]Cl(=O)(=O)=O
 Nadchloran magnezu [O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[Mg+2]
+Chlorek sodu [Na+].[Cl-]
 Chlorek rubidu [Cl-].[Rb+]
 Chlorek talu(I) Cl[Tl]
 Kwas etakrynowy CCC(=C)C(=O)C1=C(C(=C(C=C1)OCC(=O)O)Cl)Cl
