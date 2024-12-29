@@ -1,21 +1,21 @@
 Bromek aktynu(III)
 1 x Ac(0, 0, 0)
 3 x Br(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Chlorek aktynu(III)
 1 x Ac(0, 0, 0)
 3 x Cl(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Tlenek aktynu(III)
 2 x Ac(0, 0, 0)
 3 x O(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -37,7 +37,7 @@ Sól Schlippego
 3 x S(1, 0, 0)
 1 x S(0, 1, 0)
 1 x Sb(3, 1, 0)
-Wiazania pojedyncze: 21
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 21
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -45,7 +45,7 @@ Kwas antymonawy
 3 x H(1, 0, 0)
 3 x O(1, 0, 0)
 1 x Sb(0, 0, 0)
-Wiazania pojedyncze: 3
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 3
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -53,7 +53,7 @@ Kwas fluoroantymonowy
 6 x F(0, 0, 0)
 1 x H(0, 0, 0)
 1 x Sb(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -81,7 +81,7 @@ Antymonoglukonian sodu
 4 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x Sb(3, 1, 0)
-Wiazania pojedyncze: 64
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 64
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -93,7 +93,7 @@ Winian antymonu potasu
 4 x O(0, 1, 0)
 11 x O(2, 0, 0)
 2 x Sb(4, 0, 0)
-Wiazania pojedyncze: 32
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 32
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -108,7 +108,7 @@ Wiazania potrojne: 0
 Wodorek argonu
 1 x Ar(1, 0, 0)
 1 x H(1, 0, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -117,14 +117,14 @@ Arsenian srebra
 1 x As(3, 1, 0)
 3 x O(1, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 3
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 3
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
 Pentachlorek arsenu
 1 x As(0, 0, 0)
 5 x Cl(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -134,7 +134,7 @@ Wodoroarsenin miedzi(II)
 1 x H(1, 0, 0)
 1 x O(2, 0, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 4
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 4
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -267,7 +267,7 @@ Metaarsenin sodu
 1 x Na(0, 0, 0)
 1 x O(1, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -289,7 +289,7 @@ Wiazania potrojne: 0
 Pentasiarczek diarsenu
 2 x As(0, 0, 0)
 5 x S(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -333,7 +333,7 @@ Zieleń paryska
 6 x H(1, 0, 0)
 8 x O(0, 1, 0)
 8 x O(1, 0, 0)
-Wiazania pojedyncze: 16
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 16
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -349,7 +349,7 @@ Piorunian srebra
 1 x C(0, 0, 1)
 1 x N(1, 0, 1)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 0
 Wiazania potrojne: 1
 
@@ -360,7 +360,7 @@ Siarczan amonu glinu
 4 x O(1, 0, 0)
 4 x O(0, 1, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 8
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 8
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -369,7 +369,7 @@ Azotan bizmutu(III)
 3 x N(2, 1, 0)
 3 x O(0, 1, 0)
 6 x O(1, 0, 0)
-Wiazania pojedyncze: 6
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 6
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -379,7 +379,7 @@ Azotan bizmutylu
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 3
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 3
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -387,7 +387,7 @@ Bromek amonu
 1 x Br(0, 0, 0)
 4 x H(1, 0, 0)
 1 x N(4, 0, 0)
-Wiazania pojedyncze: 4
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 4
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -529,7 +529,7 @@ Armina
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x P(3, 1, 0)
-Wiazania pojedyncze: 26
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 26
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -1253,7 +1253,7 @@ Salicylan choliny
 2 x O(2, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 31
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 31
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -1325,7 +1325,7 @@ Nitrofen
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 19
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 19
 Wiazania podwojne: 7
 Wiazania potrojne: 0
 
@@ -1347,7 +1347,7 @@ Resazuryna
 2 x O(2, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 19
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 19
 Wiazania podwojne: 7
 Wiazania potrojne: 0
 
@@ -1603,7 +1603,7 @@ Nityzynon
 1 x N(2, 1, 0)
 1 x O(1, 0, 0)
 4 x O(0, 1, 0)
-Wiazania pojedyncze: 27
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 27
 Wiazania podwojne: 7
 Wiazania potrojne: 0
 
@@ -2027,7 +2027,7 @@ Nitroaspiryna
 3 x O(0, 1, 0)
 3 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 29
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 29
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -2854,7 +2854,7 @@ Metylobromek morfiny
 22 x H(1, 0, 0)
 1 x N(4, 0, 0)
 3 x O(2, 0, 0)
-Wiazania pojedyncze: 44
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 44
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -3051,7 +3051,7 @@ Acenokumarol
 3 x O(0, 1, 0)
 1 x O(1, 0, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 33
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 33
 Wiazania podwojne: 10
 Wiazania potrojne: 0
 
@@ -3206,7 +3206,7 @@ Bromek tiotropiowy
 3 x O(2, 0, 0)
 1 x O(0, 1, 0)
 2 x S(2, 0, 0)
-Wiazania pojedyncze: 47
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 47
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -3259,7 +3259,7 @@ Bromek oksytropiowy
 1 x N(4, 0, 0)
 3 x O(2, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 49
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 49
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -3302,7 +3302,7 @@ Bromek glikopironiowy
 1 x N(4, 0, 0)
 2 x O(2, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 49
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 49
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -3340,7 +3340,7 @@ Berberyna
 18 x H(1, 0, 0)
 1 x N(2, 1, 0)
 4 x O(2, 0, 0)
-Wiazania pojedyncze: 39
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 39
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -3551,7 +3551,7 @@ Bromek ipratropiowy
 1 x N(4, 0, 0)
 2 x O(2, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 52
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 52
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -3583,7 +3583,7 @@ Chelerytryna
 18 x H(1, 0, 0)
 1 x N(2, 1, 0)
 4 x O(2, 0, 0)
-Wiazania pojedyncze: 39
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 39
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -3613,7 +3613,7 @@ Palmatyna
 22 x H(1, 0, 0)
 1 x N(2, 1, 0)
 4 x O(2, 0, 0)
-Wiazania pojedyncze: 43
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 43
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -3861,7 +3861,7 @@ Bromek oksyfenoniowy
 1 x N(4, 0, 0)
 2 x O(2, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 56
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 56
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -3881,7 +3881,7 @@ Chlorek cetylopirydyniowy
 1 x Cl(0, 0, 0)
 38 x H(1, 0, 0)
 1 x N(2, 1, 0)
-Wiazania pojedyncze: 57
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 57
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -3893,7 +3893,7 @@ Bromek karbetopendecyniowy
 1 x N(4, 0, 0)
 1 x O(0, 1, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 66
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 66
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -3905,7 +3905,7 @@ Miltefozyna
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x P(3, 1, 0)
-Wiazania pojedyncze: 71
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 71
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -4122,7 +4122,7 @@ Bromek domifenu
 40 x H(1, 0, 0)
 1 x N(4, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 61
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 61
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -4263,7 +4263,7 @@ Chlorek benzoksonium
 42 x H(1, 0, 0)
 1 x N(4, 0, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 65
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 65
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -4643,7 +4643,7 @@ Bromek aklidyny
 3 x O(2, 0, 0)
 1 x O(0, 1, 0)
 2 x S(2, 0, 0)
-Wiazania pojedyncze: 59
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 59
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -4766,7 +4766,7 @@ Bromek umeklidyniowy
 34 x H(1, 0, 0)
 1 x N(4, 0, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 61
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 61
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -4828,7 +4828,7 @@ Nitroeten
 1 x N(2, 1, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 5
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 5
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -4840,7 +4840,7 @@ Azotan nadtlenku acetylu
 2 x O(0, 1, 0)
 2 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 8
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 8
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -4879,7 +4879,7 @@ Nitroetan
 1 x N(2, 1, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 8
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 8
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -5024,7 +5024,7 @@ Kolesewelam
 3 x N(3, 0, 0)
 1 x N(4, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 97
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 97
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -5219,7 +5219,7 @@ Bronopol
 2 x O(2, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 13
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 13
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -5381,7 +5381,7 @@ Mleczan amonu
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 13
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 13
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -5533,7 +5533,7 @@ Dietyloditiofosforan amonu
 1 x P(3, 1, 0)
 1 x S(1, 0, 0)
 1 x S(0, 1, 0)
-Wiazania pojedyncze: 21
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 21
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -5547,7 +5547,7 @@ Acesulfam K
 1 x O(2, 0, 0)
 1 x O(1, 0, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 10
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 10
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -5600,7 +5600,7 @@ Winian amonu sodu
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 15
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 15
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -5736,7 +5736,7 @@ Ditiokarb
 1 x Na(0, 0, 0)
 1 x S(0, 1, 0)
 1 x S(1, 0, 0)
-Wiazania pojedyncze: 16
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 16
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -5868,7 +5868,7 @@ Neuryna
 13 x H(1, 0, 0)
 1 x N(4, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 17
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 17
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -5877,7 +5877,7 @@ Cholina
 14 x H(1, 0, 0)
 1 x N(4, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 20
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 20
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -5907,7 +5907,7 @@ Chlorochromian pirydyny
 1 x N(2, 1, 0)
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 11
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 11
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -5941,7 +5941,7 @@ Glutaminian sodu
 2 x O(0, 1, 0)
 1 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 15
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 15
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -6065,7 +6065,7 @@ Cyklaminian sodu
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 21
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 21
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -6133,7 +6133,7 @@ Nitrobenzen
 1 x N(2, 1, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 10
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 10
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -6144,7 +6144,7 @@ Wiazania potrojne: 0
 1 x O(2, 0, 0)
 1 x O(1, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 11
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 11
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -6281,7 +6281,7 @@ Karnityna
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 24
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 24
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -6292,7 +6292,7 @@ Acetylocholina
 1 x N(4, 0, 0)
 1 x O(0, 1, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 24
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 24
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -6334,7 +6334,7 @@ Kwas 3-nitrobenzoesowy
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 12
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 12
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -6376,7 +6376,7 @@ Chloramina T
 1 x Na(0, 0, 0)
 2 x O(0, 1, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 14
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 14
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -6622,7 +6622,7 @@ Alfosceran choliny
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x P(3, 1, 0)
-Wiazania pojedyncze: 34
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 34
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -6823,7 +6823,7 @@ Fenitrotion
 1 x O(1, 0, 0)
 1 x P(3, 1, 0)
 1 x S(0, 1, 0)
-Wiazania pojedyncze: 24
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 24
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -7078,7 +7078,7 @@ Fenylonitropropen
 1 x N(2, 1, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 16
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 16
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -7121,7 +7121,7 @@ Chloropikryna
 1 x N(2, 1, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 5
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 5
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -7139,7 +7139,7 @@ Trifluoronitrometan
 1 x N(2, 1, 0)
 1 x O(1, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 5
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 5
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -7167,7 +7167,7 @@ Nitrometan
 1 x N(2, 1, 0)
 1 x O(1, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 5
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 5
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -7237,7 +7237,7 @@ Wodorowęglan amonu
 1 x O(0, 1, 0)
 1 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 7
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 7
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -7299,7 +7299,7 @@ Kwas piorunowy
 1 x H(1, 0, 0)
 1 x N(1, 0, 1)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 0
 Wiazania potrojne: 1
 
@@ -7318,7 +7318,7 @@ Kwas azotowy
 1 x O(2, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 3
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 3
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -7336,14 +7336,14 @@ Amidochlorek rtęci(II)
 2 x H(1, 0, 0)
 1 x Hg(0, 0, 0)
 1 x N(2, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Trijodek azotu
 3 x I(1, 0, 0)
 1 x N(3, 0, 0)
-Wiazania pojedyncze: 3
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 3
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -7353,7 +7353,7 @@ Sól Frémy’ego
 3 x O(1, 0, 0)
 4 x O(0, 1, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 5
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 5
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -7363,7 +7363,7 @@ Nadchloran amonu
 1 x N(4, 0, 0)
 1 x O(1, 0, 0)
 3 x O(0, 1, 0)
-Wiazania pojedyncze: 5
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 5
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -7381,7 +7381,7 @@ Nadmanganian amonu
 1 x N(4, 0, 0)
 3 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 5
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 5
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -7415,7 +7415,7 @@ Azotyn sodu
 1 x Na(0, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -7424,7 +7424,7 @@ Azotan strontu
 2 x O(0, 1, 0)
 4 x O(1, 0, 0)
 1 x Sr(0, 0, 0)
-Wiazania pojedyncze: 4
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 4
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -7435,7 +7435,7 @@ Wodorofosforan amonu
 1 x O(0, 1, 0)
 2 x O(1, 0, 0)
 1 x P(3, 1, 0)
-Wiazania pojedyncze: 12
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 12
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -7446,7 +7446,7 @@ Nadsiarczan amonu
 4 x O(0, 1, 0)
 2 x O(2, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 13
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 13
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -7468,7 +7468,7 @@ Wersenian wapniowo-disodowy
 2 x Na(0, 0, 0)
 4 x O(0, 1, 0)
 4 x O(1, 0, 0)
-Wiazania pojedyncze: 27
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 27
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -7648,7 +7648,7 @@ Wersenian disodu
 4 x O(0, 1, 0)
 2 x O(2, 0, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 29
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 29
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -7756,7 +7756,7 @@ Flutamid
 1 x N(2, 1, 0)
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 25
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 25
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -7782,7 +7782,7 @@ Chloramfenikol
 2 x O(2, 0, 0)
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 27
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 27
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -7973,7 +7973,7 @@ Furylfuramid
 2 x O(2, 0, 0)
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 20
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 20
 Wiazania podwojne: 7
 Wiazania potrojne: 0
 
@@ -8056,7 +8056,7 @@ Parakwat
 2 x Cl(0, 0, 0)
 14 x H(1, 0, 0)
 2 x N(2, 1, 0)
-Wiazania pojedyncze: 23
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 23
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -8204,7 +8204,7 @@ Neostygmina
 1 x N(4, 0, 0)
 1 x O(0, 1, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 31
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 31
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -8304,7 +8304,7 @@ Nimesulid
 1 x O(2, 0, 0)
 1 x O(1, 0, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 25
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 25
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -8476,7 +8476,7 @@ Niklozamid
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 22
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 22
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -8715,7 +8715,7 @@ Chlorek suksametoniowy
 2 x N(4, 0, 0)
 2 x O(2, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 47
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 47
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -8910,7 +8910,7 @@ Oranż GGN
 4 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 26
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 26
 Wiazania podwojne: 13
 Wiazania potrojne: 0
 
@@ -9251,7 +9251,7 @@ Pirokton olaminy
 1 x O(1, 0, 0)
 1 x O(0, 1, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 47
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 47
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -9273,7 +9273,7 @@ Indygokarmin
 6 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 26
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 26
 Wiazania podwojne: 13
 Wiazania potrojne: 0
 
@@ -9517,7 +9517,7 @@ Czerwień litolowa BK
 2 x O(1, 0, 0)
 3 x O(0, 1, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 29
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 29
 Wiazania podwojne: 12
 Wiazania potrojne: 0
 
@@ -9585,7 +9585,7 @@ Szkarłat GN
 4 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 32
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 32
 Wiazania podwojne: 13
 Wiazania potrojne: 0
 
@@ -9600,7 +9600,7 @@ Czerwień allura
 2 x O(1, 0, 0)
 1 x O(2, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 33
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 33
 Wiazania podwojne: 13
 Wiazania potrojne: 0
 
@@ -9636,7 +9636,7 @@ Nitrendypina
 2 x O(2, 0, 0)
 3 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 39
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 39
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -9879,7 +9879,7 @@ Kokamidopropylobetaina
 1 x N(4, 0, 0)
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 59
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 59
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -9892,7 +9892,7 @@ Amarant (chemia)
 7 x O(0, 1, 0)
 3 x O(1, 0, 0)
 3 x S(2, 2, 0)
-Wiazania pojedyncze: 32
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 32
 Wiazania podwojne: 17
 Wiazania potrojne: 0
 
@@ -9905,7 +9905,7 @@ Czerwień koszenilowa A
 7 x O(0, 1, 0)
 3 x O(1, 0, 0)
 3 x S(2, 2, 0)
-Wiazania pojedyncze: 32
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 32
 Wiazania podwojne: 17
 Wiazania potrojne: 0
 
@@ -9918,7 +9918,7 @@ Azorubina
 5 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 31
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 31
 Wiazania podwojne: 15
 Wiazania potrojne: 0
 
@@ -10041,7 +10041,7 @@ Nizoldypina
 3 x O(0, 1, 0)
 2 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 45
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 45
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -10241,7 +10241,7 @@ Nimodypina
 3 x O(0, 1, 0)
 3 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 49
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 49
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -10425,7 +10425,7 @@ Trimetafan
 2 x N(3, 0, 0)
 1 x O(0, 1, 0)
 1 x S(3, 0, 0)
-Wiazania pojedyncze: 48
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 48
 Wiazania podwojne: 7
 Wiazania potrojne: 0
 
@@ -10543,7 +10543,7 @@ Zieleń malachitowa
 25 x H(1, 0, 0)
 1 x N(3, 0, 0)
 1 x N(2, 1, 0)
-Wiazania pojedyncze: 42
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 42
 Wiazania podwojne: 10
 Wiazania potrojne: 0
 
@@ -10678,7 +10678,7 @@ Betanina
 9 x O(2, 0, 0)
 3 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 59
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 59
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -10875,7 +10875,7 @@ Cylnidypina
 3 x O(0, 1, 0)
 3 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 54
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 54
 Wiazania podwojne: 12
 Wiazania potrojne: 0
 
@@ -10900,7 +10900,7 @@ Błękit patentowy V
 4 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 56
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 56
 Wiazania podwojne: 14
 Wiazania potrojne: 0
 
@@ -10914,7 +10914,7 @@ Zieleń brylantowa
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 57
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 57
 Wiazania podwojne: 12
 Wiazania potrojne: 0
 
@@ -11017,7 +11017,7 @@ Rodamina B
 1 x N(2, 1, 0)
 2 x O(2, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 56
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 56
 Wiazania podwojne: 11
 Wiazania potrojne: 0
 
@@ -11029,7 +11029,7 @@ Benzoesan denatonium
 1 x N(3, 0, 0)
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 57
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 57
 Wiazania podwojne: 11
 Wiazania potrojne: 0
 
@@ -11084,7 +11084,7 @@ Tetrachlorodinitroetan
 2 x N(2, 1, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 9
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 9
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -11094,7 +11094,7 @@ Wiazania potrojne: 0
 2 x N(2, 1, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 6
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 6
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -11181,7 +11181,7 @@ Szczawian amonu
 2 x N(4, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 11
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 11
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -11190,7 +11190,7 @@ Piorunian rtęci(II)
 1 x Hg(2, 0, 0)
 2 x N(1, 0, 1)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 4
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 4
 Wiazania podwojne: 0
 Wiazania potrojne: 2
 
@@ -11220,7 +11220,7 @@ Stains-all
 1 x N(3, 0, 0)
 1 x N(2, 1, 0)
 2 x S(2, 0, 0)
-Wiazania pojedyncze: 53
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 53
 Wiazania podwojne: 13
 Wiazania potrojne: 0
 
@@ -11317,7 +11317,7 @@ Wekuronium
 1 x N(4, 0, 0)
 2 x O(0, 1, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 100
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 100
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -11334,7 +11334,7 @@ Błękit brylantowy FCF
 6 x O(0, 1, 0)
 3 x O(1, 0, 0)
 3 x S(2, 2, 0)
-Wiazania pojedyncze: 67
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 67
 Wiazania podwojne: 22
 Wiazania potrojne: 0
 
@@ -11355,7 +11355,7 @@ Tubokuraryna
 1 x N(3, 0, 0)
 1 x N(4, 0, 0)
 6 x O(2, 0, 0)
-Wiazania pojedyncze: 80
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 80
 Wiazania podwojne: 12
 Wiazania potrojne: 0
 
@@ -11587,7 +11587,7 @@ Atrakurium
 2 x N(4, 0, 0)
 10 x O(2, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 130
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 130
 Wiazania podwojne: 14
 Wiazania potrojne: 0
 
@@ -11712,7 +11712,7 @@ Cisatrakurium
 6 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 150
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 150
 Wiazania podwojne: 24
 Wiazania potrojne: 0
 
@@ -11819,7 +11819,7 @@ DMDNB
 2 x N(2, 1, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 21
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 21
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -11888,7 +11888,7 @@ Meldonium
 1 x N(3, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 22
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 22
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -11900,7 +11900,7 @@ Karboplatyna
 2 x O(0, 1, 0)
 2 x O(2, 0, 0)
 1 x Pt(0, 0, 0)
-Wiazania pojedyncze: 20
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 20
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -11924,7 +11924,7 @@ Karbachol
 1 x N(3, 0, 0)
 1 x O(2, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 23
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 23
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -11967,7 +11967,7 @@ Wiazania potrojne: 0
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 12
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 12
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -11988,7 +11988,7 @@ Acypimoks
 1 x O(1, 0, 0)
 1 x O(0, 1, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 13
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 13
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -12018,7 +12018,7 @@ Diazotan izosorbidu
 4 x O(2, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 23
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 23
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -12158,7 +12158,7 @@ Pralidoksym
 1 x N(1, 1, 0)
 1 x N(2, 1, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 15
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 15
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -12500,7 +12500,7 @@ Karbaminian amonu
 1 x N(4, 0, 0)
 1 x O(1, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 8
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 8
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -12520,7 +12520,7 @@ Sól Mohra
 4 x O(1, 0, 0)
 4 x O(0, 1, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 12
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 12
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -12540,7 +12540,7 @@ Siarczan amonu
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 10
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 10
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -12559,7 +12559,7 @@ Azotan rtęci(II)
 2 x N(2, 1, 0)
 2 x O(0, 1, 0)
 4 x O(1, 0, 0)
-Wiazania pojedyncze: 4
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 4
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -12574,7 +12574,7 @@ Tlenek diazotu
 1 x N(0, 0, 1)
 1 x N(1, 0, 1)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 0
 Wiazania potrojne: 1
 
@@ -12583,7 +12583,7 @@ Tritlenek diazotu
 1 x N(2, 1, 0)
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -12591,7 +12591,7 @@ Tetratlenek diazotu
 2 x N(2, 1, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 3
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 3
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -12600,7 +12600,7 @@ Pentatlenek diazotu
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 4
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 4
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -12636,7 +12636,7 @@ Nifurtymoks
 1 x O(2, 0, 0)
 1 x O(1, 0, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 27
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 27
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -12715,7 +12715,7 @@ Mureksyna
 1 x N(3, 0, 0)
 1 x O(2, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 30
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 30
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -12773,7 +12773,7 @@ Feksynidazol
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x S(2, 0, 0)
-Wiazania pojedyncze: 27
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 27
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -12863,7 +12863,7 @@ Magnezon
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 21
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 21
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -12905,7 +12905,7 @@ Metamizol
 3 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 31
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 31
 Wiazania podwojne: 7
 Wiazania potrojne: 0
 
@@ -13003,7 +13003,7 @@ Entakapon
 2 x O(0, 1, 0)
 2 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 30
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 30
 Wiazania podwojne: 6
 Wiazania potrojne: 1
 
@@ -13051,7 +13051,7 @@ Oksamnichina
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 38
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 38
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -13076,7 +13076,7 @@ Klonazepam
 1 x N(1, 1, 0)
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 25
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 25
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -13089,7 +13089,7 @@ Nitrazepam
 1 x N(1, 1, 0)
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 25
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 25
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -13187,7 +13187,7 @@ Błękit toluidynowy
 1 x N(2, 1, 0)
 1 x N(1, 1, 0)
 1 x S(2, 0, 0)
-Wiazania pojedyncze: 30
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 30
 Wiazania podwojne: 7
 Wiazania potrojne: 0
 
@@ -13271,7 +13271,7 @@ Flunitrazepam
 1 x N(1, 1, 0)
 1 x O(1, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 28
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 28
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -13296,7 +13296,7 @@ Nimetazepam
 1 x N(1, 1, 0)
 1 x O(1, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 28
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 28
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -13418,7 +13418,7 @@ Błękit metylenowy
 1 x N(1, 1, 0)
 1 x N(2, 1, 0)
 1 x S(2, 0, 0)
-Wiazania pojedyncze: 33
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 33
 Wiazania podwojne: 7
 Wiazania potrojne: 0
 
@@ -13638,7 +13638,7 @@ Czerwień 2G
 6 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 32
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 32
 Wiazania podwojne: 14
 Wiazania potrojne: 0
 
@@ -13900,7 +13900,7 @@ Nilwadypina
 3 x O(0, 1, 0)
 2 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 39
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 39
 Wiazania podwojne: 8
 Wiazania potrojne: 1
 
@@ -13995,7 +13995,7 @@ Czerń eriochromowa T
 4 x O(0, 1, 0)
 2 x O(1, 0, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 32
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 32
 Wiazania podwojne: 14
 Wiazania potrojne: 0
 
@@ -14028,7 +14028,7 @@ Fuksyna
 21 x H(1, 0, 0)
 1 x N(2, 1, 0)
 2 x N(3, 0, 0)
-Wiazania pojedyncze: 36
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 36
 Wiazania podwojne: 10
 Wiazania potrojne: 0
 
@@ -14163,7 +14163,7 @@ Bromek etydyny
 20 x H(1, 0, 0)
 1 x N(2, 1, 0)
 2 x N(3, 0, 0)
-Wiazania pojedyncze: 37
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 37
 Wiazania podwojne: 10
 Wiazania potrojne: 0
 
@@ -14569,7 +14569,7 @@ Fiolet krystaliczny
 30 x H(1, 0, 0)
 2 x N(3, 0, 0)
 1 x N(2, 1, 0)
-Wiazania pojedyncze: 50
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 50
 Wiazania podwojne: 10
 Wiazania potrojne: 0
 
@@ -14628,7 +14628,7 @@ Barnidypina
 2 x O(2, 0, 0)
 3 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 57
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 57
 Wiazania podwojne: 11
 Wiazania potrojne: 0
 
@@ -14665,7 +14665,7 @@ Benidypina
 3 x O(0, 1, 0)
 2 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 60
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 60
 Wiazania podwojne: 11
 Wiazania potrojne: 0
 
@@ -14818,7 +14818,7 @@ Lerkanidypina
 2 x O(2, 0, 0)
 3 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 75
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 75
 Wiazania podwojne: 14
 Wiazania potrojne: 0
 
@@ -14831,7 +14831,7 @@ Błękit anilinowy
 6 x O(0, 1, 0)
 3 x O(1, 0, 0)
 3 x S(2, 2, 0)
-Wiazania pojedyncze: 58
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 58
 Wiazania podwojne: 25
 Wiazania potrojne: 0
 
@@ -14863,7 +14863,7 @@ Nitrogliceryna
 3 x O(2, 0, 0)
 3 x O(0, 1, 0)
 3 x O(1, 0, 0)
-Wiazania pojedyncze: 16
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 16
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -15030,7 +15030,7 @@ Pikrynian sodu
 1 x Na(0, 0, 0)
 3 x O(0, 1, 0)
 4 x O(1, 0, 0)
-Wiazania pojedyncze: 12
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 12
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -15040,7 +15040,7 @@ Wiazania potrojne: 0
 3 x N(2, 1, 0)
 3 x O(0, 1, 0)
 3 x O(1, 0, 0)
-Wiazania pojedyncze: 12
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 12
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -15050,7 +15050,7 @@ Wiazania potrojne: 0
 3 x N(2, 1, 0)
 3 x O(0, 1, 0)
 3 x O(1, 0, 0)
-Wiazania pojedyncze: 12
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 12
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -15061,7 +15061,7 @@ Kwas pikrynowy
 3 x O(0, 1, 0)
 3 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 13
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 13
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -15073,7 +15073,7 @@ Kwas 2,4,6-trinitrobenzenosulfonowy
 3 x O(1, 0, 0)
 1 x O(2, 0, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 14
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 14
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -15126,7 +15126,7 @@ Kupferron
 1 x N(4, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 15
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 15
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -15140,7 +15140,7 @@ Metronidazol
 1 x O(2, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 18
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 18
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -15151,7 +15151,7 @@ Styfninian ołowiu
 3 x O(0, 1, 0)
 5 x O(1, 0, 0)
 1 x Pb(0, 0, 0)
-Wiazania pojedyncze: 12
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 12
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -15192,7 +15192,7 @@ Trotyl
 3 x N(2, 1, 0)
 3 x O(0, 1, 0)
 3 x O(1, 0, 0)
-Wiazania pojedyncze: 15
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 15
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -15257,7 +15257,7 @@ Tinidazol
 3 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 24
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 24
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -15305,7 +15305,7 @@ Furazolidon
 2 x O(2, 0, 0)
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 19
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 19
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -15319,7 +15319,7 @@ Nikorandil
 2 x O(0, 1, 0)
 1 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 19
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 19
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -15442,7 +15442,7 @@ Azydek ołowiu(II)
 2 x N(0, 2, 0)
 2 x N(1, 1, 0)
 1 x Pb(2, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -15570,7 +15570,7 @@ Furazydyna
 3 x O(0, 1, 0)
 1 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 21
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 21
 Wiazania podwojne: 7
 Wiazania potrojne: 0
 
@@ -15617,7 +15617,7 @@ Benznidazol
 1 x N(2, 1, 0)
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 25
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 25
 Wiazania podwojne: 7
 Wiazania potrojne: 0
 
@@ -15696,7 +15696,7 @@ Ranitydyna
 1 x O(1, 0, 0)
 1 x O(2, 0, 0)
 1 x S(2, 0, 0)
-Wiazania pojedyncze: 39
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 39
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -15732,7 +15732,7 @@ Dantrolen
 3 x O(0, 1, 0)
 1 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 26
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 26
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -15767,7 +15767,7 @@ Azoksym
 2 x N(3, 0, 0)
 2 x O(0, 1, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 30
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 30
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -15846,7 +15846,7 @@ Wiazania potrojne: 0
 5 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 30
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 30
 Wiazania podwojne: 13
 Wiazania potrojne: 0
 
@@ -15882,7 +15882,7 @@ Tartrazyna
 6 x O(0, 1, 0)
 3 x O(1, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 28
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 28
 Wiazania podwojne: 14
 Wiazania potrojne: 0
 
@@ -15987,7 +15987,7 @@ Fakolizyna
 4 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 30
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 30
 Wiazania podwojne: 14
 Wiazania potrojne: 0
 
@@ -16020,7 +16020,7 @@ Fenosafranina
 1 x N(2, 1, 0)
 1 x N(1, 1, 0)
 2 x N(3, 0, 0)
-Wiazania pojedyncze: 30
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 30
 Wiazania podwojne: 10
 Wiazania potrojne: 0
 
@@ -16047,7 +16047,7 @@ Mezokarb
 1 x N(3, 0, 0)
 1 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 35
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 35
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -16136,7 +16136,7 @@ Safranina
 2 x N(3, 0, 0)
 1 x N(2, 1, 0)
 1 x N(1, 1, 0)
-Wiazania pojedyncze: 36
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 36
 Wiazania podwojne: 10
 Wiazania potrojne: 0
 
@@ -16173,7 +16173,7 @@ Klonitazen
 1 x N(1, 1, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 44
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 44
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -16237,7 +16237,7 @@ Cefsulodyna
 1 x O(1, 0, 0)
 1 x S(2, 0, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 46
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 46
 Wiazania podwojne: 13
 Wiazania potrojne: 0
 
@@ -16276,7 +16276,7 @@ Etonitazen
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 51
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 51
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -16300,7 +16300,7 @@ Distygmina
 2 x N(2, 1, 0)
 2 x O(0, 1, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 55
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 55
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -16425,7 +16425,7 @@ Delamanid
 4 x O(2, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 58
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 58
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -16440,7 +16440,7 @@ Brąz HT
 2 x O(1, 0, 0)
 1 x O(2, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 45
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 45
 Wiazania podwojne: 19
 Wiazania potrojne: 0
 
@@ -16539,7 +16539,7 @@ Nitrotriazolon
 1 x N(2, 1, 0)
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 8
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 8
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -16548,7 +16548,7 @@ Tetranitroeten
 4 x N(2, 1, 0)
 4 x O(0, 1, 0)
 4 x O(1, 0, 0)
-Wiazania pojedyncze: 8
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 8
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -16571,7 +16571,7 @@ SYBR Green
 3 x N(3, 0, 0)
 1 x N(2, 1, 0)
 1 x S(2, 0, 0)
-Wiazania pojedyncze: 66
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 66
 Wiazania podwojne: 12
 Wiazania potrojne: 0
 
@@ -16655,7 +16655,7 @@ Manidypina
 3 x O(0, 1, 0)
 2 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 73
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 73
 Wiazania podwojne: 14
 Wiazania potrojne: 0
 
@@ -16780,7 +16780,7 @@ Chlorofil A
 2 x N(3, 0, 0)
 3 x O(0, 1, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 130
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 130
 Wiazania podwojne: 15
 Wiazania potrojne: 0
 
@@ -16860,7 +16860,7 @@ Pentryt
 4 x O(2, 0, 0)
 4 x O(0, 1, 0)
 4 x O(1, 0, 0)
-Wiazania pojedyncze: 24
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 24
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -16899,7 +16899,7 @@ Wiazania potrojne: 0
 2 x N(3, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 15
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 15
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -16910,7 +16910,7 @@ Pikrynian amonu
 1 x N(4, 0, 0)
 3 x O(0, 1, 0)
 4 x O(1, 0, 0)
-Wiazania pojedyncze: 16
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 16
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -17021,7 +17021,7 @@ Molsydomina
 1 x N(3, 0, 0)
 3 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 29
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 29
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -17033,7 +17033,7 @@ Nitroguanidyna
 2 x N(3, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 8
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 8
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -17042,7 +17042,7 @@ Tetranitrometan
 4 x N(2, 1, 0)
 4 x O(0, 1, 0)
 4 x O(1, 0, 0)
-Wiazania pojedyncze: 8
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 8
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -17051,7 +17051,7 @@ Azydek nitrozylu
 1 x N(0, 2, 0)
 2 x N(1, 1, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -17060,7 +17060,7 @@ Trinitroamid
 3 x N(2, 1, 0)
 3 x O(0, 1, 0)
 3 x O(1, 0, 0)
-Wiazania pojedyncze: 6
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 6
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -17099,7 +17099,7 @@ Guanozyno-5′-monofosforan disodu
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
 1 x P(3, 1, 0)
-Wiazania pojedyncze: 33
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 33
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -17182,7 +17182,7 @@ Azydotymidyna
 1 x N(0, 1, 0)
 2 x O(0, 1, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 28
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 28
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -17346,7 +17346,7 @@ Teofilinian choliny
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 37
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 37
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -17473,7 +17473,7 @@ Gadodiamid
 5 x N(3, 0, 0)
 5 x O(0, 1, 0)
 3 x O(1, 0, 0)
-Wiazania pojedyncze: 49
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 49
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -17497,7 +17497,7 @@ DPPH
 3 x N(2, 1, 0)
 3 x O(0, 1, 0)
 3 x O(1, 0, 0)
-Wiazania pojedyncze: 31
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 31
 Wiazania podwojne: 12
 Wiazania potrojne: 0
 
@@ -17611,7 +17611,7 @@ Merkurofilina
 2 x O(1, 0, 0)
 1 x O(2, 0, 0)
 4 x O(0, 1, 0)
-Wiazania pojedyncze: 66
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 66
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -17733,7 +17733,7 @@ Czerń 7984
 8 x O(0, 1, 0)
 1 x O(2, 0, 0)
 4 x S(2, 2, 0)
-Wiazania pojedyncze: 44
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 44
 Wiazania podwojne: 23
 Wiazania potrojne: 0
 
@@ -17797,7 +17797,7 @@ Czerń PN
 10 x O(0, 1, 0)
 4 x O(1, 0, 0)
 4 x S(2, 2, 0)
-Wiazania pojedyncze: 48
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 48
 Wiazania podwojne: 24
 Wiazania potrojne: 0
 
@@ -18021,7 +18021,7 @@ Klotianidyna
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x S(2, 0, 0)
-Wiazania pojedyncze: 19
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 19
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -18044,7 +18044,7 @@ Tetryl
 4 x N(2, 1, 0)
 4 x O(0, 1, 0)
 4 x O(1, 0, 0)
-Wiazania pojedyncze: 18
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 18
 Wiazania podwojne: 7
 Wiazania potrojne: 0
 
@@ -18092,7 +18092,7 @@ Imidaklopryd
 1 x N(2, 1, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 23
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 23
 Wiazania podwojne: 5
 Wiazania potrojne: 0
 
@@ -18235,7 +18235,7 @@ Ro15-4513
 1 x N(0, 1, 0)
 1 x O(2, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 31
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 31
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -18293,7 +18293,7 @@ Cefepim
 1 x O(2, 0, 0)
 1 x O(1, 0, 0)
 2 x S(2, 0, 0)
-Wiazania pojedyncze: 52
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 52
 Wiazania podwojne: 7
 Wiazania potrojne: 0
 
@@ -18333,7 +18333,7 @@ Cefpirom
 3 x O(0, 1, 0)
 1 x O(1, 0, 0)
 2 x S(2, 0, 0)
-Wiazania pojedyncze: 51
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 51
 Wiazania podwojne: 10
 Wiazania potrojne: 0
 
@@ -18348,7 +18348,7 @@ Ceftazydym
 2 x O(2, 0, 0)
 1 x O(1, 0, 0)
 2 x S(2, 0, 0)
-Wiazania pojedyncze: 51
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 51
 Wiazania podwojne: 11
 Wiazania potrojne: 0
 
@@ -18387,7 +18387,7 @@ Loprazolam
 1 x N(2, 1, 0)
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 47
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 47
 Wiazania podwojne: 11
 Wiazania potrojne: 0
 
@@ -18544,7 +18544,7 @@ Czerwień Kongo
 4 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 51
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 51
 Wiazania podwojne: 22
 Wiazania potrojne: 0
 
@@ -18553,7 +18553,7 @@ Ferroina
 1 x Fe(0, 0, 0)
 24 x H(1, 0, 0)
 6 x N(1, 1, 0)
-Wiazania pojedyncze: 51
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 51
 Wiazania podwojne: 21
 Wiazania potrojne: 0
 
@@ -18633,7 +18633,7 @@ Heksogen
 3 x N(2, 1, 0)
 3 x O(0, 1, 0)
 3 x O(1, 0, 0)
-Wiazania pojedyncze: 18
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 18
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -18713,7 +18713,7 @@ Nitromannit
 6 x O(2, 0, 0)
 6 x O(0, 1, 0)
 6 x O(1, 0, 0)
-Wiazania pojedyncze: 31
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 31
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -18734,7 +18734,7 @@ Mureksyd
 1 x N(4, 0, 0)
 5 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 21
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 21
 Wiazania podwojne: 7
 Wiazania potrojne: 0
 
@@ -18743,7 +18743,7 @@ Wiazania potrojne: 0
 1 x Fe(0, 0, 0)
 3 x K(0, 0, 0)
 6 x N(0, 0, 1)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 6
 
@@ -18769,7 +18769,7 @@ Heksyl
 1 x N(3, 0, 0)
 6 x O(0, 1, 0)
 6 x O(1, 0, 0)
-Wiazania pojedyncze: 25
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 25
 Wiazania podwojne: 12
 Wiazania potrojne: 0
 
@@ -18820,7 +18820,7 @@ Dinukleotyd nikotynoamidoadeninowy
 3 x O(0, 1, 0)
 1 x O(1, 0, 0)
 2 x P(3, 1, 0)
-Wiazania pojedyncze: 65
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 65
 Wiazania podwojne: 10
 Wiazania potrojne: 0
 
@@ -19052,7 +19052,7 @@ Azatiopryna
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x S(2, 0, 0)
-Wiazania pojedyncze: 21
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 21
 Wiazania podwojne: 7
 Wiazania potrojne: 0
 
@@ -19121,7 +19121,7 @@ Fosamil ceftaroliny
 1 x O(1, 0, 0)
 1 x P(3, 1, 0)
 4 x S(2, 0, 0)
-Wiazania pojedyncze: 63
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 63
 Wiazania podwojne: 14
 Wiazania potrojne: 0
 
@@ -19250,7 +19250,7 @@ Oktogen
 4 x N(2, 1, 0)
 4 x O(0, 1, 0)
 4 x O(1, 0, 0)
-Wiazania pojedyncze: 24
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 24
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -19334,7 +19334,7 @@ Diadenozyno tetrafosforan
 4 x O(0, 1, 0)
 4 x O(1, 0, 0)
 4 x P(3, 1, 0)
-Wiazania pojedyncze: 70
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 70
 Wiazania podwojne: 12
 Wiazania potrojne: 0
 
@@ -19514,7 +19514,7 @@ Wiazania potrojne: 0
 1 x N(3, 0, 0)
 3 x N(0, 2, 0)
 3 x N(0, 1, 0)
-Wiazania pojedyncze: 7
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 7
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -19582,7 +19582,7 @@ Błękit alcjański
 6 x N(1, 1, 0)
 2 x N(2, 0, 0)
 4 x S(2, 0, 0)
-Wiazania pojedyncze: 129
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 129
 Wiazania podwojne: 23
 Wiazania potrojne: 0
 
@@ -19608,7 +19608,7 @@ Bleomycyna
 13 x O(2, 0, 0)
 2 x S(2, 0, 0)
 1 x S(3, 0, 0)
-Wiazania pojedyncze: 168
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 168
 Wiazania podwojne: 17
 Wiazania potrojne: 0
 
@@ -19715,7 +19715,7 @@ Wodorotlenek baru
 1 x Ba(0, 0, 0)
 2 x H(1, 0, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -19724,7 +19724,7 @@ Boran baru
 1 x Ba(0, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -19735,7 +19735,7 @@ Octan baru
 6 x H(1, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 10
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 10
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -19749,7 +19749,7 @@ Wiazania potrojne: 0
 Nadtlenek baru
 1 x Ba(0, 0, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -19766,7 +19766,7 @@ Wiazania potrojne: 0
 Jodek berylu
 1 x Be(0, 0, 0)
 2 x I(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -19776,7 +19776,7 @@ Kseroform
 18 x C(2, 1, 0)
 6 x H(1, 0, 0)
 3 x O(1, 0, 0)
-Wiazania pojedyncze: 27
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 27
 Wiazania podwojne: 9
 Wiazania potrojne: 0
 
@@ -19857,7 +19857,7 @@ Borowodorek litu
 1 x B(4, 0, 0)
 4 x H(1, 0, 0)
 1 x Li(0, 0, 0)
-Wiazania pojedyncze: 4
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 4
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -19866,7 +19866,7 @@ Nadboran sodu
 4 x H(1, 0, 0)
 2 x Na(0, 0, 0)
 8 x O(2, 0, 0)
-Wiazania pojedyncze: 14
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 14
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -19904,7 +19904,7 @@ Bromian potasu
 1 x K(0, 0, 0)
 1 x O(1, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -20008,7 +20008,7 @@ Merkurochrom
 2 x O(0, 1, 0)
 2 x O(2, 0, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 29
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 29
 Wiazania podwojne: 11
 Wiazania potrojne: 0
 
@@ -20074,7 +20074,7 @@ Wiazania potrojne: 0
 Bromek neptunu(IV)
 4 x Br(0, 0, 0)
 1 x Np(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -20082,7 +20082,7 @@ Wodorotlenek cezu
 1 x Cs(1, 0, 0)
 1 x H(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -20091,14 +20091,14 @@ Węglan cezu
 2 x Cs(0, 0, 0)
 1 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
 Tlenek cezu
 2 x Cs(0, 0, 0)
 1 x O(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -20227,7 +20227,7 @@ Sambicyjanina
 29 x H(1, 0, 0)
 14 x O(2, 0, 0)
 1 x O(1, 1, 0)
-Wiazania pojedyncze: 66
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 66
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -20457,7 +20457,7 @@ Podchloryn wapnia
 1 x Ca(0, 0, 0)
 2 x Cl(1, 0, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -20492,7 +20492,7 @@ Chloran potasu
 1 x K(0, 0, 0)
 1 x O(1, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -20501,7 +20501,7 @@ Chloryn sodu
 1 x Na(0, 0, 0)
 1 x O(1, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -20510,7 +20510,7 @@ Chloran sodu
 1 x Na(0, 0, 0)
 1 x O(1, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -20519,7 +20519,7 @@ Nadchloran sodu
 1 x Na(0, 0, 0)
 1 x O(1, 0, 0)
 3 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -20535,7 +20535,7 @@ Nadchlorany
 1 x Cl(1, 3, 0)
 1 x O(1, 0, 0)
 3 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -20553,14 +20553,14 @@ Nadchloran potasu
 1 x K(0, 0, 0)
 1 x O(1, 0, 0)
 3 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
 Chlorek litu
 1 x Cl(0, 0, 0)
 1 x Li(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -20569,7 +20569,7 @@ Nadchloran litu
 1 x Li(0, 0, 0)
 1 x O(1, 0, 0)
 3 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -20578,14 +20578,21 @@ Nadchloran magnezu
 1 x Mg(0, 0, 0)
 2 x O(1, 0, 0)
 6 x O(0, 1, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 6
+Wiazania potrojne: 0
+
+Chlorek sodu
+1 x Cl(0, 0, 0)
+1 x Na(0, 0, 0)
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
+Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Chlorek rubidu
 1 x Cl(0, 0, 0)
 1 x Rb(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -20803,7 +20810,7 @@ Wiazania potrojne: 0
 Chlorek radu
 2 x Cl(0, 0, 0)
 1 x Ra(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -20826,7 +20833,7 @@ Wiazania potrojne: 0
 Chlorek strontu
 2 x Cl(0, 0, 0)
 1 x Sr(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -20855,7 +20862,7 @@ Fosfon D
 1 x Cl(0, 0, 0)
 32 x H(1, 0, 0)
 1 x P(4, 0, 0)
-Wiazania pojedyncze: 51
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 51
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -21007,7 +21014,7 @@ Wiazania potrojne: 0
 Chlorek platyny(IV)
 4 x Cl(0, 0, 0)
 2 x Pt(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -21082,7 +21089,7 @@ Kwas chloroplatynowy
 6 x Cl(1, 0, 0)
 2 x H(0, 0, 0)
 1 x Pt(6, 0, 0)
-Wiazania pojedyncze: 6
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 6
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -21098,7 +21105,7 @@ Wiazania potrojne: 0
 Fluorek chromu(III) [Cr+2].[F-].[F-].[F-],
 1 x Cr(0, 0, 0)
 3 x F(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -21114,7 +21121,7 @@ Chromian żelaza(III)
 2 x Fe(0, 0, 0)
 6 x O(1, 0, 0)
 6 x O(0, 1, 0)
-Wiazania pojedyncze: 6
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 6
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -21159,7 +21166,7 @@ Octan cynku
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 1 x Zn(0, 0, 0)
-Wiazania pojedyncze: 10
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 10
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -21167,7 +21174,7 @@ Kalamina
 2 x Fe(0, 0, 0)
 4 x O(0, 0, 0)
 1 x Zn(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -21189,7 +21196,7 @@ Mleczan cyrkonu
 4 x O(2, 0, 0)
 4 x O(1, 0, 0)
 1 x Zr(0, 0, 0)
-Wiazania pojedyncze: 36
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 36
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -21253,7 +21260,7 @@ Fluorooctan sodu
 1 x Na(0, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 5
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 5
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -21386,14 +21393,14 @@ Fluorofosforan sodu
 2 x O(1, 0, 0)
 1 x O(0, 1, 0)
 1 x P(3, 1, 0)
-Wiazania pojedyncze: 3
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 3
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
 Fluorek sodu
 1 x F(0, 0, 0)
 1 x Na(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -21453,7 +21460,7 @@ Wiazania potrojne: 0
 Fluorek strontu
 2 x F(0, 0, 0)
 1 x Sr(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -21467,7 +21474,7 @@ Wiazania potrojne: 0
 Fluorek złota(III)
 1 x Au(0, 0, 0)
 3 x F(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -21597,7 +21604,7 @@ Wiazania potrojne: 0
 Fluorek platyny(VI)
 6 x F(1, 0, 0)
 1 x Pt(6, 0, 0)
-Wiazania pojedyncze: 6
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 6
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -21838,7 +21845,7 @@ Wodorofosforan wapnia
 1 x O(0, 1, 0)
 2 x O(1, 0, 0)
 1 x P(3, 1, 0)
-Wiazania pojedyncze: 4
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 4
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -21928,7 +21935,7 @@ Diwodorofosforan wapnia
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x P(3, 1, 0)
-Wiazania pojedyncze: 10
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 10
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -21937,7 +21944,7 @@ Fosforan żelaza(II)
 6 x O(1, 0, 0)
 2 x O(0, 1, 0)
 2 x P(3, 1, 0)
-Wiazania pojedyncze: 6
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 6
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -21987,13 +21994,13 @@ Fityna
 6 x O(0, 1, 0)
 12 x O(1, 0, 0)
 6 x P(3, 1, 0)
-Wiazania pojedyncze: 36
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 36
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
 
 2 x Ca(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -22003,7 +22010,7 @@ Difosforan żelaza(III)
 6 x O(0, 1, 0)
 3 x O(2, 0, 0)
 6 x P(3, 1, 0)
-Wiazania pojedyncze: 18
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 18
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -22011,7 +22018,7 @@ Wodorotlenek fransu
 1 x Fr(0, 0, 0)
 1 x H(1, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -22026,7 +22033,7 @@ Wiazania potrojne: 0
 Germanek magnezu
 1 x Ge(0, 0, 0)
 2 x Mg(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -22036,7 +22043,7 @@ Siarczan glinu potasu
 4 x O(1, 0, 0)
 4 x O(0, 1, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 4
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 4
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -22056,7 +22063,7 @@ Siarczan glinu
 6 x O(1, 0, 0)
 6 x O(0, 1, 0)
 3 x S(2, 2, 0)
-Wiazania pojedyncze: 6
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 6
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -22148,7 +22155,7 @@ Jodan potasu
 1 x K(0, 0, 0)
 1 x O(1, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22157,7 +22164,7 @@ Nadjodan potasu
 1 x K(0, 0, 0)
 1 x O(1, 0, 0)
 3 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -22166,7 +22173,7 @@ Jodan sodu
 1 x Na(0, 0, 0)
 1 x O(1, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22175,7 +22182,7 @@ Nadjodan sodu
 1 x Na(0, 0, 0)
 1 x O(1, 0, 0)
 3 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -22205,7 +22212,7 @@ Erytrozyna
 1 x O(0, 1, 0)
 2 x O(2, 0, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 29
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 29
 Wiazania podwojne: 10
 Wiazania potrojne: 0
 
@@ -22216,7 +22223,7 @@ Stearynian kadmu
 70 x H(1, 0, 0)
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 106
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 106
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22224,7 +22231,7 @@ Wodorotlenek kadmu
 1 x Cd(0, 0, 0)
 2 x H(1, 0, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -22238,7 +22245,7 @@ Wiazania potrojne: 0
 Tlenek kobaltu(II)
 1 x Co(0, 0, 0)
 1 x O(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -22267,7 +22274,7 @@ DSS (wzorzec NMR)
 1 x O(1, 0, 0)
 1 x S(2, 2, 0)
 1 x Si(4, 0, 0)
-Wiazania pojedyncze: 23
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 23
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22301,7 +22308,7 @@ Stearynian litu
 1 x Li(0, 0, 0)
 1 x O(1, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 53
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 53
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -22310,7 +22317,7 @@ Niobian litu
 1 x Nb(1, 2, 0)
 1 x O(1, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22319,7 +22326,7 @@ Węglan litu
 2 x Li(0, 0, 0)
 1 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -22328,14 +22335,14 @@ Molibdenian litu
 1 x Mo(2, 2, 0)
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Tlenek litu
 2 x Li(0, 0, 0)
 1 x O(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -22344,7 +22351,7 @@ Siarczan litu
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22355,7 +22362,7 @@ Walproinian magnezu
 1 x Mg(0, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 46
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 46
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22366,7 +22373,7 @@ Stearynian magnezu
 1 x Mg(0, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 106
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 106
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22377,7 +22384,7 @@ Octan magnezu
 1 x Mg(0, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 10
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 10
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22393,7 +22400,7 @@ Siarczan magnezu
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22405,7 +22412,7 @@ Cytrynian magnezu
 6 x O(0, 1, 0)
 6 x O(1, 0, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 28
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 28
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -22417,7 +22424,7 @@ MMT
 3 x H(1, 0, 0)
 1 x Mn(0, 0, 0)
 3 x O(0, 0, 1)
-Wiazania pojedyncze: 7
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 7
 Wiazania podwojne: 2
 Wiazania potrojne: 3
 
@@ -22426,7 +22433,7 @@ Nadmanganian wapnia
 2 x Mn(1, 3, 0)
 2 x O(1, 0, 0)
 6 x O(0, 1, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -22434,7 +22441,7 @@ Wodorotlenek manganu(II)
 2 x H(1, 0, 0)
 1 x Mn(0, 0, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -22451,7 +22458,7 @@ Manganian potasu
 1 x Mn(2, 2, 0)
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22466,7 +22473,7 @@ Tytanian manganu(II)
 1 x Mn(0, 0, 0)
 3 x O(0, 0, 0)
 1 x Ti(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -22475,7 +22482,7 @@ Siarczan manganu(II)
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22495,21 +22502,21 @@ Węglan miedzi(II)
 1 x Cu(0, 0, 0)
 1 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
 Tlenek miedzi(II)
 1 x Cu(0, 0, 0)
 1 x O(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Acetylenek miedzi(I)
 2 x C(0, 0, 1)
 2 x Cu(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 1
 
@@ -22519,7 +22526,7 @@ Hydroksowęglan miedzi(II)
 2 x H(1, 0, 0)
 1 x O(0, 1, 0)
 4 x O(1, 0, 0)
-Wiazania pojedyncze: 4
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 4
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -22528,7 +22535,7 @@ Molibdenian potasu
 1 x Mo(2, 2, 0)
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22537,7 +22544,7 @@ Molibdenian sodu
 2 x Na(0, 0, 0)
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22546,7 +22553,7 @@ Molibdenian rubidu
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 2 x Rb(0, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22561,7 +22568,7 @@ Wodorotlenek niklu(II)
 2 x H(1, 0, 0)
 1 x Ni(0, 0, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -22577,14 +22584,14 @@ Siarczan niklu(II)
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Tlenek niklu(III)
 2 x Ni(0, 0, 0)
 3 x O(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -22603,7 +22610,7 @@ Octan ołowiu(II)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
 1 x Pb(0, 0, 0)
-Wiazania pojedyncze: 10
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 10
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22613,7 +22620,7 @@ Octan ołowiu(IV)
 6 x H(1, 0, 0)
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 10
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 10
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22629,7 +22636,7 @@ Wodorotlenek ołowiu(II)
 2 x H(1, 0, 0)
 2 x O(1, 0, 0)
 1 x Pb(0, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -22647,7 +22654,7 @@ Octan potasu
 1 x K(0, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 5
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 5
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -22658,7 +22665,7 @@ Propionian potasu
 1 x K(0, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 8
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 8
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -22670,7 +22677,7 @@ Mleczan potasu
 1 x O(1, 0, 0)
 1 x O(0, 1, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 9
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 9
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -22681,7 +22688,7 @@ Sól szczawikowa
 4 x O(0, 1, 0)
 3 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 9
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 9
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -22694,7 +22701,7 @@ Winian potasu sodu
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 11
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 11
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22705,7 +22712,7 @@ Sorbinian potasu
 1 x K(0, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 11
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 11
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -22715,7 +22722,7 @@ Benzoesan potasu
 1 x K(0, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 10
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 10
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -22732,7 +22739,7 @@ Wiazania potrojne: 0
 Wodorek potasu
 1 x H(0, 0, 0)
 1 x K(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -22752,14 +22759,14 @@ Wiazania potrojne: 0
 2 x K(1, 0, 0)
 2 x O(2, 0, 0)
 2 x O(0, 1, 0)
-Wiazania pojedyncze: 4
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 4
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
 Nadtlenek potasu
 2 x K(0, 0, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -22768,7 +22775,7 @@ Siarczyn potasu
 2 x O(1, 0, 0)
 1 x O(0, 1, 0)
 1 x S(2, 1, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -22778,7 +22785,7 @@ Disiarczyn potasu
 3 x O(0, 1, 0)
 1 x S(2, 1, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 3
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 3
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -22796,7 +22803,7 @@ Siarczan potasu
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22828,7 +22835,7 @@ Tiomersal
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x S(2, 0, 0)
-Wiazania pojedyncze: 18
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 18
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -22850,14 +22857,14 @@ Wodorotlenek rubidu
 1 x H(1, 0, 0)
 1 x O(2, 0, 0)
 1 x Rb(1, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Tlenek rubidu
 1 x O(0, 0, 0)
 2 x Rb(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -22910,7 +22917,7 @@ Laurylosiarczan sodu
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 39
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 39
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -22973,7 +22980,7 @@ Dokuzynian sodu
 4 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 60
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 60
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -23204,7 +23211,7 @@ Rongalit
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x S(2, 1, 0)
-Wiazania pojedyncze: 6
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 6
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -23241,7 +23248,7 @@ Siarczan żelaza(II)
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -23292,7 +23299,7 @@ Siarczyn sodu
 2 x O(1, 0, 0)
 1 x O(0, 1, 0)
 1 x S(2, 1, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -23301,7 +23308,7 @@ Siarczan sodu
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -23312,7 +23319,7 @@ Wodorosiarczan sodu
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x S(2, 2, 0)
-Wiazania pojedyncze: 3
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 3
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -23346,7 +23353,7 @@ Dobesylan wapnia
 4 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x S(2, 2, 0)
-Wiazania pojedyncze: 24
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 24
 Wiazania podwojne: 10
 Wiazania potrojne: 0
 
@@ -23382,7 +23389,7 @@ Mesna
 1 x O(1, 0, 0)
 1 x S(2, 2, 0)
 1 x S(2, 0, 0)
-Wiazania pojedyncze: 9
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 9
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -23461,7 +23468,7 @@ Wodorosiarczyn wapnia
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
 2 x S(2, 1, 0)
-Wiazania pojedyncze: 6
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 6
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -23479,7 +23486,7 @@ Ditionin sodu
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 2 x S(2, 1, 0)
-Wiazania pojedyncze: 3
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 3
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -23516,7 +23523,7 @@ Siarczan żelaza(III)
 6 x O(1, 0, 0)
 6 x O(0, 1, 0)
 3 x S(2, 2, 0)
-Wiazania pojedyncze: 6
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 6
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -23537,7 +23544,7 @@ Sugammadeks
 8 x O(0, 1, 0)
 8 x O(1, 0, 0)
 8 x S(2, 0, 0)
-Wiazania pojedyncze: 232
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 232
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -23548,14 +23555,14 @@ Octan srebra
 3 x H(1, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 5
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 5
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
 Acetylenek srebra
 2 x Ag(0, 0, 0)
 2 x C(0, 0, 1)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 1
 
@@ -23564,7 +23571,7 @@ Szczawian strontu
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
 1 x Sr(0, 0, 0)
-Wiazania pojedyncze: 3
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 3
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -23572,7 +23579,7 @@ Wodorotlenek strontu
 2 x H(1, 0, 0)
 2 x O(1, 0, 0)
 1 x Sr(0, 0, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -23583,7 +23590,7 @@ Stearynian sodu
 1 x Na(0, 0, 0)
 1 x O(1, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 53
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 53
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -23594,7 +23601,7 @@ Octan sodu
 1 x Na(0, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 5
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 5
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -23603,7 +23610,7 @@ Etanolan sodu
 5 x H(1, 0, 0)
 1 x Na(0, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 7
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 7
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -23614,7 +23621,7 @@ Propionian sodu
 1 x Na(0, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 8
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 8
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -23626,7 +23633,7 @@ Mleczan sodu
 1 x O(1, 0, 0)
 1 x O(0, 1, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 9
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 9
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -23636,7 +23643,7 @@ Moniliformina
 1 x Na(0, 0, 0)
 2 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 5
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 5
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -23645,7 +23652,7 @@ Fenolan sodu
 5 x H(1, 0, 0)
 1 x Na(0, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 9
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 9
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -23657,7 +23664,7 @@ Askorbinian sodu
 1 x O(0, 1, 0)
 4 x O(2, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 17
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 17
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -23667,7 +23674,7 @@ Benzoesan sodu
 1 x Na(0, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 10
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 10
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -23678,7 +23685,7 @@ Salicylan sodu
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 11
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 11
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -23687,7 +23694,7 @@ Metanolan sodu
 3 x H(1, 0, 0)
 1 x Na(0, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 4
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 4
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -23708,7 +23715,7 @@ Sorbinian sodu
 1 x Na(0, 0, 0)
 1 x O(0, 1, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 11
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 11
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -23716,7 +23723,7 @@ Wodorotlenek sodu
 1 x H(1, 0, 0)
 1 x Na(0, 0, 0)
 1 x O(1, 0, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -23728,7 +23735,7 @@ Winian sodu
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 11
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 11
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -23746,14 +23753,14 @@ Wiazania potrojne: 0
 Tlenek sodu
 2 x Na(0, 0, 0)
 1 x O(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
 Nadtlenek sodu
 2 x Na(0, 0, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -23762,7 +23769,7 @@ Wolframian sodu
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 1 x W(2, 2, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -23774,7 +23781,7 @@ Cytrynian sodu
 3 x O(0, 1, 0)
 3 x O(1, 0, 0)
 1 x O(2, 0, 0)
-Wiazania pojedyncze: 14
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 14
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -23797,7 +23804,7 @@ Wiazania potrojne: 0
 Tlenek technetu(VII)
 7 x O(0, 0, 0)
 2 x Tc(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -24797,7 +24804,7 @@ Wiazania potrojne: 0
 Tlenek węgla
 1 x C(0, 0, 1)
 1 x O(0, 0, 1)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 1
 
@@ -26458,7 +26465,7 @@ Wiazania potrojne: 0
 Nadtlenek wapnia
 1 x Ca(0, 0, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 1
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 1
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -27282,7 +27289,7 @@ Wodorowęglan wapnia
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 6
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 6
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -27291,7 +27298,7 @@ Węglan wapnia
 1 x Ca(0, 0, 0)
 2 x O(1, 0, 0)
 1 x O(0, 1, 0)
-Wiazania pojedyncze: 2
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 2
 Wiazania podwojne: 1
 Wiazania potrojne: 0
 
@@ -27407,7 +27414,7 @@ Sorbinian wapnia
 14 x H(1, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 22
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 22
 Wiazania podwojne: 6
 Wiazania potrojne: 0
 
@@ -27426,7 +27433,7 @@ Benzoesan wapnia
 10 x H(1, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 20
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 20
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -27646,7 +27653,7 @@ Stearynian wapnia
 1 x Mg(0, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 106
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 106
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -27703,7 +27710,7 @@ Fumaran żelaza(II)
 2 x H(1, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 6
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 6
 Wiazania podwojne: 3
 Wiazania potrojne: 0
 
@@ -27742,7 +27749,7 @@ Octan wapnia
 6 x H(1, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 10
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 10
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -27851,7 +27858,7 @@ Propionian wapnia
 10 x H(1, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 16
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 16
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -28108,7 +28115,7 @@ Szczawian wapnia
 1 x Ca(0, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 3
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 3
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -28182,7 +28189,7 @@ Luteolinidyna
 11 x H(1, 0, 0)
 1 x O(1, 1, 0)
 4 x O(2, 0, 0)
-Wiazania pojedyncze: 25
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 25
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -28191,7 +28198,7 @@ Pelargonidyna
 11 x H(1, 0, 0)
 1 x O(1, 1, 0)
 4 x O(2, 0, 0)
-Wiazania pojedyncze: 25
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 25
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -28653,7 +28660,7 @@ Aurantynidyna
 11 x H(1, 0, 0)
 1 x O(1, 1, 0)
 5 x O(2, 0, 0)
-Wiazania pojedyncze: 26
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 26
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -28663,7 +28670,7 @@ Tulipanina
 31 x H(1, 0, 0)
 15 x O(2, 0, 0)
 1 x O(1, 1, 0)
-Wiazania pojedyncze: 70
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 70
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -28672,7 +28679,7 @@ Tricetynidyna
 11 x H(1, 0, 0)
 1 x O(1, 1, 0)
 5 x O(2, 0, 0)
-Wiazania pojedyncze: 26
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 26
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -28902,7 +28909,7 @@ Mleczan wapnia
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 18
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 18
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -28914,7 +28921,7 @@ Mleczan żelaza(II)
 2 x O(1, 0, 0)
 2 x O(0, 1, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 18
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 18
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -29074,7 +29081,7 @@ Delfinidyna
 11 x H(1, 0, 0)
 6 x O(2, 0, 0)
 1 x O(1, 1, 0)
-Wiazania pojedyncze: 27
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 27
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -29114,7 +29121,7 @@ Malwidyna
 15 x H(1, 0, 0)
 6 x O(2, 0, 0)
 1 x O(1, 1, 0)
-Wiazania pojedyncze: 33
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 33
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -29741,7 +29748,7 @@ Myrtyllina
 21 x H(1, 0, 0)
 11 x O(2, 0, 0)
 1 x O(1, 1, 0)
-Wiazania pojedyncze: 49
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 49
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -29761,7 +29768,7 @@ Oenina
 25 x H(1, 0, 0)
 11 x O(2, 0, 0)
 1 x O(1, 1, 0)
-Wiazania pojedyncze: 55
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 55
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -29771,7 +29778,7 @@ Prymulina
 25 x H(1, 0, 0)
 11 x O(2, 0, 0)
 1 x O(1, 1, 0)
-Wiazania pojedyncze: 55
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 55
 Wiazania podwojne: 8
 Wiazania potrojne: 0
 
@@ -29856,7 +29863,7 @@ Glukonian wapnia
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
 10 x O(2, 0, 0)
-Wiazania pojedyncze: 44
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 44
 Wiazania podwojne: 2
 Wiazania potrojne: 0
 
@@ -29955,14 +29962,14 @@ Sukcynoglikan
 4 x O(0, 1, 0)
 41 x O(2, 0, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 196
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 196
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
 Wodorek wapnia
 1 x Ca(0, 0, 0)
 2 x H(0, 0, 0)
-Wiazania pojedyncze: 0
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 0
 Wiazania podwojne: 0
 Wiazania potrojne: 0
 
@@ -30182,7 +30189,7 @@ Ferrocen
 2 x C(3, 0, 0)
 1 x Fe(0, 0, 0)
 10 x H(1, 0, 0)
-Wiazania pojedyncze: 16
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 16
 Wiazania podwojne: 4
 Wiazania potrojne: 0
 
@@ -30758,7 +30765,7 @@ Hem A
 2 x N(2, 0, 0)
 3 x O(2, 0, 0)
 3 x O(0, 1, 0)
-Wiazania pojedyncze: 101
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 101
 Wiazania podwojne: 18
 Wiazania potrojne: 0
 
@@ -30771,7 +30778,7 @@ Hem B
 2 x N(2, 0, 0)
 2 x O(0, 1, 0)
 2 x O(1, 0, 0)
-Wiazania pojedyncze: 61
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 61
 Wiazania podwojne: 15
 Wiazania potrojne: 0
 
@@ -30784,7 +30791,7 @@ Chlorofil A
 2 x N(2, 0, 0)
 3 x O(0, 1, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 126
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 126
 Wiazania podwojne: 15
 Wiazania potrojne: 0
 
@@ -30797,7 +30804,7 @@ Chlorofil B
 2 x N(2, 0, 0)
 4 x O(0, 1, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 124
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 124
 Wiazania podwojne: 16
 Wiazania potrojne: 0
 
@@ -30822,7 +30829,7 @@ Chlorofil D
 2 x N(2, 0, 0)
 4 x O(0, 1, 0)
 2 x O(2, 0, 0)
-Wiazania pojedyncze: 124
+Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programuWiazania pojedyncze: 124
 Wiazania podwojne: 15
 Wiazania potrojne: 0
 

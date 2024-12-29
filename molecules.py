@@ -27,6 +27,7 @@ class Molecule:
         self.bonds_1 = 0
         self.bonds_2 = 0
         self.bonds_3 = 0
+        self.hasIonicBounds = False
         self.info = "Error: Not parsed yet"
         self.CML = self.smilesToCml(self.SMILES)
         self.parseCML(self.CML)
@@ -48,6 +49,9 @@ class Molecule:
         for atom_el in atom_elements.findall('cml:atom', ns):
             atom_id = atom_el.get('id')
             atom_type = atom_el.get('elementType')
+            formal_charge = atom_el.get('formalCharge')
+            if formal_charge is not None:
+                self.hasIonicBounds = True
             hydrogen_count = int(atom_el.get('hydrogenCount'))
             self.hydrogenCount += hydrogen_count
             self.atoms[atom_id] = Atom(atom_id, atom_type, hydrogen_count)
@@ -93,6 +97,8 @@ class Molecule:
         strout = ""
         for key, value in atom_count_map.items():
             strout += f"{value} x {key}\n"
+        if self.hasIonicBounds:
+            strout += "Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programu"
         strout += f"Wiazania pojedyncze: {self.bonds_1}\n"
         strout += f"Wiazania podwojne: {self.bonds_2}\n"
         strout += f"Wiazania potrojne: {self.bonds_3}\n"
