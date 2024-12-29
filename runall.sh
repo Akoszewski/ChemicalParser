@@ -2,4 +2,4 @@
 # python scraping.py
 
 rm cmls.xml molecules.txt
-python molecules.py > output.txt 2>&1
+python molecules.py > logs.txt 2>&1

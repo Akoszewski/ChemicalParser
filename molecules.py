@@ -28,17 +28,24 @@ class Atom:
             self.bonds3 == other.bonds3
 
 class Molecule:
-    def __init__(self, name, cml):
+    def __init__(self, name, smiles):
         self.name = name
-        self.CML = cml
+        self.smiles = smiles
         self.atoms = {}
         self.hydrogenCount = 0
         self.bonds_1 = 0
         self.bonds_2 = 0
         self.bonds_3 = 0
         self.info = "Error: Not parsed yet"
-        self.parseCML(cml)
-        self.prepareInfo()
+        self.cml = self.smilesToCml(self.smiles)
+        self.parseCML(self.cml)
+
+    def smilesToCml(self, smiles):
+        try:
+            mol = pybel.readstring("smi", smiles)
+            return mol.write("cml")
+        except:
+            return f"Error: Failed to convert {smiles} to CML\n"
 
     def parseCML(self, moleculeCML):
         if "Error" in moleculeCML:
@@ -79,6 +86,7 @@ class Molecule:
             atom_id = f"h{i}"
             self.atoms[atom_id] = Atom(atom_id, "H", 0)
             self.atoms[atom_id].bonds1 = 1
+        self.prepareInfo()
 
     def prepareInfo(self):
         atom_count_map = {}
@@ -119,19 +127,11 @@ def process_file(filename):
 
 def main():
     chemElems = process_file("zwiazki.txt")
-    fails = 0
     molecules = []
     for chEl in chemElems:
         print(f"Processing {chEl.name}...")
-        try:
-            molecule = pybel.readstring("smi", chEl.SMILES)
-            moleculeCML = molecule.write("cml")
-        except:
-            moleculeCML = f"Error: Failed to convert {chEl.toString()} to CML\n"
-            fails += 1
-        molecule = Molecule(chEl.name, moleculeCML)
+        molecule = Molecule(chEl.name, chEl.SMILES)
         molecules.append(molecule)
-    print("Fails: " + str(fails))
 
     with open("molecules.txt", "w") as f:
         for molecule in molecules:

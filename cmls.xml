@@ -11331,7 +11331,7 @@ Felodypina
 </molecule>
 
 Oripawina CN1CCC23C4C(=CC=C2
-Error: Failed to convert Oripawina CN1CCC23C4C(=CC=C2 C1CC5=C3C(=C(C=C5)O)O4)OC to CML
+Error: Failed to convert C1CC5=C3C(=C(C=C5)O)O4)OC to CML
 
 Duloksetyna
 <?xml version="1.0"?>
@@ -13378,7 +13378,7 @@ Doksepina
 </molecule>
 
 Tebaina
-Error: Failed to convert Tebaina CN1CCC23C4C(=CC=C2C1CC5=C3C to CML
+Error: Failed to convert CN1CCC23C4C(=CC=C2C1CC5=C3C to CML
 
 Boldyna
 <?xml version="1.0"?>
@@ -17906,7 +17906,7 @@ Trifluperydol
 </molecule>
 
 Narkotyna
-Error: Failed to convert Narkotyna CN1CCC2=CC3=C(C(=C2C1C4C5=C to CML
+Error: Failed to convert CN1CCC2=CC3=C(C(=C2C1C4C5=C to CML
 
 Nebiwolol
 <?xml version="1.0"?>
@@ -39007,7 +39007,7 @@ Klotiazepam
 </molecule>
 
 Kwas lizergowy
-Error: Failed to convert Kwas lizergowy CN1C[C@H](C(O)=O)C=C2[C@@]([H])CC3=CNC4=CC=CC2=C34 to CML
+Error: Failed to convert CN1C[C@H](C(O)=O)C=C2[C@@]([H])CC3=CNC4=CC=CC2=C34 to CML
 
 Febuksostat
 <?xml version="1.0"?>
@@ -43411,7 +43411,7 @@ Azorubina
 </molecule>
 
 Pąs 6R OC1=C(N=N
-Error: Failed to convert Pąs 6R OC1=C(N=N C3=C(C=CC=C4)C4=CC=C3)C2=C(C=C(S(=O)([O-])=O)C=C2S(=O)([O-])=O)C=C1 to CML
+Error: Failed to convert C3=C(C=CC=C4)C4=CC=C3)C2=C(C=C(S(=O)([O-])=O)C=C2S(=O)([O-])=O)C=C1 to CML
 
 Ketazolam
 <?xml version="1.0"?>
@@ -46002,7 +46002,7 @@ Akrywastyna
 </molecule>
 
 Tetracyklina
-Error: Failed to convert Tetracyklina C1[C@@H]2[C@@](C(=C3C(c4c(cccc4[C@@]([C@@H]13) to CML
+Error: Failed to convert C1[C@@H]2[C@@](C(=C3C(c4c(cccc4[C@@]([C@@H]13) to CML
 
 Oksytetracyklina
 <?xml version="1.0"?>
@@ -51807,7 +51807,7 @@ Wekuronium
 </molecule>
 
 Pankuronium
-Error: Failed to convert Pankuronium CC(=O)OC1CC2CCC3C(C2(CC1[N+]4(CCCCC4)C)C) to CML
+Error: Failed to convert CC(=O)OC1CC2CCC3C(C2(CC1[N+]4(CCCCC4)C)C) to CML
 
 Błękit brylantowy FCF
 <?xml version="1.0"?>
@@ -53116,7 +53116,7 @@ Muskazon
 </molecule>
 
 Mepartrycyna
-Error: Failed to convert Mepartrycyna CC1C=CC=CC=CC=CC=CC=CC=CC(CC2C(C(CC(O2)CC(CC(CC(CC(CC(=O)CC(CC(=O)OC1C(C)CCC(CC(=O)C3=CC=C(C=C3)NC)O)O)O)O)O)O)O)O)C(=O)OC)OC4C(C(C(C(O4)C)O)N)O to CML
+Error: Failed to convert CC1C=CC=CC=CC=CC=CC=CC=CC(CC2C(C(CC(O2)CC(CC(CC(CC(CC(=O)CC(CC(=O)OC1C(C)CCC(CC(=O)C3=CC=C(C=C3)NC)O)O)O)O)O)O)O)O)C(=O)OC)OC4C(C(C(C(O4)C)O)N)O to CML
 
 Cisatrakurium
 <?xml version="1.0"?>
@@ -58963,7 +58963,7 @@ Epinastyna
 </molecule>
 
 Pantoprazol
-Error: Failed to convert Pantoprazol COC1=C(C(=NC=C1)CS(=O)C2=NC3=C to CML
+Error: Failed to convert COC1=C(C(=NC=C1)CS(=O)C2=NC3=C to CML
 
 Indapamid
 <?xml version="1.0"?>
@@ -60008,7 +60008,7 @@ Antazolina
 </molecule>
 
 Mirtazapina
-Error: Failed to convert Mirtazapina </i>(.*?)<i> to CML
+Error: Failed to convert </i>(.*?)<i> to CML
 
 Omeprazol
 <?xml version="1.0"?>
@@ -70195,7 +70195,7 @@ Sulfadiazyna
 </molecule>
 
 Inozynian disodowy C1=NC(=O)C2=C(N1)N(C=N2)C3C(C(C(O3)COP(=O)
-Error: Failed to convert Inozynian disodowy C1=NC(=O)C2=C(N1)N(C=N2)C3C(C(C(O3)COP(=O) ([O-])[O-])O)O.[Na+].[Na+] to CML
+Error: Failed to convert ([O-])[O-])O)O.[Na+].[Na+] to CML
 
 Inozyna
 <?xml version="1.0"?>
@@ -77037,7 +77037,7 @@ Uroporfiryna
 </molecule>
 
 Ryfampicyna
-Error: Failed to convert Ryfampicyna OC1=C(/C=N/N2CCN(C)CC2)C(NC(/C(C)=C\C=C\[C@H](C)C(O) to CML
+Error: Failed to convert OC1=C(/C=N/N2CCN(C)CC2)C(NC(/C(C)=C\C=C\[C@H](C)C(O) to CML
 
 Winorelbina
 <?xml version="1.0"?>
@@ -79820,7 +79820,7 @@ Fenazopirydyna
 </molecule>
 
 Bufilina
-Error: Failed to convert Bufilina CC(C)(CO)N.CN1C2=C(C(=O)N(C1=O)C)NC=N to CML
+Error: Failed to convert CC(C)(CO)N.CN1C2=C(C(=O)N(C1=O)C)NC=N to CML
 
 Prontosil
 <?xml version="1.0"?>
@@ -80411,7 +80411,7 @@ Worykonazol
 </molecule>
 
 DAPI C1=CC(=CC=C1C2=CC3=C(N2)C=C(C
-Error: Failed to convert DAPI C1=CC(=CC=C1C2=CC3=C(N2)C=C(C =C3)C(=N)N)C(=N)N to CML
+Error: Failed to convert =C3)C(=N)N)C(=N)N to CML
 
 Cefiksym
 <?xml version="1.0"?>
@@ -81934,7 +81934,7 @@ Piperacylina
 </molecule>
 
 Paromomycyna
-Error: Failed to convert Paromomycyna NC[C@@H]1O[C@H](O[C@@H]2[C@@H](CO)O[C@@H] to CML
+Error: Failed to convert NC[C@@H]1O[C@H](O[C@@H]2[C@@H](CO)O[C@@H] to CML
 
 Afatynib
 <?xml version="1.0"?>
@@ -85148,7 +85148,7 @@ Ro15-4513
 </molecule>
 
 Zopiklon
-Error: Failed to convert Zopiklon CN1CCN(CC1)C(=O)OC2C3=NC=CN=C3C to CML
+Error: Failed to convert CN1CCN(CC1)C(=O)OC2C3=NC=CN=C3C to CML
 
 Cefamandol
 <?xml version="1.0"?>
@@ -91276,7 +91276,7 @@ Metotreksat
 </molecule>
 
 Ceftobiprol
-Error: Failed to convert Ceftobiprol C1CNCC1N2CCC(=CC3=C(N4C(C(C4=O)NC(=O)C(=C5NSC(=N5)N)N=O)SC3)C(=O)O)C2=OCCNC1 to CML
+Error: Failed to convert C1CNCC1N2CCC(=CC3=C(N4C(C(C4=O)NC(=O)C(=C5NSC(=N5)N)N=O)SC3)C(=O)O)C2=OCCNC1 to CML
 
 Fosamil ceftaroliny
 <?xml version="1.0"?>
@@ -96130,7 +96130,7 @@ Tejksobaktyna
 </molecule>
 
 Terlipresyna C1CC(N(C1)C(=O)C2CSSCC(C(=O)NC(C(=O) NC(C(=O)NC(C(=O)NC(C(=O)N2)CC(=O)N)CCC(=O)N)CC3=CC=CC=C3)CC4=CC=C(C=C4) O)NC(=O)CNC(=O)CNC(=O)CN)C(=O)NC(CC
-Error: Failed to convert Terlipresyna C1CC(N(C1)C(=O)C2CSSCC(C(=O)NC(C(=O) NC(C(=O)NC(C(=O)NC(C(=O)N2)CC(=O)N)CCC(=O)N)CC3=CC=CC=C3)CC4=CC=C(C=C4) O)NC(=O)CNC(=O)CNC(=O)CN)C(=O)NC(CC CCN)C(=O)NCC(=O)N to CML
+Error: Failed to convert CCN)C(=O)NCC(=O)N to CML
 
 Błękit alcjański
 <?xml version="1.0"?>
@@ -99329,7 +99329,7 @@ Nadtlenek baru
 </molecule>
 
 Bromek berylu
-Error: Failed to convert Bromek berylu [Be+2].[Br−].[Br−] to CML
+Error: Failed to convert [Be+2].[Br−].[Br−] to CML
 
 Wodorek berylu
 <?xml version="1.0"?>
@@ -99995,7 +99995,7 @@ Perfluorobromooktan
 </molecule>
 
 Kwas podbromawy
-Error: Failed to convert Kwas podbromawy HOBr to CML
+Error: Failed to convert HOBr to CML
 
 Kwas bromowy
 <?xml version="1.0"?>
@@ -100205,7 +100205,7 @@ Bromoform
 </molecule>
 
 Błękit bromofenolowy
-Error: Failed to convert Błękit bromofenolowy C1=CC=C2C(=C1)C(OS2(=O)=O)(C3=CC(=C to CML
+Error: Failed to convert C1=CC=C2C(=C1)C(OS2(=O)=O)(C3=CC(=C to CML
 
 Zieleń bromokrezolowa
 <?xml version="1.0"?>
@@ -103662,7 +103662,7 @@ Tlenek cyny
 </molecule>
 
 Stearynian cynku
-Error: Failed to convert Stearynian cynku Zn+2].[O-]C(=O)CCCCCCCCCCCCCCCCC.[O-]C(=O)CCCCCCCCCCCCCCCCC to CML
+Error: Failed to convert Zn+2].[O-]C(=O)CCCCCCCCCCCCCCCCC.[O-]C(=O)CCCCCCCCCCCCCCCCC to CML
 
 Octan cynku
 <?xml version="1.0"?>
@@ -103703,7 +103703,7 @@ Kalamina
 </molecule>
 
 Tlenek cynku
-Error: Failed to convert Tlenek cynku Zn=O to CML
+Error: Failed to convert Zn=O to CML
 
 Tellurek cynku
 <?xml version="1.0"?>
@@ -106903,7 +106903,7 @@ Jodometan
 </molecule>
 
 Jodowodór
-Error: Failed to convert Jodowodór HI to CML
+Error: Failed to convert HI to CML
 
 Kwas podjodawy
 <?xml version="1.0"?>
@@ -107948,7 +107948,7 @@ Tlenek manganu(III)
 </molecule>
 
 Tlenek manganu(VII)
-Error: Failed to convert Tlenek manganu(VII) O=(O=)(O=)MnOMn(=O)(=O)=O to CML
+Error: Failed to convert O=(O=)(O=)MnOMn(=O)(=O)=O to CML
 
 Węglan miedzi(II)
 <?xml version="1.0"?>
@@ -111725,7 +111725,7 @@ Karwakrol
 </molecule>
 
 Tujon C[C@@H]([C@@H](C2)[C@]2([C@@H](C)C)C1)C1=O –
-Error: Failed to convert Tujon C[C@@H]([C@@H](C2)[C@]2([C@@H](C)C)C1)C1=O – β-tujon to CML
+Error: Failed to convert β-tujon to CML
 
 Kamfora
 <?xml version="1.0"?>
@@ -115126,7 +115126,7 @@ Aldehyd benzoesowy
 </molecule>
 
 Krezol
-Error: Failed to convert Krezol </i>(.*?)<i> to CML
+Error: Failed to convert </i>(.*?)<i> to CML
 
 Alkohol benzylowy
 <?xml version="1.0"?>
@@ -115521,7 +115521,7 @@ Woda trytowa
 </molecule>
 
 Tlenek tytanu(II)
-Error: Failed to convert Tlenek tytanu(II) O=Ti to CML
+Error: Failed to convert O=Ti to CML
 
 Safrol
 <?xml version="1.0"?>
@@ -125015,7 +125015,7 @@ Kwas oleanolowy
 </molecule>
 
 Kwas ursolowy CC1CCC2(CCC3(C(=CCC4C3(CCC5C4
-Error: Failed to convert Kwas ursolowy CC1CCC2(CCC3(C(=CCC4C3(CCC5C4 (CCC(C5(C)C)O)C)C)C2C1C)C)C(=O)O to CML
+Error: Failed to convert (CCC(C5(C)C)O)C)C)C2C1C)C)C(=O)O to CML
 
 Octan tokoferylu
 <?xml version="1.0"?>
@@ -126722,7 +126722,7 @@ Alkohol sinapinylowy
 </molecule>
 
 Chinhydron
-Error: Failed to convert Chinhydron C1=CC(=O)C=CC1=O,C1=CC(=CC=C1O)O to CML
+Error: Failed to convert C1=CC(=O)C=CC1=O,C1=CC(=CC=C1O)O to CML
 
 Sorbinian wapnia
 <?xml version="1.0"?>
@@ -128041,7 +128041,7 @@ Antracymycyna
 </molecule>
 
 Tymoloftaleina
-Error: Failed to convert Tymoloftaleina CC1=CC(=C(C=C1C2(C3=CC=CC=C3C(=O)O to CML
+Error: Failed to convert CC1=CC(=C(C=C1C2(C3=CC=CC=C3C(=O)O to CML
 
 Kwas szczawiowy
 <?xml version="1.0"?>
@@ -132016,7 +132016,7 @@ Ksyloza
 </molecule>
 
 Arabinoza
-Error: Failed to convert Arabinoza C([C@@H]([C@@H]([C@H](C=O)O)O)O)O< to CML
+Error: Failed to convert C([C@@H]([C@@H]([C@H](C=O)O)O)O)O< to CML
 
 Liksoza
 <?xml version="1.0"?>
@@ -132661,7 +132661,7 @@ Kemferol
 </molecule>
 
 Cyjanidyna C1=CC(=C(C=C1C2=
-Error: Failed to convert Cyjanidyna C1=CC(=C(C=C1C2= C(C=C3C(=CC(=CC3=[O+]2)O)O)O)O)O to CML
+Error: Failed to convert C(C=C3C(=CC(=CC3=[O+]2)O)O)O)O)O to CML
 
 Aurantynidyna
 <?xml version="1.0"?>
@@ -136569,7 +136569,7 @@ Kwas elagowy
 </molecule>
 
 Mirycetyna Oc1cc(O)c2c(=O)c(O)c
-Error: Failed to convert Mirycetyna Oc1cc(O)c2c(=O)c(O)c (oc2c1)c3cc(O)c(O)c(O)c3 to CML
+Error: Failed to convert (oc2c1)c3cc(O)c(O)c(O)c3 to CML
 
 Bilobalid
 <?xml version="1.0"?>
@@ -137946,7 +137946,7 @@ Rezynyferatoksyna
 </molecule>
 
 Jonomycyna C[C@H](CCC(=O)[O-])C[C@H](C)C[C@H](C)C(=O)/C=C(/[C@H](C)C[C@H](C)C/C=C/
-Error: Failed to convert Jonomycyna C[C@H](CCC(=O)[O-])C[C@H](C)C[C@H](C)C(=O)/C=C(/[C@H](C)C[C@H](C)C/C=C/ [C@@H](C)[C@H]([C@@H](C)[C@H](C[C@@H]1CC[C@@](O1)(C)[C@H]2CC[C@@](O2)(C)[C@@H](C)O)O)O)\[O-].[Ca+2] to CML
+Error: Failed to convert [C@@H](C)[C@H]([C@@H](C)[C@H](C[C@@H]1CC[C@@](O1)(C)[C@H]2CC[C@@](O2)(C)[C@@H](C)O)O)O)\[O-].[Ca+2] to CML
 
 Sambubioza
 <?xml version="1.0"?>
@@ -138678,7 +138678,7 @@ Laktoza
 </molecule>
 
 Maltoza
-Error: Failed to convert Maltoza C(C1C(C(C(C(O1)OC2C(O to CML
+Error: Failed to convert C(C1C(C(C(C(O1)OC2C(O to CML
 
 Celobioza
 <?xml version="1.0"?>
@@ -140775,7 +140775,7 @@ Nonaktyna
 </molecule>
 
 Kwas karminowy
-Error: Failed to convert Kwas karminowy CC1=C2C(=CC(=C1C(=O)O)O)C(=O)C3= to CML
+Error: Failed to convert CC1=C2C(=CC(=C1C(=O)O)O)C(=O)C3= to CML
 
 Irydyna
 <?xml version="1.0"?>
@@ -144627,7 +144627,7 @@ Duren
 </molecule>
 
 Pentacen
-Error: Failed to convert Pentacen c45cc3cc2cc1ccc to CML
+Error: Failed to convert c45cc3cc2cc1ccc to CML
 
 Picen
 <?xml version="1.0"?>
