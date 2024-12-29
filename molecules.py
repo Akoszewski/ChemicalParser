@@ -1,14 +1,5 @@
 from openbabel import pybel
 import xml.etree.ElementTree as ET
-from collections import defaultdict
-import sys
-
-class ChemElement:
-    def __init__(self, name, SMILES):
-        self.name = name
-        self.SMILES = SMILES
-    def toString(self):
-        return self.name + " " + self.SMILES
 
 class Atom:
     def __init__(self, id, type, hydrogen_count):
@@ -30,15 +21,15 @@ class Atom:
 class Molecule:
     def __init__(self, name, smiles):
         self.name = name
-        self.smiles = smiles
+        self.SMILES = smiles
         self.atoms = {}
         self.hydrogenCount = 0
         self.bonds_1 = 0
         self.bonds_2 = 0
         self.bonds_3 = 0
         self.info = "Error: Not parsed yet"
-        self.cml = self.smilesToCml(self.smiles)
-        self.parseCML(self.cml)
+        self.CML = self.smilesToCml(self.SMILES)
+        self.parseCML(self.CML)
 
     def smilesToCml(self, smiles):
         try:
@@ -115,34 +106,3 @@ class Molecule:
     
     def toStringAsCml(self):
         return f"{self.name}\n{self.CML}\n"
-
-
-
-def process_file(filename):
-    chemElems = []
-    with open(filename, "r") as file:
-        for line in file:
-            words = line.strip().split()
-            if len(words) > 1:
-                chemElems.append(ChemElement(" ".join(words[:-1]), words[-1]))
-            elif len(words) == 1:
-                chemElems.append(ChemElement("", words[0]))
-    return chemElems
-
-def main():
-    chemElems = process_file("zwiazki.txt")
-    molecules = []
-    for chEl in chemElems:
-        print(f"Processing {chEl.name}...")
-        molecule = Molecule(chEl.name, chEl.SMILES)
-        molecules.append(molecule)
-
-    with open("molecules.txt", "w") as f:
-        for molecule in molecules:
-            f.write(molecule.toString())
-
-    with open("cmls.xml", "w") as f:
-        for molecule in molecules:
-            f.write(molecule.toStringAsCml())
-
-main()

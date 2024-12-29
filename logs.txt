@@ -3152,13 +3152,3 @@ Processing Chlorofil A...
 Processing Chlorofil B...
 Processing Chlorofil C...
 Processing Chlorofil D...
-Traceback (most recent call last):
-  File "/home/arek/Chemia/molecules.py", line 148, in <module>
-    main()
-  File "/home/arek/Chemia/molecules.py", line 146, in main
-    f.write(molecule.toStringAsCml())
-            ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/arek/Chemia/molecules.py", line 117, in toStringAsCml
-    return f"{self.name}\n{self.CML}\n"
-                           ^^^^^^^^
-AttributeError: 'Molecule' object has no attribute 'CML'. Did you mean: 'cml'?
