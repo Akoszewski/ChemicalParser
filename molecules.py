@@ -98,7 +98,7 @@ class Molecule:
         for key, value in atom_count_map.items():
             strout += f"{value} x {key}\n"
         if self.hasIonicBounds:
-            strout += "Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programu"
+            strout += "Uwaga: cząsteczka zawiera wiązania jonowe co może oznaczać błędy w tej wersji programu\n"
         strout += f"Wiazania pojedyncze: {self.bonds_1}\n"
         strout += f"Wiazania podwojne: {self.bonds_2}\n"
         strout += f"Wiazania potrojne: {self.bonds_3}\n"
